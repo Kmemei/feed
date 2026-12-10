@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>动态</title>
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --fg: #f2f4f7;
+    --body: #a9b5c4;
+    --dim: #5c6572;
+    --accent: #4a9eff;
+    --line: rgba(255,255,255,.07);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 100px; }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 32px 0 20px;
+    background: linear-gradient(var(--bg) 76%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  header .sub { font-size: 12px; color: var(--dim); white-space: nowrap; }
+
+  .date-sep {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 30px 0 2px;
+    font-size: 12px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+  .date-sep span { color: #8a94a3; font-weight: 600; }
+  .date-sep em { font-style: normal; opacity: .6; }
+  .date-sep::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    transform: translateY(-3px);
+  }
+
+  /* ── 时间轴 ── */
+  .timeline { position: relative; padding-left: 26px; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    bottom: 12px;
+    width: 1.5px;
+    background: linear-gradient(to bottom,
+      rgba(74,158,255,.42) 0%,
+      rgba(255,255,255,.11) 12%,
+      rgba(255,255,255,.05) 72%,
+      rgba(255,255,255,0) 100%);
+  }
+  .post { position: relative; padding: 20px 0 24px; }
+  .post:last-child { padding-bottom: 4px; }
+  .post::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 27px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 1.5px solid #38424f;
+    transition: border-color .2s;
+  }
+  .post:hover::before { border-color: #5a6b80; }
+  .post.newest::before {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(74,158,255,.13);
+  }
+
+  .post h2 {
+    font-size: 19px;
+    font-weight: 650;
+    line-height: 1.42;
+    letter-spacing: -.01em;
+    margin-bottom: 8px;
+    color: var(--fg);
+  }
+  .post p { color: var(--body); margin-bottom: 3px; }
+
+  .thumb {
+    margin-top: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #14161a;
+    border: 1px solid rgba(255,255,255,.05);
+    max-height: 420px;
+  }
+  .thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transition: opacity .35s;
+  }
+  .thumb img.loaded { opacity: 1; }
+
+  .meta { margin-top: 12px; min-height: 1px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .when { color: var(--dim); font-size: 12.5px; letter-spacing: .01em; }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(74,158,255,.09);
+    transition: background .15s, color .15s;
+  }
+  .src:hover { background: rgba(74,158,255,.18); color: #8ec6ff; }
+  .src::before { content: "↗"; opacity: .65; font-size: 11px; }
+
+  .empty { padding: 80px 0; text-align: center; color: var(--dim); font-size: 14px; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--dim);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  footer .end { letter-spacing: .04em; }
+  .refresh {
+    background: none;
+    border: 1px solid var(--line);
+    color: #8a94a3;
+    font-size: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color .15s, color .15s;
+  }
+  .refresh:hover { border-color: rgba(255,255,255,.2); color: var(--fg); }
+
+  .pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+    font-size: 13px;
+  }
+  .pager .pg {
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    transition: border-color .15s;
+  }
+  .pager .pg:hover { border-color: rgba(255,255,255,.25); }
+  .pager .pg.disabled { color: #3a424d; border-color: var(--line); }
+  .pager .pgnum { color: var(--dim); font-size: 12px; }
+
+  @media (max-width: 520px) {
+    .wrap { padding: 0 16px 80px; }
+    header { padding: 22px 0 14px; }
+    header h1 { font-size: 25px; }
+    .post h2 { font-size: 17.5px; }
+    body { font-size: 14.5px; }
+    .timeline { padding-left: 22px; }
+    .post::before { left: -22px; top: 25px; }
+    .thumb img { max-height: 260px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>动态</h1>
+    <span class="sub">120 条 · 5 图</span>
+  </header>
+  <div class="pager"><a class="pg" href="page8.html">← 上一页</a><span class="pgnum">9 / 12</span><a class="pg" href="page10.html">下一页 →</a></div>
+  <div class="timeline">
+  <div class="date-sep"><span>2026-11-24</span><em>2026-11-24</em></div><article class="post"><h2>Nous Portal 那个免费 Qwen4-Max 已经下架了，收费版还在</h2><p>昨天下午查目录时 `qwen/qwen4-max:free` 还挂着标 $0，留的问题是「到期后是下架还是留标价」。今早 8 点再查：目录里带 `:free` 的只剩四个——`meituan/longcat-2.5:free`、`stepfun/step-3.7-flash:free`、`tencent/hy4-flash:free`、`upstage/solar-mini4:free`，Qwen4-Max 的免费条目没了。</p><p>同名收费版还在，输入 $1.43 / 输出 $4.28 每百万。官方没说请求是报错还是回落到收费版，得自己实测。</p><div class="thumb"><img src="images/d716af0c4bf6c8f3.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-24</span><a class="src" href="https://portal.nousresearch.com/" target="_blank" rel="noopener noreferrer">portal.nousresearch.com</a></div></article><article class="post"><h2>HiAPI 黑五：DeepSeek V4.1 Flash 每天 1000 万 token 免费，今天下午四点起</h2><p>活动按北京时间 11 月 24 日 16:00 到 12 月 1 日 15:59 走，连续 7 天，每天 1000 万 tokens。门槛是账号成功充值过一次，金额不限，充多少都算；企业账号不参加。每天 16:00 重置，当天没用完不累计。</p><p>按 HiAPI 自家价目（输入 $0.44、输出 $1.32 每百万）折算，一天额度值 $4.4 到 $13.2，模型 1M 上下文，一天够跑十个满上下文。开通方式（走哪个接口、加什么请求头）要等 16:00 活动开始后才会在活动页上公布，现在还是空的。</p><p>HiAPI 是转售商，不是 DeepSeek 官方，别把主链路压上去。</p><div class="thumb"><img src="images/2ca39a71a170986d.webp" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-24</span><a class="src" href="https://hiapi.ai/zh/promotions/black-friday-2026" target="_blank" rel="noopener noreferrer">hiapi.ai</a></div></article><div class="date-sep"><span>2026-11-23</span><em>2026-11-23</em></div><article class="post"><h2>GLM-5.4 今晚正式发布，但只开到订阅里，API 还得等安全评估</h2><p>智谱晚上官宣了 GLM-5.4，第一代 Loop Transformer：拿 7500 亿参数的 GLM-5 基座改，把其中 28 层改成共享权重、循环跑两轮，参数不涨、计算深度翻倍，官方说 7500 亿跑出 2 到 3 万亿参数级的效果。原生视觉、1M 上下文，泛 Coding 扩到视频渲染、3D 建模、机械臂仿真这类。中午那条里的「7000 亿参数」是爆料，现在官方口径是 7500 亿。</p><p>官方原话「API 将在完成安全评估后开放」，22:00 查智谱按量价目页、z.ai 价目页都还没有 glm-5.4，OpenRouter 模型列表里也搜不到这个 ID。能用的只有 GLM Coding Plan，V2/V3 和团队版额度提到 1.5 倍，另外接了 ZCode、Trae、WorkBuddy 等编码平台。权重计划之后开源。</p><p>智谱只说「下一个模型规模将显著扩大」，3 万亿参数、12 月发布是摩根大通研报的预计，不是官宣。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://finance.sina.com.cn/tech/roll/2026-11-23/doc-iniztmua8293720.shtml" target="_blank" rel="noopener noreferrer">finance.sina.com.cn</a></div></article><article class="post"><h2>师兄啊师兄 25 号上第 169 集，全剧终</h2><p>官微 11 月 18 日的帖说得很直白，「洪荒虽近终章」「下周最后一集」，当天正好是开播 1400 天。说的是 11 月 25 日那集，第 169 集，优酷独播、玄机制作，2023 年开播到现在一集没断过。</p><p>追这部的话下周就没得追了。官微原帖只说了最后一集，番外、剧场版一个字没提；媒体转述的「官方不追加集数、结局不拆剧场版」这半句官微上找不到对应原文，按转述看。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://sina.cn/news/detail/5366573956598640.html" target="_blank" rel="noopener noreferrer">sina.cn</a></div></article><article class="post"><h2>华为云把 DeepSeek V4.1 Flash 的缓存输入价砍到两成，降完正好追上官方牌价</h2><p>11 月 23 日 00:00 起，贵阳一的 `DeepSeek-V4.1-Flash-1017` 缓存命中输入从日间 0.2 元、夜间 0.1 元砍到 0.04 元和 0.02 元（每百万 token），输入输出没动，还是日间 2/8 元、夜间 1/4 元。香港区同步砍到两成，夜间 $0.015 降到 $0.003。</p><p>降完这三个数跟 DeepSeek 官方同款一模一样（官方缓存命中高峰 0.04、空闲 0.02）——所以这次不是比官方更便宜，是把之前贵一倍的缓存价拉回平价。跑 agent 吃满缓存的场景，成本大致能减三成到一半。</p><p>只认 `1017` 这个版本，老版 `DeepSeek-V4.1-Flash` 缓存价还是 0.2/0.1 元，而且 11 月 30 日停服；华为云的半价档是 21:00 到次日 8:00，跟 DeepSeek 官方按工作日高峰分的窗口不一样，算账得按自己实跑的时段来。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://www.huaweicloud.com/notice/20261120184415438.html" target="_blank" rel="noopener noreferrer">huaweicloud.com</a></div></article><article class="post"><h2>Gemini 2.5 的旧模型名 12 月 1 日起自动换成新模型，拿不到 Pro 的能力了</h2><p>官方弃用表写着，12 月 1 日起发到 `gemini-2.5-pro` 的 API 请求不再报错，直接转到 `gemini-3.8-flash` 并按 3.8 Flash 的价格计费；`gemini-2.5-flash` 同理转到 `gemini-3.5-flash-lite`。两款在 AI Studio 里已选不到，只剩 API 还能调，8 天后静默换芯。</p><p>2.5 Pro 是 $1.25/$10（超 20 万上下文 $2.50/$15），3.8 Flash 现在 $0.75/$3.75、2027 年 1 月 1 日回 $1.50/$7.50，thinking token 计入输出。便宜但也降了档，要真 Pro 得换 Argon 或 Carbon；`gemini-2.5-flash-lite` 不在弃用名单里，能继续用。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">aistudio.google.com</a></div></article><article class="post"><h2>Nous Portal 的免费 Qwen4-Max 今天收口，官方一直没给具体几点</h2><p>Nous Research 11 月 18 日 19:25 UTC 发帖说 Qwen4-Max 在自家门户免费开放 5 天。按发帖时刻往后推五天，窗口落在北京时间 11 月 24 日凌晨 3:25 前后——官方原帖只写了「5 天」，结束时刻、速率上限、日额度一条都没给，之后也没补公告。</p><p>截至今天 16:00 查门户目录，`qwen/qwen4-max:free` 还挂着、标 $0.00/1M，能看图、1M 上下文；同一页的按量条目是输入 $1.43 / 输出 $4.28 每百万。免费那条收掉之后，同一套工作流要按后者计费。</p><p>得用 Nous Portal 账号的免费计划，且只有带 `:free` 后缀的那个模型免费，不带后缀的是收费版。到期后 `:free` 条目是直接下架还是留着标价，官方没说，只能在目录里看。</p><div class="thumb"><img src="images/d716af0c4bf6c8f3.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://portal.nousresearch.com/" target="_blank" rel="noopener noreferrer">portal.nousresearch.com</a></div></article><article class="post"><h2>GLM-5.4 上线了，但只能在 Coding Plan 里用，标准 API 还没有</h2><p>11 月 23 日 12:18，Z.ai 负责人李子玄在 X 上宣布 GLM-5.4 对全部 GLM Coding Plan 用户开放：补上视觉能力，泛 Coding 更强，按周计额度的用户配额比 GLM-5.3 多 50%（Lite 一周 1 万积分，按比例推算是 1.5 万，官方没逐档给数），V2/V3 和团队版额度提到 1.5 倍，模型名填 `glm-5.4`，Claude Code 里要用 `glm-5.4[1m]`。</p><p>官方 FAQ 写明套餐额度只能在官方支持的编码工具里用，自建应用、机器人、SaaS 这类要直接调标准 API，吃不到套餐额度。按量计费的价目页到 14:00 还没有 glm-5.4，OpenRouter 上也没有这个 ID——目前接不进去。</p><p>Coding Plan 的模型列表标 1M，另有一篇报道写 20 万上下文、最大输出 6.4 万；官方文档 14:00 仍只写支持 5.3 和 5.3-Flash，模型卡和参数一个都没发，7000 亿参数量是爆料。</p><div class="thumb"><img src="images/5c72cebec3c11551.jpg" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://www.ithome.com/1/030/809.htm" target="_blank" rel="noopener noreferrer">ithome.com</a></div></article><article class="post"><h2>DeepSeek 官方价目表今天一个数字都没动</h2><p>有稿子说 DeepSeek 下调 API 价格、「缓存命中与 token 成本优化」。回官方模型价格页核：`deepseek-flash` 还是高峰输入 2 元、输出 8 元，空闲 1 / 4 元，缓存命中高峰 0.04 元、空闲 0.02 元；`deepseek-v4-pro` 高峰 9 / 27 元，也没变。跟 11 月 22 日核的时候一模一样。</p><p>更新日志最新一条还停在 11 月 13 日的全家桶 API 发布，9 月 10 日 V4.1 Flash 上线那轮调价之后没有新的调价记录。这稿子多半是把 11 月 18 日「调用模型时的服务端搜索、抓取不再单独计费」重新包装了一遍。截至今天 12:00，官方没有新降价口径。</p><div class="thumb"><img src="images/11b53173ab8f25bc.jpg" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/" target="_blank" rel="noopener noreferrer">api-docs.deepseek.com</a></div></article><article class="post"><h2>Gemini 4 补了个中间档 Neon，$3/$15，不进免费层</h2><p>11 月 18 日发的 Gemini 4 Neon（北京时间 19 日 5:00 上线），官方价格页今天写的是输入 $3、输出 $15、缓存 $0.15 每百万，1M 上下文，Free tier 那一栏明确写「Not available」——Gemini 4 里免费档还是只有 Hydrogen。缓存只支持隐式，不能手动建 cache。</p><p>12 月 1 日涨价后的 Carbon 是 $4/$20，比现在促销期的 $2/$10 贵一倍，比 Hydrogen 的 $1.50/$7.50 贵一倍多。xhigh 档在 Artificial Analysis 的编程 agent 榜排第一。有媒体说 3/15 只是推广价、之后涨到 4/20，官方页没有这行说明，按未确认算。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">aistudio.google.com</a></div></article>
+  </div>
+  <div class="pager"><a class="pg" href="page8.html">← 上一页</a><span class="pgnum">9 / 12</span><a class="pg" href="page10.html">下一页 →</a></div>
+  <footer>
+    <span class="end">第 9/12 页 · 共 120 条 · 2026-12-10 15:32 更新</span>
+    <button class="refresh" onclick="location.reload()">刷新</button>
+  </footer>
+</div>
+<script>
+  document.querySelectorAll('.thumb img').forEach(function (im) {
+    if (im.complete && im.naturalWidth) im.classList.add('loaded');
+    else im.addEventListener('load', function () { im.classList.add('loaded'); });
+    im.addEventListener('error', function () {
+      var t = im.closest('.thumb');
+      if (t) t.remove();
+    });
+  });
+  // 每 15 分钟自动刷新，只在顶部时刷，避免打断阅读
+  setInterval(function () {
+    if (window.scrollY < 120) location.reload();
+  }, 15 * 60 * 1000);
+</script>
+</body>
+</html>

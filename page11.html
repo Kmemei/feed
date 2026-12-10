@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>动态</title>
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --fg: #f2f4f7;
+    --body: #a9b5c4;
+    --dim: #5c6572;
+    --accent: #4a9eff;
+    --line: rgba(255,255,255,.07);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 100px; }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 32px 0 20px;
+    background: linear-gradient(var(--bg) 76%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  header .sub { font-size: 12px; color: var(--dim); white-space: nowrap; }
+
+  .date-sep {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 30px 0 2px;
+    font-size: 12px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+  .date-sep span { color: #8a94a3; font-weight: 600; }
+  .date-sep em { font-style: normal; opacity: .6; }
+  .date-sep::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    transform: translateY(-3px);
+  }
+
+  /* ── 时间轴 ── */
+  .timeline { position: relative; padding-left: 26px; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    bottom: 12px;
+    width: 1.5px;
+    background: linear-gradient(to bottom,
+      rgba(74,158,255,.42) 0%,
+      rgba(255,255,255,.11) 12%,
+      rgba(255,255,255,.05) 72%,
+      rgba(255,255,255,0) 100%);
+  }
+  .post { position: relative; padding: 20px 0 24px; }
+  .post:last-child { padding-bottom: 4px; }
+  .post::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 27px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 1.5px solid #38424f;
+    transition: border-color .2s;
+  }
+  .post:hover::before { border-color: #5a6b80; }
+  .post.newest::before {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(74,158,255,.13);
+  }
+
+  .post h2 {
+    font-size: 19px;
+    font-weight: 650;
+    line-height: 1.42;
+    letter-spacing: -.01em;
+    margin-bottom: 8px;
+    color: var(--fg);
+  }
+  .post p { color: var(--body); margin-bottom: 3px; }
+
+  .thumb {
+    margin-top: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #14161a;
+    border: 1px solid rgba(255,255,255,.05);
+    max-height: 420px;
+  }
+  .thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transition: opacity .35s;
+  }
+  .thumb img.loaded { opacity: 1; }
+
+  .meta { margin-top: 12px; min-height: 1px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .when { color: var(--dim); font-size: 12.5px; letter-spacing: .01em; }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(74,158,255,.09);
+    transition: background .15s, color .15s;
+  }
+  .src:hover { background: rgba(74,158,255,.18); color: #8ec6ff; }
+  .src::before { content: "↗"; opacity: .65; font-size: 11px; }
+
+  .empty { padding: 80px 0; text-align: center; color: var(--dim); font-size: 14px; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--dim);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  footer .end { letter-spacing: .04em; }
+  .refresh {
+    background: none;
+    border: 1px solid var(--line);
+    color: #8a94a3;
+    font-size: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color .15s, color .15s;
+  }
+  .refresh:hover { border-color: rgba(255,255,255,.2); color: var(--fg); }
+
+  .pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+    font-size: 13px;
+  }
+  .pager .pg {
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    transition: border-color .15s;
+  }
+  .pager .pg:hover { border-color: rgba(255,255,255,.25); }
+  .pager .pg.disabled { color: #3a424d; border-color: var(--line); }
+  .pager .pgnum { color: var(--dim); font-size: 12px; }
+
+  @media (max-width: 520px) {
+    .wrap { padding: 0 16px 80px; }
+    header { padding: 22px 0 14px; }
+    header h1 { font-size: 25px; }
+    .post h2 { font-size: 17.5px; }
+    body { font-size: 14.5px; }
+    .timeline { padding-left: 22px; }
+    .post::before { left: -22px; top: 25px; }
+    .thumb img { max-height: 260px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>动态</h1>
+    <span class="sub">120 条 · 5 图</span>
+  </header>
+  <div class="pager"><a class="pg" href="page10.html">← 上一页</a><span class="pgnum">11 / 12</span><a class="pg" href="page12.html">下一页 →</a></div>
+  <div class="timeline">
+  <div class="date-sep"><span>2026-11-22</span><em>2026-11-22</em></div><article class="post"><h2>阶跃的语音免单明天中午 12 点结束，音乐和音效生成现在还是白的</h2><p>官方定价页写的截止是 11 月 23 日 11:59:59，12:00 起整个 StepAudio 3 系列按新价计费，部分语音模型同步涨价（官方口径是上游算力成本涨了）。文档里明确标「限时免费」的是实时语音、音频生成、音乐生成这几款预览版，model ID 带 `-preview`，到期后预览版下线、换正式付费版。</p><p>TTS 和独立 ASR 本来就收费，音色复刻 10 元一个音色、在「加入语音库」那一步就扣，试听只收合成费。</p><p>12:00 之后，音乐生成 16 元/输出音频小时（带音频输入的改编、清唱配乐档 32 元）；音频生成和 TTS 都按 95 元/百万计费字符，1 个汉字算 3 个字符，折下来约 2.85 元/万汉字；实时语音 0.65 元/会话分钟，说话和模型说话都计时。</p><p>个人账号调语音能力要先实名；V0（累计充值不到 100 元）只有 5 并发、RPM 100，批量生成别指望跑满。</p><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://platform.stepfun.com/docs/zh/guides/pricing/details" target="_blank" rel="noopener noreferrer">platform.stepfun.com</a></div></article><article class="post"><h2>豆包 2.0 Pro 没降价，那个一半的价是方舟的低优档</h2><p>有比价站把 `doubao-seed-2.0-pro` 记成 3.2/16 元降到 1.6/8 元，回去核官方价格页：常规在线推理还是 3.2/16，1.6/8 是「在线推理（低优）」和「批量推理」那两栏，不是调价。</p><p>这个低优档确实能用，请求里加 `service_tier=flex`，输入输出单价就是对折。`deepseek-v4-1-flash` 走低优，高峰时段从 2/8 元掉到 1/4 元（缓存命中价按文档是与常规一致）。</p><p>不承诺首字延迟和成功率，服务端排队最长能等 20 分钟，只适合后台和批量这类可重试的活；支持列表里只有 7 个模型版本，2.0 Pro 有低优价却没进列表，能不能用得看控制台。</p><div class="thumb"><img src="images/bfdbf50ae4b2d5d7.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://docs.volcengine.com/docs/ark/online-inference-flex" target="_blank" rel="noopener noreferrer">docs.volcengine.com</a></div></article><article class="post"><h2>6.2 Sol 只要 5.6 Sol 的一半价，11 月 17 日就上线了</h2><p>`gpt-6.2-sol` 定价 $2 输入 / $10 输出每百万（缓存 $0.10），跟 6.1 Sol 同价，正好是现在 5.6 Sol 折扣价的一半；1.05M 上下文，但超过 272K 输入的请求整单按 $4 输入、$15 输出算。同批的 6.2 Astra 比上一代降两成（$8/$40，缓存 $1 降到 $0.40）。Bedrock 和 Azure 上价格一样，Fast 档翻倍、Ultrafast 档到 2027 年 2 月 28 日按三倍收。</p><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://developers.openai.com/api/docs/models/gpt-6.2-sol" target="_blank" rel="noopener noreferrer">developers.openai.com</a></div></article><article class="post"><h2>GPT-5.6 Sol 的折扣到 11 月 30 日，11-21 那条把日子写错了</h2><p>官方定价页和模型页现在都是同一句「促销价至 2026 年 11 月 30 日」，$4 输入 / $20 输出（缓存 $0.40）没变。昨天那条引的「至少持续到 11 月 21 日」是 8 月公告里的旧措辞——页面在 11 月上旬就改了，PricingSaaS 的记录是 11 月 2 日到 9 日两次抓取之间从「至少 11-21」变成「截止 11-30」。12 月 1 日之后的价格官方依旧没公布，按恢复 $5/$30 做预算最稳。</p><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://developers.openai.com/api/docs/models/gpt-5.6-sol" target="_blank" rel="noopener noreferrer">developers.openai.com</a></div></article><div class="date-sep"><span>2026-11-21</span><em>2026-11-21</em></div><article class="post"><h2>Hy4 flash 开源了，但 OpenRouter 上还是只有腾讯云一家在卖</h2><p>11 月 18 日 Hy4 flash 放出权重（224B 总参、每 token 激活 12B、1M 上下文），20 日旗舰 Hy4（770B/49B）也跟着开源，混元 LLM 系列至此全开完。不过 OpenRouter 上 `tencent/hy4-flash` 仍只有一个 provider，就是腾讯云自己：$0.035 输入 / $0.1405 输出每百万、缓存读 $0.0015——这正是腾讯云五折活动价，第三方拿开源权重压价的情况还没出现。</p><p>许可证不是 Apache 2.0。HF 模型卡挂的是 `tencent-hy-license`（Tencent Hy License 1.0，从 Apache 2.0 改的，第 10 条给做 MaaS 的大厂加了额外条件：任意连续 12 个月全球总收入超 5000 万美元，或产品月活过亿，都得单独拿书面授权）。有媒体写成 Apache 2.0，是套了 preview 版的协议。</p><p>官方示例是 8 卡 SGLang 起 FP8 版，24G 的 Mac 塞不下，想用还是走 API。</p><div class="thumb"><img src="images/8461c00af4155f9d.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://huggingface.co/tencent/Hy4-flash" target="_blank" rel="noopener noreferrer">huggingface.co</a></div></article><article class="post"><h2>腾讯云把 DeepSeek 原厂直供的搜索费也退了，不用申请</h2><p>腾讯云 11 月 20 日公告，11 月 18 日 12:00 起，调用模型名里带「原厂直供」的 DeepSeek，触发的服务端搜索和网页抓取不再计费，只算 token。这之后已经扣掉的搜索费会退，11 月 30 日 23:59:59 前统一退到账户，不用提工单。</p><p>只有 Anthropic API 和 Responses API 的 web_search 工具算「服务端搜索」，单独调 Search / Fetch 接口不在这份公告里；退费也只认 11 月 18 日 12:00 之后产生的那部分。</p><div class="thumb"><img src="images/4288744a5d466f5a.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://cloud.tencent.com/announce/detail/2586" target="_blank" rel="noopener noreferrer">cloud.tencent.com</a></div></article><article class="post"><h2>明晚七点半 B 站国创发布会，牧神记和凡人都在提前放出的片单里</h2><p>官方 11 月 16 日开的预约，直播定在 22 日 19:30，完整片单当天才揭晓；但预约页已经提前放出 17 部作品的视觉图，牧神记和凡人修仙传都在里面。两部年番正周更——凡人在今天上到 201 集，牧神记明天 110 集——新篇章排播和 200 集之后的走向，就是这场直播最该盯的部分。今年发布会从往年的 12 月下旬提前到 11 月，B 站 App 搜「国创发布会」就能预约。</p><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://post.smzdm.com/p/ak83o0d9/" target="_blank" rel="noopener noreferrer">post.smzdm.com</a></div></article><article class="post"><h2>GPT-5.6 Sol 的促销价今天到头，明天卖多少官方没说</h2><p>官方定价页现在还是 $4/$20（每百万 token 输入/输出，原价 $5/$30），8 月 21 日降的，原话是「促销价至少持续到 2026 年 11 月 21 日」——今天是最后一天。11 月 22 日之后的价格官方一个字没公布，涨回 $5/$30 和继续延期都说得通。按 Sol 算成本预算的话先按原价来；另外超过 272K 输入本来就走 $8/$30 那一档。</p><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener noreferrer">developers.openai.com</a></div></article><article class="post"><h2>packet.ai 把 DeepSeek V4.1 Flash 白送一个月，OpenAI 兼容地址能直接用</h2><p>Token Factory 上线就写明了免费一个月，三款全 $0：`nvidia/DeepSeek-V4.1-Flash-NVFP4`（1M 上下文、能看图）、`MiniMaxAI/MiniMax-M3.1-Flash`、`Qwen/Qwen2.5-1.5B-Instruct`。base_url 填 https://api.packet.ai/v1，不用绑卡，注册走 Google、GitHub 或工作邮箱。</p><p>按官方 11 月 17 日的更新算，一个月就是 12 月 17 日前后，还剩 26 天，之后按 token 计费。同一个模型在 DeepSeek 官方高峰是输入 2 元、输出 8 元每百万，这一个月等于白跑。</p><p>限流官方一句没提，有教程说生成 API Key 要过手机验证，这条没核实。</p><div class="thumb"><img src="images/2864b1d9a50a3326.webp" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://packet.ai/token-factory" target="_blank" rel="noopener noreferrer">packet.ai</a></div></article><article class="post"><h2>文心 5.5 Flash 预览版五折，夜里再砍一半</h2><p>百度千帆的 ernie-5.5-flash-preview，280B 总参、每 token 激活 14B、1M 上下文、200+ token/s。官方页面写明五折优惠截止 11 月 30 日 23:59:59，还剩 9 天。</p><p>高峰 8:00–22:00 输入 1 元、输出 4 元（每百万），空闲 22:00–次日 8:00 输入 0.5、输出 2，等于原价再对折一层。缓存命中高峰 0.1、空闲 0.05。</p><div class="thumb"><img src="images/94f42518058c1449.jpg" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-21</span><a class="src" href="https://cloud.baidu.com/product/qianfan_home/model_3.html" target="_blank" rel="noopener noreferrer">cloud.baidu.com</a></div></article>
+  </div>
+  <div class="pager"><a class="pg" href="page10.html">← 上一页</a><span class="pgnum">11 / 12</span><a class="pg" href="page12.html">下一页 →</a></div>
+  <footer>
+    <span class="end">第 11/12 页 · 共 120 条 · 2026-12-10 15:32 更新</span>
+    <button class="refresh" onclick="location.reload()">刷新</button>
+  </footer>
+</div>
+<script>
+  document.querySelectorAll('.thumb img').forEach(function (im) {
+    if (im.complete && im.naturalWidth) im.classList.add('loaded');
+    else im.addEventListener('load', function () { im.classList.add('loaded'); });
+    im.addEventListener('error', function () {
+      var t = im.closest('.thumb');
+      if (t) t.remove();
+    });
+  });
+  // 每 15 分钟自动刷新，只在顶部时刷，避免打断阅读
+  setInterval(function () {
+    if (window.scrollY < 120) location.reload();
+  }, 15 * 60 * 1000);
+</script>
+</body>
+</html>

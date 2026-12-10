@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>动态</title>
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --fg: #f2f4f7;
+    --body: #a9b5c4;
+    --dim: #5c6572;
+    --accent: #4a9eff;
+    --line: rgba(255,255,255,.07);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px 100px; }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 32px 0 20px;
+    background: linear-gradient(var(--bg) 76%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  header h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+  header .sub { font-size: 12px; color: var(--dim); white-space: nowrap; }
+
+  .date-sep {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 30px 0 2px;
+    font-size: 12px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+  .date-sep span { color: #8a94a3; font-weight: 600; }
+  .date-sep em { font-style: normal; opacity: .6; }
+  .date-sep::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    transform: translateY(-3px);
+  }
+
+  /* ── 时间轴 ── */
+  .timeline { position: relative; padding-left: 26px; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    bottom: 12px;
+    width: 1.5px;
+    background: linear-gradient(to bottom,
+      rgba(74,158,255,.42) 0%,
+      rgba(255,255,255,.11) 12%,
+      rgba(255,255,255,.05) 72%,
+      rgba(255,255,255,0) 100%);
+  }
+  .post { position: relative; padding: 20px 0 24px; }
+  .post:last-child { padding-bottom: 4px; }
+  .post::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 27px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 1.5px solid #38424f;
+    transition: border-color .2s;
+  }
+  .post:hover::before { border-color: #5a6b80; }
+  .post.newest::before {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(74,158,255,.13);
+  }
+
+  .post h2 {
+    font-size: 19px;
+    font-weight: 650;
+    line-height: 1.42;
+    letter-spacing: -.01em;
+    margin-bottom: 8px;
+    color: var(--fg);
+  }
+  .post p { color: var(--body); margin-bottom: 3px; }
+
+  .thumb {
+    margin-top: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #14161a;
+    border: 1px solid rgba(255,255,255,.05);
+    max-height: 420px;
+  }
+  .thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transition: opacity .35s;
+  }
+  .thumb img.loaded { opacity: 1; }
+
+  .meta { margin-top: 12px; min-height: 1px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .when { color: var(--dim); font-size: 12.5px; letter-spacing: .01em; }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(74,158,255,.09);
+    transition: background .15s, color .15s;
+  }
+  .src:hover { background: rgba(74,158,255,.18); color: #8ec6ff; }
+  .src::before { content: "↗"; opacity: .65; font-size: 11px; }
+
+  .empty { padding: 80px 0; text-align: center; color: var(--dim); font-size: 14px; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--dim);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  footer .end { letter-spacing: .04em; }
+  .refresh {
+    background: none;
+    border: 1px solid var(--line);
+    color: #8a94a3;
+    font-size: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color .15s, color .15s;
+  }
+  .refresh:hover { border-color: rgba(255,255,255,.2); color: var(--fg); }
+
+  .pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+    font-size: 13px;
+  }
+  .pager .pg {
+    color: #6fb4ff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    transition: border-color .15s;
+  }
+  .pager .pg:hover { border-color: rgba(255,255,255,.25); }
+  .pager .pg.disabled { color: #3a424d; border-color: var(--line); }
+  .pager .pgnum { color: var(--dim); font-size: 12px; }
+
+  @media (max-width: 520px) {
+    .wrap { padding: 0 16px 80px; }
+    header { padding: 22px 0 14px; }
+    header h1 { font-size: 25px; }
+    .post h2 { font-size: 17.5px; }
+    body { font-size: 14.5px; }
+    .timeline { padding-left: 22px; }
+    .post::before { left: -22px; top: 25px; }
+    .thumb img { max-height: 260px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>动态</h1>
+    <span class="sub">120 条 · 6 图</span>
+  </header>
+  <div class="pager"><a class="pg" href="page9.html">← 上一页</a><span class="pgnum">10 / 12</span><a class="pg" href="page11.html">下一页 →</a></div>
+  <div class="timeline">
+  <div class="date-sep"><span>2026-11-23</span><em>2026-11-23</em></div><article class="post"><h2>凡人修仙传那支 PV 不是新季，慕兰之战年番排到 228 集</h2><p>昨晚发布会上放的《凡人修仙传》新 PV 叫「边界之战」，对应的是正在播的「慕兰之战」年番的高潮章节，不是新开的季番。这轮年番 2026 年 6 月 13 日开播、共 52 集、覆盖第 177 到 228 集，每周六 11:00 更新。</p><p>按下周六上 202 集、剩下 26 集算，走完是 2027 年 5 月 29 日。所以 200 集之后接什么，答案是先把慕兰之战打完——新篇章昨晚一个字没提。</p><div class="thumb"><img src="images/92ba74d0b8c5df10.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://www.ithome.com/1/030/749.htm" target="_blank" rel="noopener noreferrer">ithome.com</a></div></article><article class="post"><h2>OpenAI 今天放 5 万个免费 ChatGPT Plus 名额，中国大陆和香港除外</h2><p>11 月 16 日公告扩招，11 月 23 日（今天）开放申请，5 万个名额先到先得，中了给 12 个月 ChatGPT Plus，能带两个同机构的合作者，不含 API 额度。比夏天那轮少了 Pro 档，官方说实测大多数人用不满 Plus。</p><p>得是在职研究人员或博后，近三年在 arXiv / bioRxiv / ChemRxiv 上发过挂名论文，方向限生科、化学材料、计算机、地学、工程、数学、物理，机构还得在名单里；验证走 SheerID，不能挂 VPN，结算页要填卡（$0，只做验证）。</p><p>关键的一条在官方 researcher-access 页的可用地区那行：「All regions except China and Hong Kong」。国内的根本进不去申请，教育资格也不顶用——要的是所在机构在职研究身份加论文，不是教师资格证。截至今天 10:00 官方没有中国区开通的口径。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://openai.com/science/researcher-access/" target="_blank" rel="noopener noreferrer">openai.com</a></div></article><article class="post"><h2>OpenAI 的 API 现在按「能等多久」打折，等八小时便宜四成</h2><p>Responses API 的后台模式 11 月 17 日进了公测，多两个档：`completion_window` 设 `2h` 比 Standard 便宜 30%，设 `8h` 便宜 40%。落到数字上，GPT-6.2 Astra 从 $8/$40 变成 $5.60/$28 或 $4.80/$24，6.2 Sol 从 $2/$10 变成 $1.40/$7 或 $1.20/$6，缓存价跟着同比例降。</p><p>只有 Astra、Sol、6.1 Terra、6 Luna 四款；必须 `service_tier=default`（设 auto 要看 API 抽不抽到 Standard）；不能流式；跟 Batch 共用同一套限额；只能走 `v1/responses`，普通的 chat/completions 接口不支持。8h 档的 Astra（$4.80/$24）其实比 Batch（$4/$20）还贵一点，胜在 batch 跑不了多轮 agent。</p><p>另外从 6.2 起新模型不再提供 flex 半价档——以前跑后台活靠的就是它，现在长任务只剩 Batch 和这两个窗口。官方定价页上 gpt-5.6-sol 仍是 $4/$20，促销没提前结束。</p><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://developers.openai.com/api/docs/guides/background" target="_blank" rel="noopener noreferrer">developers.openai.com</a></div></article><article class="post"><h2>LinkModel 黑五今天开跑，GPT-6.2 Sol 卖到官方促销价的不到四成</h2><p>活动到太平洋时间 12 月 2 日 23:59（北京时间 12 月 3 日 15:59），八款模型自动打折：GPT-6.2 Sol $1.50 / $7.50、6.2 Astra $6 / $30，各比官方挂牌低 25%。Sol 那档只有 OpenAI 自己促销价（到 11-30 的 $4 / $20）的 37.5%，是眼下最低的一条接入路径。OpenAI 兼容地址 `https://api.linkmodel.ai/v1`，模型 ID `gpt-6.2-sol`，新号送 $1、不用绑卡。</p><p>但它是转售商不是官方，限流和长期可用性都没有承诺，别把主链路压上去。</p><p>DeepSeek V4.1 Flash 那边反倒不划算：按「官方费用的 68%」收，官方高峰 2 / 8 元，折下来 1.36 / 5.46 元，比火山方舟低优档的 1 / 4 元和 OpenCode 六折的 0.80 / 3.21 元都贵。</p><div class="thumb"><img src="images/cf1f03df576f909f.webp" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://www.linkmodel.ai/blog/black-friday-bonus" target="_blank" rel="noopener noreferrer">linkmodel.ai</a></div></article><article class="post"><h2>IteraCompute 的免费额度明天下午四点收口，截止前充一块钱就能永久留下</h2><p>这家自建 GPU 的小厂用 `Auto` 这个模型名做免费路由，背后轮换 Qwen3.8-27B、DeepSeek V4.1 这类开源模型。邮箱验证就开通、不用绑卡，每月 3000 万 token、128K 上下文，OpenAI 兼容地址 `https://api.iteracompute.com/v1`。免费期到北京时间 11 月 24 日 16:00。</p><p>截止前只要有一笔已完成到账的充值（净额大于 0，哪怕不到 10 美元），免费档 30M/月就终身保留；充到 10 美元升 100M，50 美元升 300M。过了这个点再充，不再给升级。</p><p>输出上限 8192 token、每账号同时只能排一个请求、跑的是闲置算力，忙时排队且没有延迟承诺，也没有零数据保留保证。</p><div class="thumb"><img src="images/5efad87f919e54e6.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-23</span><a class="src" href="https://iteracompute.com/free/" target="_blank" rel="noopener noreferrer">iteracompute.com</a></div></article><div class="date-sep"><span>2026-11-22</span><em>2026-11-22</em></div><article class="post"><h2>B站发布会开完，凡人跟牧神记只有一支预告，没给档期</h2><p>今晚 19:30 那场，重头是三体短篇集《平行之境》（六部独立短片）、雾山五行院线电影《封界大战》、罗小黑前传《蓝溪镇》、灵笼续篇《落子无悔》；凡人修仙传、牧神记跟其他 3D 年番一起，只放了支新预告。</p><p>凡人的最后一条是今天 11:00 的慕兰之战表情包，牧神记照旧「每周日 11:00 热播中」，到 22:00 没有新一季或新篇章的档期公告。</p><p>牧神记按平台排期共 115 集、今天到 110，周更还剩五集，走完是 12 月 27 日；凡人播到 201 集——之后接什么，会上一个字没提。</p><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://www.163.com/tech/article/LCCC51RF00099F4I.html" target="_blank" rel="noopener noreferrer">163.com</a></div></article><article class="post"><h2>Qwen4-Max 在 Together 上七折，今天是最后一天</h2><p>Together AI 11 月 20 日把 Qwen4-Max 挂上 serverless（模型串 `Qwen/Qwen4-Max`，1M 上下文、能读图），首发七折到 11 月 22 日：输入 $1.05 / 输出 $3.15 每百万 token、缓存 $0.0525。按今天 6.6933 的汇率折 7.03 元 / 21.08 元，百炼同款挂牌 10 元 / 30 元——它的原价 $1.50/$4.50 跟百炼几乎持平，便宜的只是这三成。</p><p>到期日两处写得不一样，官方博客写「through November 22, 2026」，价目表那行标「valid until 11/23/2026」，都没给时点和时区，按今天算最稳。</p><p>请求必须走流式，思考默认开启、思维链按输出 token 计费，要绑卡美元预充。真要用这个型号，百炼新用户的 100 万 token 免费额度更省（限华北2 北京、90 天内有效）。</p><div class="thumb"><img src="images/551d464997dcc866.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://www.together.ai/blog/qwen4-max" target="_blank" rel="noopener noreferrer">together.ai</a></div></article><article class="post"><h2>GPT-6.2 Astra 没有降到半价，那个 $4/$20 是批量推理那一栏</h2><p>今天有资讯站说 OpenAI 把 GPT-6.2 Astra 从 $8/$40 降到 $4/$20、限期到 1 月 15 日。回官方核：定价页 Standard 栏仍是 $8 输入 / $40 输出（缓存 $0.40），模型页写的也是 $8/$40、没有任何促销字样，changelog 最新一条停在 11 月 19 日的语音模型。</p><p>$4/$20 确实出现在官方页面上，但那是 Batch（批量推理）那一栏的数字，批量本来就是 Standard 的五折——不是降价，走 /v1/batch 异步提交才按这个价，标准文本调用吃不到。定价页上唯一还挂着的促销说明是 GPT-5.6 Sol 到 11 月 30 日。</p><p>截至今天 16:00，官方没有任何 Astra 降价的口径。</p><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener noreferrer">developers.openai.com</a></div></article><article class="post"><h2>OpenCode 把 GLM 5.3 和 DeepSeek V4.1 Flash 砍到六折，不用它的客户端也能接</h2><p>OpenCode Console 按量计费里这两款降价 60%，官方模型页标的是「60% off」：DeepSeek V4.1 Flash 输入 $0.12 / 输出 $0.48 每百万，缓存读 $0.0024；GLM 5.3 输入 $0.56 / 输出 $1.76。按 6.69 的汇率折成 0.80 元 / 3.21 元，比火山方舟低优档的 1 元 / 4 元还低一截。官方没写截止日。</p><p>有原生接口，地址 https://opencode.ai/inference/openai/v1/chat/completions，模型 ID 照抄 `deepseek-v4.1-flash` 和 `glm-5.3`，文档明确区分过——只有标 Free 的那几款免费模型必须走 OpenCode 客户端，付费模型任何客户端都能用。</p><p>要绑卡并预充额度，每次充额度收 4.6% 加 $0.31 的处理费，算上这笔才和方舟低优拉开一点点，别小额反复充；文档页上的旧价表（$0.30/$1.20）还没跟着改，以模型页为准。</p><div class="thumb"><img src="images/a49c42be2daa22a6.png" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://opencode.ai/console/models" target="_blank" rel="noopener noreferrer">opencode.ai</a></div></article><article class="post"><h2>OpenRouter 那五款「今天新上」的免费模型，其实几个月前就在了</h2><p>今天有整理稿说 OpenRouter 新加了 Nemotron 3 Ultra、3.5 Super VL、Lightning、Flint、Particle-1 五款免费模型。回官方 `/api/v1/models` 查 `created` 时间戳：五款的免费版分别是 6 月 4 日、10 月 15 日、8 月 11 日、10 月 22 日、10 月 29 日上的，没有一款是今天的事。今天列表里零价的模型一共 14 个（还有一个 `openrouter/free` 随机路由），其中最值得关注的是 `nvidia/nemotron-3-ultra-550b-a55b:free`——550B 总参、55B 激活，免费版标 1M 上下文，付费版标的反而只有 262K。</p><p>限额卡在平台层，跟模型无关，免费档 20 次/分、50 次/天，历史累计充值满 10 美元才升到 1000 次/天，所以只适合当兜底或夜里批量跑。base_url 填 https://openrouter.ai/api/v1，模型名照抄带 `:free` 的那一串。</p><div class="thumb"><img src="images/ffb240646cad1871.jpg" loading="lazy" alt=""></div><div class="meta"><span class="when">2026-11-22</span><a class="src" href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener noreferrer">openrouter.ai</a></div></article>
+  </div>
+  <div class="pager"><a class="pg" href="page9.html">← 上一页</a><span class="pgnum">10 / 12</span><a class="pg" href="page11.html">下一页 →</a></div>
+  <footer>
+    <span class="end">第 10/12 页 · 共 120 条 · 2026-12-10 15:32 更新</span>
+    <button class="refresh" onclick="location.reload()">刷新</button>
+  </footer>
+</div>
+<script>
+  document.querySelectorAll('.thumb img').forEach(function (im) {
+    if (im.complete && im.naturalWidth) im.classList.add('loaded');
+    else im.addEventListener('load', function () { im.classList.add('loaded'); });
+    im.addEventListener('error', function () {
+      var t = im.closest('.thumb');
+      if (t) t.remove();
+    });
+  });
+  // 每 15 分钟自动刷新，只在顶部时刷，避免打断阅读
+  setInterval(function () {
+    if (window.scrollY < 120) location.reload();
+  }, 15 * 60 * 1000);
+</script>
+</body>
+</html>
