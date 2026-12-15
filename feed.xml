@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>DeepSeek 1214 的权重以 MIT 开源，OpenRouter 上第三方端点把输出价压到官方的六分之一</title><link>https://kmemei.github.io/feed/#p-6ba74af8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6ba74af8</guid><pubDate>Tue, 15 Dec 2026 13:04:00 +0800</pubDate><description>Hugging Face 模型卡现读 763B 参数、MIT 许可、1M 上下文；这个体量本机跑不动，只能用托管。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>可灵 4.5 Preview 开放会员，45 秒一条、1080p 最低 0.57 元/秒</title><link>https://kmemei.github.io/feed/#p-5c963dc9</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5c963dc9</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>12 月 14 日晚发布，今天向会员开放，单次最长 45 秒，提示词上限 1.6 万 token，带样片模式，先用 480p 低成本试镜头，定了再转 1080p 正片。官网挂的是会员生成低至 0.11 元/秒；可灵给每日经济新闻的口径是 480p 最低 0.11、1080p 最低 0.57 元/秒，45 秒分别约 4.95 和 25.65 元，具体按会员档位扣。
+
+API 只对部分企业客户和开发者开放，支持 MCP 和 CLI，公开的 API 价目还没挂出来。同样 1080P，百炼上 HappyWan 是每秒 1.2 元、45 秒 54 元。
+
+出处：https://klingai.com/cn/pricing</description></item><item><title>苹果国行 Apple 智能今天上线，Mac 要 M1 以上、iPhone 要 16 起</title><link>https://kmemei.github.io/feed/#p-f3eee232</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f3eee232</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>首批功能随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 今天推送，实时翻译、写作工具、视觉智能、照片消除、智绘表情、通知摘要和邮件摘要都在里面。苹果和阿里合作，Siri、写作工具和视觉智能可以调千问，登录千问账户或走 Apple 登录都行。
+
+手机要 iPhone 16 及以后、15 Pro / Pro Max、iPhone Air 或 Duo，Mac 要 M1 及以上芯片，Siri 和设备语言设成英文或简体中文；这次不含 Siri AI 和 WWDC 2026 说的那批下一代功能。
+
+出处：https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/</description></item><item><title>DeepSeek 1214 的权重以 MIT 开源，OpenRouter 上第三方端点把输出价压到官方的六分之一</title><link>https://kmemei.github.io/feed/#p-6ba74af8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6ba74af8</guid><pubDate>Tue, 15 Dec 2026 13:04:00 +0800</pubDate><description>Hugging Face 模型卡现读 763B 参数、MIT 许可、1M 上下文；这个体量本机跑不动，只能用托管。
 
 OpenRouter 今天 13 点有 26 个端点、20 家 provider，DeepSeek 官方端点还是每百万 token $0.15/$0.60；最便宜的 fp4 档报 $0.017/$0.50，另有一档 fp4 报 $0.08/$0.10，量化档的能力和价格都没稳定承诺，拿它跑长任务前先用小样本对一遍。
 
@@ -205,14 +213,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 声明给的唯一合法路径是走官方渠道完成申请、签约、开通与调用。
 
-出处：https://www.ithome.com/1/036/888.htm</description></item><item><title>OpenRouter 上挂了个匿名的免费模型，1M 上下文，还能读 PDF 和音频</title><link>https://kmemei.github.io/feed/#p-3835bebf</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3835bebf</guid><pubDate>Sat, 05 Dec 2026 10:02:00 +0800</pubDate><description>12 月 4 日上架的 `stealth/tinsel-alpha`，输入输出标价都是 0，上下文 1,048,576 token、单次最多出 94 万，文本、图片、视频、PDF、音频都能当输入。
-
-官方简介写它是给高频编码和工具调用用的小模型，让大模型做规划、它来执行改代码、调工具、从文档里抠信息这些单步；支持 tools / tool_choice 和 JSON schema 结构化输出，推理强制开、只留 max 一档，简单活也会多烧一堆思考 token。
-
-供应商栏只写「Stealth」，匿名，请求和回复可能被这家留存但不用于训练。这类匿名预览随时可能撤下或者揭晓真身，前面几款分别揭出来是 Meta 的 Muse Ember 和 MiniMax M3.1 Flash。近三天可用率 99.98%，目前只有这一家 provider。
-
-出处：https://openrouter.ai/stealth/tinsel-alpha</description></item><item><title>零价的 DeepSeek V4.1 Flash 延到明年 1 月底，同池的 GLM-5.3-Flash 到期下架</title><link>https://kmemei.github.io/feed/#p-291fb6f7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-291fb6f7</guid><pubDate>Sat, 05 Dec 2026 08:06:00 +0800</pubDate><description>Openference 的免费页现在把 `DeepSeek-V4.1-Flash-1017-Free` 的最后一个免费日写成 2027 年 1 月 31 日（UTC，含当天），11 月 19 日的网页存档里同一格还是 2026 年 12 月 31 日。官方文档的 changelog 最新一条停在 12 月 3 日的接口修复，没提免费期，变的就是这一处日期。
-
-`GLM-5.3-Flash-Free` 按原计划在 12 月 4 日结束，模型列表里已经查不到这一条，价格表上那行还留着，页头的核验日期也停在 11 月 18 日。空出来的位置换成两个带 Uncensored 后缀的免费条目，`Qwen4-35B-A3B-Uncensored-Free` 到 12 月 11 日、`Inkling-2-Mini-Uncensored-Free` 到 12 月 31 日，都是 256K 上下文、能看图、能调工具，官方没写它们和官方权重的差别。
-
-出处：https://openference.com/free-ai-api</description></item></channel></rss>
+出处：https://www.ithome.com/1/036/888.htm</description></item></channel></rss>
