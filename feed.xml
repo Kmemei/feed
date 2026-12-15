@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>可灵 4.5 Preview 开放会员，45 秒一条、1080p 最低 0.57 元/秒</title><link>https://kmemei.github.io/feed/#p-5c963dc9</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5c963dc9</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>12 月 14 日晚发布，今天向会员开放，单次最长 45 秒，提示词上限 1.6 万 token，带样片模式，先用 480p 低成本试镜头，定了再转 1080p 正片。官网挂的是会员生成低至 0.11 元/秒；可灵给每日经济新闻的口径是 480p 最低 0.11、1080p 最低 0.57 元/秒，45 秒分别约 4.95 和 25.65 元，具体按会员档位扣。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>WorkBuddy 把 DeepSeek V4.1 Flash 的免费期延到 12 月 31 日，模型换成 1214 版</title><link>https://kmemei.github.io/feed/#p-bd6a2f17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-bd6a2f17</guid><pubDate>Tue, 15 Dec 2026 21:05:00 +0800</pubDate><description>官方 X 上一轮说的是 12 月 1 日到 14 日免费，12 月 14 日（北京时间 15 日凌晨 2 点 56 分）置顶的新帖改成「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December」，账号另一条写「FREE on WorkBuddy until December 31」。国际版定价页的 Free 档热门模型列表里也列着 DeepSeek-V4.1-Flash。
+
+DeepSeek 12 月 14 日刚把 V4.1 Flash 迭代到 1214 版，API 调用名和价格不变。WorkBuddy 这次没说免费到当天几点、有没有并发或次数限制，帖子下有人反映客户端里只看到 1017；国内版是否同步也没提。
+
+出处：https://x.com/WorkBuddy_AI/status/2132550219271479469</description></item><item><title>可灵 4.5 Preview 开放会员，45 秒一条、1080p 最低 0.57 元/秒</title><link>https://kmemei.github.io/feed/#p-5c963dc9</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5c963dc9</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>12 月 14 日晚发布，今天向会员开放，单次最长 45 秒，提示词上限 1.6 万 token，带样片模式，先用 480p 低成本试镜头，定了再转 1080p 正片。官网挂的是会员生成低至 0.11 元/秒；可灵给每日经济新闻的口径是 480p 最低 0.11、1080p 最低 0.57 元/秒，45 秒分别约 4.95 和 25.65 元，具体按会员档位扣。
 
 API 只对部分企业客户和开发者开放，支持 MCP 和 CLI，公开的 API 价目还没挂出来。同样 1080P，百炼上 HappyWan 是每秒 1.2 元、45 秒 54 元。
 
@@ -207,10 +211,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 发布稿里写的联动是飞书、百度网盘、ComfyUI、Blender，桌面 Agent 还能操作浏览器找参考、批量跑任务；下载页只写了「连接本地素材文件夹，和桌面 Agent 一起在画布中创作」，这些工具具体怎么接、要不要会员都没细说。
 
-出处：https://jimeng.jianying.com/ai-tool/desktop</description></item><item><title>火山引擎说 Seedance 的 API 只有官方一条路，五家转售公司已被限流封号</title><link>https://kmemei.github.io/feed/#p-de9929a6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-de9929a6</guid><pubDate>Sat, 05 Dec 2026 12:09:00 +0800</pubDate><description>12 月 4 日火山引擎发了「Seedance API 转售事件声明」，说近期收到上海警方的协查通知，有群众因为买非官方的 Seedance API 被骗 700 余万元。声明里写，市场上打着「火山 Seedance 模型接口」「Seedance 低价中转接口」「代充代调 Seedance API」旗号的公司都不是官方授权接入，任何声称提供 Seedance API 服务的行为都构成对火山引擎和 Seedance 的侵权。
-
-被点名采取措施的是北京溪竹畔科技、绵阳星算纪科技、保定市青磊科技、青磊科技集团、厦门诸云纵横五家，措施包括限流、封号、违规索赔和法律诉讼；声明没说这五家和那起诈骗案有关，处理的是违约转售。过去半年火山引擎按服务协议追责的 API 转售行为有 100 余起。
-
-声明给的唯一合法路径是走官方渠道完成申请、签约、开通与调用。
-
-出处：https://www.ithome.com/1/036/888.htm</description></item></channel></rss>
+出处：https://jimeng.jianying.com/ai-tool/desktop</description></item></channel></rss>
