@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>PixVerse V7 的 API 开放，60 秒带声音一条出，1080p 每秒 32 积分</title><link>https://kmemei.github.io/feed/#p-46521637</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-46521637</guid><pubDate>Wed, 16 Dec 2026 13:08:00 +0800</pubDate><description>12 月 15 日发布的 V7 已经在 PixVerse 的 API 平台开放，模型 ID 是 `v7`，单次 3 到 60 秒，480p、720p、1080p、2K 四档，8 种画幅，提示词里写分镜可以一次出多镜头；原生音频跟画面一起出，参考图和参考音频不额外收钱，参考视频按实际秒数加进计费。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenCode 把 DeepSeek V4.1 Flash 1214 设成免费档，上下文压到 200K</title><link>https://kmemei.github.io/feed/#p-5ed0f23f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5ed0f23f</guid><pubDate>Wed, 16 Dec 2026 17:14:00 +0800</pubDate><description>OpenCode 官方 12 月 15 日发帖说 DeepSeek V4.1 Flash 1214 在 OpenCode 里免费，文档写的是「free on OpenCode for a limited time」，没给结束日，也没写每日次数上限。免费档 `deepseek-v4.1-flash-free` 的输入、输出和缓存读都是 $0，模型清单里上下文 200K、单次最多出 32K，付费版是 1M / 384K；支持工具调用、结构化输出和图片输入，用的 provider 零保留、不拿数据训模型。
+
+官方文档写明免费聊天模型只能在 OpenCode 客户端里调，换别的客户端要用付费档或 Go 订阅。付费按量档也升到 1214，六折价还是 $0.12/$0.48；另外挂了两档限时提速线，Fast $0.60/$2.40、Ultra Fast $1.20/$4.80。
+
+出处：https://opencode.ai/docs/console/models</description></item><item><title>PixVerse V7 的 API 开放，60 秒带声音一条出，1080p 每秒 32 积分</title><link>https://kmemei.github.io/feed/#p-46521637</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-46521637</guid><pubDate>Wed, 16 Dec 2026 13:08:00 +0800</pubDate><description>12 月 15 日发布的 V7 已经在 PixVerse 的 API 平台开放，模型 ID 是 `v7`，单次 3 到 60 秒，480p、720p、1080p、2K 四档，8 种画幅，提示词里写分镜可以一次出多镜头；原生音频跟画面一起出，参考图和参考音频不额外收钱，参考视频按实际秒数加进计费。
 
 价格按积分算，225 积分等于 1 美元。480p 每秒 8 积分（约 $0.036），720p 16（$0.071），1080p 32（$0.142，约 0.95 元），2K 60（$0.267）；一条 60 秒 1080p 约 $8.5。
 
@@ -209,10 +213,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 按今天 7.23 的汇率，GLM 5.3 折 4.55 元输入、18.22 元输出，比智谱官方的 8 元 / 28 元低四成多和三成五；GLM 5.3 Flash 折 0.72 / 2.89 元，跟官方 0.8 / 2.8 元基本打平。接口同时认 OpenAI 和 Anthropic 两种格式，只有 API、没有网页控制台，也没有免费试用。
 
-出处：https://www.hetzner.com/ai/inference-api/</description></item><item><title>腾讯混元 3D 3.6 后天起分三档计费，纹理生成从 6 元一次降到 2.4 元</title><link>https://kmemei.github.io/feed/#p-2a3713fc</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2a3713fc</guid><pubDate>Sun, 06 Dec 2026 14:02:00 +0800</pubDate><description>腾讯云 12 月 6 日 12:41 发的公告，12 月 8 日 0 点起混元 3D 3.6（Hy3D 3.6）和 Hy3D Texture 3.6 的积分扣减按标准、高清、8K 超清三档拆开，档位跟接口里 tex_res、texture_resolution 选的 2K/4K/8K 一一对应。公告写明只改积分档位划分、不动积分单价，已有折扣和已购资源按原规则继续生效；Hy3D 系列现在 1 积分 0.12 元，价目页现读得到。
-
-多数档位往下走。多图生几何 45 积分降到 25，5.4 元变 3 元；文生高模几何 45 到 30，5.4 元变 3.6 元；多图生几何加纹理的 2K/4K 档 75 到 45，9 元变 5.4 元；文生高模加纹理 2K/4K 75 到 50，9 元变 6 元；纹理单独生成 2K/4K 从 50 到 20，6 元变 2.4 元，8K 从 50 到 35，6 元变 4.2 元。
-
-8K 的几何加纹理组合档反而涨了点，单图 55 到 60 积分（6.6 元变 7.2），多图 75 到 60（9 元变 7.2），文生高模 75 到 65（9 元变 7.8）。单图生几何还是 25 积分、3 元，没动。
-
-出处：https://cloud.tencent.com/announce/detail/2611</description></item></channel></rss>
+出处：https://www.hetzner.com/ai/inference-api/</description></item></channel></rss>
