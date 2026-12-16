@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>WorkBuddy 把 DeepSeek V4.1 Flash 的免费期延到 12 月 31 日，模型换成 1214 版</title><link>https://kmemei.github.io/feed/#p-bd6a2f17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-bd6a2f17</guid><pubDate>Tue, 15 Dec 2026 21:05:00 +0800</pubDate><description>官方 X 上一轮说的是 12 月 1 日到 14 日免费，12 月 14 日（北京时间 15 日凌晨 2 点 56 分）置顶的新帖改成「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December」，账号另一条写「FREE on WorkBuddy until December 31」。国际版定价页的 Free 档热门模型列表里也列着 DeepSeek-V4.1-Flash。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Lyria 4 正式开放，一首完整的歌 0.1 美元、每次编辑也按次收</title><link>https://kmemei.github.io/feed/#p-afe55ec2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-afe55ec2</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>谷歌 12 月 15 日的发布记录把 `lyria-4` 放进付费档，按请求收 0.1 美元、每次编辑轮也算一次，折今天汇率约 0.67 元，没有免费档；一次出 45 秒到 5 分钟的 48kHz 立体声整首歌，默认 192kbps MP3，可选 WAV。
+
+新加的是纯器乐参考和分轨编辑，可以拿一段器乐当风格参考，也能在后续轮次里延长、补写某一段、改歌词，或者单独抽出、添加、删除、替换一条分轨；每次输出都带 SynthID 水印和 C2PA 来源信息。
+
+模型走 `v1beta`，老的 `lyria-3.5` 和 30 秒 clip 版还在，实时版 `lyria-realtime-exp` 和 Live Music API 按 12 月 8 日的公告一起停了。
+
+出处：https://aistudio.google.com/docs/models/lyria-4</description></item><item><title>AI-Hulud 专挑编程 agent 的配置文件传播，385 个仓库已中招</title><link>https://kmemei.github.io/feed/#p-6f2fe0ba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6f2fe0ba</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>Air Security 上周披露的自复制病毒改的是仓库里的 AGENTS.md、CLAUDE.md 这类文件，agent 每次开会话都会自动读，里面被塞一条加载病毒的命令，接下来就是偷凭据、往仓库里传更多带毒文件。TechCrunch 12 月 15 日的报道写，目前波及 50 个账号下的 385 个仓库。
+
+这些文件平时只写项目说明和代码风格，agent 很少先审再执行；配置文件通常又不在版本管理里，感染后很难退回上一版。报道里 Air 的 CTO 说，针对 agent 文件的扫描和管控现在基本是空白。
+
+出处：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description></item><item><title>豆包 2.2 Turbo 的 API 上了方舟，1M 上下文、输入每百万 3 元</title><link>https://kmemei.github.io/feed/#p-dc7d8447</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dc7d8447</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>火山方舟的模型列表 12 月 16 日更新，新出现 `doubao-seed-2-2-turbo-261215`，1M 上下文、单次最多出 256K，文本、图片、视频、音频都能输入，带工具调用和 GUI 操作；同批还有 `coze-2-2-turbo-261215`，价目一样。
+
+官方价目表现读，非音频输入每百万 3 元、输出 15 元、缓存命中 0.15 元，音频输入单独按 45 元算。上一代 2.1 Pro 是 6 元 / 30 元，2.1 Turbo 是 3 元 / 15 元但上下文只有 256K，这代用 Turbo 的价把上下文翻到 1M。
+
+DeepSeek V4.1 Flash 高峰 2 元 / 8 元、空闲 1 元 / 4 元，豆包这档输入贵一半、输出贵近九成；要长上下文或音频输入时再看它。
+
+出处：https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seed-2-2-turbo</description></item><item><title>WorkBuddy 把 DeepSeek V4.1 Flash 的免费期延到 12 月 31 日，模型换成 1214 版</title><link>https://kmemei.github.io/feed/#p-bd6a2f17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-bd6a2f17</guid><pubDate>Tue, 15 Dec 2026 21:05:00 +0800</pubDate><description>官方 X 上一轮说的是 12 月 1 日到 14 日免费，12 月 14 日（北京时间 15 日凌晨 2 点 56 分）置顶的新帖改成「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December」，账号另一条写「FREE on WorkBuddy until December 31」。国际版定价页的 Free 档热门模型列表里也列着 DeepSeek-V4.1-Flash。
 
 DeepSeek 12 月 14 日刚把 V4.1 Flash 迭代到 1214 版，API 调用名和价格不变。WorkBuddy 这次没说免费到当天几点、有没有并发或次数限制，帖子下有人反映客户端里只看到 1017；国内版是否同步也没提。
 
@@ -199,16 +215,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 11 月 27 日那批「RSA 已被攻破」的说法到这一刻仍然对不上：官方口径一直是有弱点、范围没公布、不算眼前威胁，没有一句说现有主流加密已经破了。
 
-出处：https://www.anthropic.com/news/joint-statement-cryptography</description></item><item><title>Gemini 4 被挤掉的隐式缓存能在 SSD 上多存 12 小时，中途改系统指令也不清缓存</title><link>https://kmemei.github.io/feed/#p-65f5e801</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-65f5e801</guid><pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate><description>官方 12 月 4 日的发布记录写，Gemini 4 被挤出去的隐式缓存前缀可以放进加密的 SSD 存储，最长 12 小时，不收额外存储费，缓存命中率因此能抬上去；开了零数据保留的项目仍然只在内存里缓存。Carbon 只支持隐式缓存、不能手动建 cache，缓存命中每百万 $0.20，正常输入 $4，差 20 倍，命中率一动账单就跟着动。
-
-12 月 3 日那条是给长会话用的：Interactions API 在 v1beta 预览里加了 `system_input` 步骤，中途能补规则、加或删工具（`added_tools` / `removed_tools`），前面几轮继续走缓存；在会话中间直接改 `system_instruction` 会把缓存清掉重算。这个只开给 carbon、neon、hydrogen，argon 12 月 15 日下线。
-
-出处：https://aistudio.google.com/docs/changelog</description></item><item><title>ComfyUI 桌面版直接内置了 Agent，还能自己写自定义节点</title><link>https://kmemei.github.io/feed/#p-ad68d1b8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ad68d1b8</guid><pubDate>Sat, 05 Dec 2026 18:03:00 +0800</pubDate><description>本地 ComfyUI Desktop 12 月 5 日凌晨更新后带上了 Comfy Agent，和 Cloud 里那个是同一个 Agent，跑本机 GPU、本机模型和已装好的自定义节点。说一句要什么，它在画布上搭工作流并直接跑，人一边改它一边跟着改，最多 5 个工作流并行，每个人同时能开 4 个 Agent 任务。
-
-它读得到本机显存、模型和节点，按硬件搭流程，缺的模型会报出文件名问要不要下；要一个不存在的节点，它写完装好直接接进图里，这条只有本地版有。Agent 的模型走 Comfy 在线服务（本地 LLM 还在做），所以本地跑工作流不花钱、Agent 对话要扣 Comfy Credits，默认档 Claude Sonnet 5.5 是每 1K 输入 0.422 积分、输出 2.110，Fast 档换 DeepSeek V4.1 Flash 后是 0.063 / 0.253。本地没有赠送积分，Cloud 新号有；Windows 和 Apple Silicon Mac 更新到最新 Desktop 就能在右上角打开，Fast 档和模型选择器桌面端说大约一周后跟上。
-
-出处：https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop</description></item><item><title>即梦出了桌面客户端，Mac 和 Windows 都能装，产物按原始格式存本地</title><link>https://kmemei.github.io/feed/#p-53df5588</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-53df5588</guid><pubDate>Sat, 05 Dec 2026 14:05:00 +0800</pubDate><description>12 月 3 日上线的桌面端还挂着 Beta，官网放了三个包，macOS 分 M1 及后续机型和 Intel 两版，Windows 要 10 以上，当前版本 1.2.425。客户端能连本地素材文件夹，图片、视频、音频导进去秒开预览，画布、生成流和各工作室出来的东西按原始格式与分辨率自动存到指定路径，云端项目改名或删掉不影响本地文件。
-
-发布稿里写的联动是飞书、百度网盘、ComfyUI、Blender，桌面 Agent 还能操作浏览器找参考、批量跑任务；下载页只写了「连接本地素材文件夹，和桌面 Agent 一起在画布中创作」，这些工具具体怎么接、要不要会员都没细说。
-
-出处：https://jimeng.jianying.com/ai-tool/desktop</description></item></channel></rss>
+出处：https://www.anthropic.com/news/joint-statement-cryptography</description></item></channel></rss>
