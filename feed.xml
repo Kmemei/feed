@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Lyria 4 正式开放，一首完整的歌 0.1 美元、每次编辑也按次收</title><link>https://kmemei.github.io/feed/#p-afe55ec2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-afe55ec2</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>谷歌 12 月 15 日的发布记录把 `lyria-4` 放进付费档，按请求收 0.1 美元、每次编辑轮也算一次，折今天汇率约 0.67 元，没有免费档；一次出 45 秒到 5 分钟的 48kHz 立体声整首歌，默认 192kbps MP3，可选 WAV。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>PixVerse V7 的 API 开放，60 秒带声音一条出，1080p 每秒 32 积分</title><link>https://kmemei.github.io/feed/#p-46521637</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-46521637</guid><pubDate>Wed, 16 Dec 2026 13:08:00 +0800</pubDate><description>12 月 15 日发布的 V7 已经在 PixVerse 的 API 平台开放，模型 ID 是 `v7`，单次 3 到 60 秒，480p、720p、1080p、2K 四档，8 种画幅，提示词里写分镜可以一次出多镜头；原生音频跟画面一起出，参考图和参考音频不额外收钱，参考视频按实际秒数加进计费。
+
+价格按积分算，225 积分等于 1 美元。480p 每秒 8 积分（约 $0.036），720p 16（$0.071），1080p 32（$0.142，约 0.95 元），2K 60（$0.267）；一条 60 秒 1080p 约 $8.5。
+
+同样 1080p，可灵 4.5 会员价最低 0.57 元/秒、HappyWan 在百炼 1.2 元/秒、Seedance 2.5 3.74 元/秒；PixVerse 按量 0.95 元/秒，不用先买会员。官方说它在 Artificial Analysis 的盲测里拿到文生视频第一、图生视频并列第一，这是官方口径。
+
+出处：https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0</description></item><item><title>Lyria 4 正式开放，一首完整的歌 0.1 美元、每次编辑也按次收</title><link>https://kmemei.github.io/feed/#p-afe55ec2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-afe55ec2</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>谷歌 12 月 15 日的发布记录把 `lyria-4` 放进付费档，按请求收 0.1 美元、每次编辑轮也算一次，折今天汇率约 0.67 元，没有免费档；一次出 45 秒到 5 分钟的 48kHz 立体声整首歌，默认 192kbps MP3，可选 WAV。
 
 新加的是纯器乐参考和分轨编辑，可以拿一段器乐当风格参考，也能在后续轮次里延长、补写某一段、改歌词，或者单独抽出、添加、删除、替换一条分轨；每次输出都带 SynthID 水印和 C2PA 来源信息。
 
@@ -209,10 +215,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 8K 的几何加纹理组合档反而涨了点，单图 55 到 60 积分（6.6 元变 7.2），多图 75 到 60（9 元变 7.2），文生高模 75 到 65（9 元变 7.8）。单图生几何还是 25 积分、3 元，没动。
 
-出处：https://cloud.tencent.com/announce/detail/2611</description></item><item><title>保护互联网的那批密码学，弱点是这两家实验室自己测出来的</title><link>https://kmemei.github.io/feed/#p-c3553e49</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c3553e49</guid><pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate><description>Anthropic 和 OpenAI 12 月 5 日的联合声明写，过去几个月两家在测试未发布的模型时，各自发现了保护互联网的部分密码学里的弱点。弱点在底层数学里一直存在，不影响 NIST 的抗量子标准（那套标准靠的是另一套数学），对公众也没有眼前威胁；发现已经报给美国政府，12 月 2 日那份催着赶紧往抗量子迁移的公告指的就是这批发现。
-
-两家把自己系统的迁移计划从「还要几年」提前到 2027 年上半年，关键系统更早迁完；具体方法和发现时间线不公开，内部访问收紧，商业和内部模型上也加了对「帮着研发新攻击」的防护。
-
-11 月 27 日那批「RSA 已被攻破」的说法到这一刻仍然对不上：官方口径一直是有弱点、范围没公布、不算眼前威胁，没有一句说现有主流加密已经破了。
-
-出处：https://www.anthropic.com/news/joint-statement-cryptography</description></item></channel></rss>
+出处：https://cloud.tencent.com/announce/detail/2611</description></item></channel></rss>
