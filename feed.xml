@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenCode 把 DeepSeek V4.1 Flash 1214 设成免费档，上下文压到 200K</title><link>https://kmemei.github.io/feed/#p-5ed0f23f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5ed0f23f</guid><pubDate>Wed, 16 Dec 2026 17:14:00 +0800</pubDate><description>OpenCode 官方 12 月 15 日发帖说 DeepSeek V4.1 Flash 1214 在 OpenCode 里免费，文档写的是「free on OpenCode for a limited time」，没给结束日，也没写每日次数上限。免费档 `deepseek-v4.1-flash-free` 的输入、输出和缓存读都是 $0，模型清单里上下文 200K、单次最多出 32K，付费版是 1M / 384K；支持工具调用、结构化输出和图片输入，用的 provider 零保留、不拿数据训模型。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Seedance 2.6 发布，国际站先挂出价目，Flash 720p 五秒 0.80 美元</title><link>https://kmemei.github.io/feed/#p-a1b265fd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a1b265fd</guid><pubDate>Wed, 16 Dec 2026 21:07:00 +0800</pubDate><description>字节 12 月 16 日在上海 FORCE 原动力大会发布 Seedance 2.6，分旗舰版和 Flash 版，升级集中在参考、编辑和延长这些多模态任务，会上说本周上线、API 近期开放。到今晚 21 点，国内方舟的模型列表和价目页还没有 2.6，能调的仍是 2.5，720p 每条 7.56 元、1080p 每条 18.71 元。
+
+国际站 BytePlus 的弹窗也写着 2.6 即将开放，价目页却已经把价挂了出来。按 16:9、5 秒、不带视频输入算，旗舰版 720p 每条约 $1.22、1080p $3.01、4K $4.86，没有 480p；Flash 只有 720p $0.80 和 1080p $1.99，480p 和 4K 都不支持。同页 2.5 旗舰版 720p 是 $1.16、1080p $2.84，Flash 720p $0.76 还带一档 480p $0.34，2.6 的单价反而高了约 5%，Flash 还砍掉了 480p。
+
+带参考视频输入时按素材时长另算，旗舰版 1080p 在 2 到 30 秒输入下是 $3.24 到 $12.59 一条。
+
+出处：https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing</description></item><item><title>OpenCode 把 DeepSeek V4.1 Flash 1214 设成免费档，上下文压到 200K</title><link>https://kmemei.github.io/feed/#p-5ed0f23f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5ed0f23f</guid><pubDate>Wed, 16 Dec 2026 17:14:00 +0800</pubDate><description>OpenCode 官方 12 月 15 日发帖说 DeepSeek V4.1 Flash 1214 在 OpenCode 里免费，文档写的是「free on OpenCode for a limited time」，没给结束日，也没写每日次数上限。免费档 `deepseek-v4.1-flash-free` 的输入、输出和缓存读都是 $0，模型清单里上下文 200K、单次最多出 32K，付费版是 1M / 384K；支持工具调用、结构化输出和图片输入，用的 provider 零保留、不拿数据训模型。
 
 官方文档写明免费聊天模型只能在 OpenCode 客户端里调，换别的客户端要用付费档或 Go 订阅。付费按量档也升到 1214，六折价还是 $0.12/$0.48；另外挂了两档限时提速线，Fast $0.60/$2.40、Ultra Fast $1.20/$4.80。
 
@@ -207,10 +213,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 官方给的替代是 gpt-5 换 `gpt-6.2-sol`、gpt-5-mini 换 `gpt-6.1-terra`、gpt-5-nano 换 `gpt-6-luna`，两个 pro 档走 Responses API 的 `reasoning.mode: pro`。标准档每百万 token 的价差是 gpt-5 的 $1.25/$10 变成 $2/$10（输入贵六成、输出不变），gpt-5-mini 的 $0.25/$2 变成 $1/$5（输入四倍、输出 2.5 倍），gpt-5-nano 的 $0.05/$0.40 变成 $0.10/$0.50（输入翻倍），o3 的 $2/$8 变成 $2/$10（输出贵两成半）。
 
-出处：https://developers.openai.com/api/docs/deprecations</description></item><item><title>Hetzner 的免费推理实验 12 月 8 日收摊，之后的付费档卖的是 GLM 5.3</title><link>https://kmemei.github.io/feed/#p-92aaa2e6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-92aaa2e6</guid><pubDate>Sun, 06 Dec 2026 16:06:00 +0800</pubDate><description>官方实验页把免费推理实验的结束日写在 2026 年 12 月 8 日。免费期跑的是 Qwen 3.6 和 3.8 两个小模型，走 OpenAI 兼容接口，缓存前缀只放内存、不长期保留也不用于训练。
-
-付费档已经上架，模型换成另外四款，Qwen 那两个不在名单里。价格表标的是 as of 11-2026、欧元不含税：GLM 5.3 每百万 token 输入 €0.63、输出 €2.52、缓存命中 €0.158，GLM 5.3 Flash 是 €0.10 / €0.40 / €0.025，Aleph Alpha 的 Kolibri 1 是 €0.07 / €0.28，BGE M3 嵌入输入 €0.01。
-
-按今天 7.23 的汇率，GLM 5.3 折 4.55 元输入、18.22 元输出，比智谱官方的 8 元 / 28 元低四成多和三成五；GLM 5.3 Flash 折 0.72 / 2.89 元，跟官方 0.8 / 2.8 元基本打平。接口同时认 OpenAI 和 Anthropic 两种格式，只有 API、没有网页控制台，也没有免费试用。
-
-出处：https://www.hetzner.com/ai/inference-api/</description></item></channel></rss>
+出处：https://developers.openai.com/api/docs/deprecations</description></item></channel></rss>
