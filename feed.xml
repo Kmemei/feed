@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Meta 的 Muse Video 2 一条能出 30 秒带声音的 720p 视频，API 每秒 0.08 美元</title><link>https://kmemei.github.io/feed/#p-9802fee8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9802fee8</guid><pubDate>Thu, 17 Dec 2026 09:06:00 +0800</pubDate><description>Meta 12 月 16 日发布了 Muse Video 2 和 Muse Image 2，视频模型 `muse-video-2.0` 已经在 Meta Model API 开放，提交任务后轮询取片。单条 4 到 30 秒、只有 720p、六种画幅，最多带 20 张参考图、5 段参考视频和 5 段参考音频，能接着上一段继续拍，也能拿现成视频改画面、运镜或声音，输出自带同步音轨。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Skydive 的开源平替 Freefall 两天 2 万星，Mac 上能接任意模型</title><link>https://kmemei.github.io/feed/#p-4dc374a7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4dc374a7</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>12 月 15 日建库的 Freefall 是 macOS 的语音加屏幕代理，MIT 许可，能让 OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或本地 Ollama 的模型看你屏幕、听你说话并动手点。要求 macOS 14 以上和 Apple silicon，Intel Mac 不支持，Windows 与 Linux 还在预览；截至 17 日 13 点仓库 20,213 星、3,641 fork，GitHub 的 open issues 计数 1,370。
+
+DMG 还没做 Apple 开发者签名，首次打开得去「隐私与安全性」手动放行；还要开屏幕录制、辅助功能、输入监控三项权限。整屏画面和语音会发给所选模型商，能切单应用模式只传那个应用，密码框不读；连按两次 Esc 一秒内全停，没有遥测，密钥存在登录钥匙串。
+
+出处：https://github.com/walidboulanouar/freefall</description></item><item><title>Skydive 开着的时候，Mac 微信主窗口一露面就强制登出</title><link>https://kmemei.github.io/feed/#p-b41835bd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b41835bd</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>Skydive 是 OpenAI 12 月 14 日给 macOS 版 ChatGPT 桌面端加的新界面，说话或打字就能让它动鼠标键盘、跨应用操作。官方说默认档比 ChatGPT 原来的电脑操作快 17 倍、最快档快 26 倍，但会吃 ChatGPT 和 Codex 的每周用量，整周只拿来跑它的话，Pro 100 是 5 小时、Pro 200 是 10 小时、Pro 500 默认档 25 小时、最快档 2.7 小时。官方页面只写了 macOS 桌面端，Pro 用户（欧洲经济区、英国、瑞士除外）和 Business Premium 全球可用，没提 API。
+
+快科技 12 月 16 日汇总多名微博网友的实测，只要微信主窗口出现在屏幕上、Skydive 正在操作，Mac 微信就弹安全提示并登出账号，没让 AI 动微信也会中；窗口不在屏幕上或收在侧边栏就不触发，重新登录能回，没见封号。快科技提到微信 11 月 25 日就屏蔽了 Codex 电脑操作对微信主窗口的截图，12 月 3 日微信安全中心把模拟按键、自动化脚本这类非正常自动化功能列进治理范围。
+
+出处：https://openai.com/index/meet-skydive/</description></item><item><title>Meta 的 Muse Video 2 一条能出 30 秒带声音的 720p 视频，API 每秒 0.08 美元</title><link>https://kmemei.github.io/feed/#p-9802fee8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9802fee8</guid><pubDate>Thu, 17 Dec 2026 09:06:00 +0800</pubDate><description>Meta 12 月 16 日发布了 Muse Video 2 和 Muse Image 2，视频模型 `muse-video-2.0` 已经在 Meta Model API 开放，提交任务后轮询取片。单条 4 到 30 秒、只有 720p、六种画幅，最多带 20 张参考图、5 段参考视频和 5 段参考音频，能接着上一段继续拍，也能拿现成视频改画面、运镜或声音，输出自带同步音轨。
 
 按秒计费，生成的视频每秒 $0.08（约 0.54 元），带输入视频的编辑和续写连输入那段也按 $0.08 每秒收，10 秒片子改 10 秒一共 $1.60；参考图和音轨不另收。同是 720p，Seedance 2.6 旗舰版每秒约 $0.24，PixVerse V7 是 $0.071，秘塔的 H3 768P 是 0.035 元每秒，Muse 夹在中间，卖点是一次 30 秒和素材给得足。
 
@@ -203,16 +211,4 @@ OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没
 
 小模型反过来输，同一个基准上 DeepSeek V4.1 Flash 只有 23.8%，低于 DeepSeek Harness 的 28.9%，GPT-6 Sol 29.2% 也低于 Codex 的 34.9%。它没有沙箱、不弹审批，命令按当前用户权限跑；macOS 和 Linux 能用，Windows 原生还没上；任意 OpenAI 兼容的 Chat Completions 端点都能接，用 `--provider openai-chat --api-base` 指定。
 
-出处：https://github.com/microsoft/FreeHand</description></item><item><title>网传 AMD 免费 GPU「注册 150 小时、合计 525 小时」，两个官方页上都对不上</title><link>https://kmemei.github.io/feed/#p-722d9bad</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-722d9bad</guid><pubDate>Mon, 07 Dec 2026 16:11:00 +0800</pubDate><description>今天有羊毛号在传「AMD 中国开发者计划注册送 150 小时，叠加魔搭最高再得 375 小时，合计 525 小时」。魔搭的活动页写的是新注册 ADP 用户发 100 小时 AMD GPU Notebook，已经注册过 ADP 的不重复发；发原创实践每篇给 125 ADP 积分，每个魔搭 ID 最多 3 篇、累计最高 375 积分，这是积分不是小时。
-
-AMD 开发者计划那边写的是默认发 100 开发者积分，1 积分兑 1 小时 Radeon Cloud 算力，每天最多兑 20 积分，兑出来的卡券 30 天内有效。按这两页的规则能叠出来的是 100 小时 Notebook 加最多 375 积分，150 和 525 这两个数在两侧官方页上都找不到。
-
-Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档、活动页本身没标卡型；Radeon Cloud 在 AMD 开发者云上兑，原来的「1000 小时」计划已经下线。注册要手机号或邮箱收验证码，一人一号，明确禁止脚本批量注册。
-
-出处：https://modelscope.cn/events/247</description></item><item><title>国服《英雄联盟》还是只给 Windows 安装包，WeGame 的 Mac 版不等于游戏能跑</title><link>https://kmemei.github.io/feed/#p-73248f7a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-73248f7a</guid><pubDate>Mon, 07 Dec 2026 14:03:00 +0800</pubDate><description>腾讯官方下载页现在挂的版本是 Ver 26.23，两个下载入口指向的都是 WeGame 下载器（`down.qq.com/lol/dltools/WeGameMiniLoader…exe`），没有 macOS 包；WeGame 商店里《英雄联盟》的配置信息，最低系统一栏只写 Win10\Win11，连 macOS 这一项都没有。WeGame 自己确实有 Mac 客户端，页面分成 Intel 版和 M1 版两条下载、标着「Mac版（测试版）」，但那是平台自身的安装包，跟游戏有没有 Mac 端是两回事。
-
-网上传的「2026 年 3 月国服上线原生 Mac 客户端」「国服下载页的 macOS 按钮已经和 Windows 并排放」在腾讯这两个页面上都找不到对应，来源多是没标出处的攻略站。
-
-国际服那边是真支持，拳头官方给了 Mac 安装包，支持页写 M1 起、8 GB 统一内存、40 GB 空间，2027 年 1 月 5 日起要求 macOS 13 以上。同一页一面写「只原生支持 Intel macOS」，一面又说 Intel Mac 可以继续玩、支持重心已转向 Apple Silicon，两句话互相打架，官方也没交代现在这个客户端到底是不是 Apple Silicon 原生编译。
-
-出处：https://lol.qq.com/download.shtml</description></item></channel></rss>
+出处：https://github.com/microsoft/FreeHand</description></item></channel></rss>
