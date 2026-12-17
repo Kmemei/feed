@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Skydive 的开源平替 Freefall 两天 2 万星，Mac 上能接任意模型</title><link>https://kmemei.github.io/feed/#p-4dc374a7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4dc374a7</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>12 月 15 日建库的 Freefall 是 macOS 的语音加屏幕代理，MIT 许可，能让 OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或本地 Ollama 的模型看你屏幕、听你说话并动手点。要求 macOS 14 以上和 Apple silicon，Intel Mac 不支持，Windows 与 Linux 还在预览；截至 17 日 13 点仓库 20,213 星、3,641 fork，GitHub 的 open issues 计数 1,370。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SubQ 的 Savant 没有在 13 日停掉免费，改成了没写结束日的节假日促销</title><link>https://kmemei.github.io/feed/#p-856f78ff</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-856f78ff</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 8 日官网还挂着「Savant 免费到 12 月 13 日」的倒计时，现在产品页横幅换成「SubQ Savant and Snap are free for a limited time. Happy holidays!」，定价卡写着 Free for a limited time，下面仍列着每百万输入 $0.10、输出 $0.50、缓存读 $0.01 的标价，结束时间没给。文档的模型页里 Savant 1.4 的输入、图片输入、缓存读、输出全标 Free，4M 上下文，还是预览状态。
+
+同页的 Snap 1.3 也在免费范围里，384K 上下文，走的是 Decisions 端点做快速结构化判断，不是 Chat Completions。Command Code 客户端里那档免费是另一回事，到北京时间 12 月 17 日 16 点已经截止。
+
+出处：https://docs.subq.ai/using-the-api/models</description></item><item><title>混元 Hy Image 3.5 转正，2K 一张 0.20 元，能直出透明图和组图</title><link>https://kmemei.github.io/feed/#p-af670799</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-af670799</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 17 日上午腾讯混元发布 Hy Image 3.5 正式版，文生图和图生图放在同一个模型里，单次最多传 5 张参考图，最高 2K，支持多轮连续编辑，官方说前序修改在后面的轮次里继续生效、局部编辑不会带偏主体。新加透明图直出和抠图、组图生成、视觉指代三项，做视频素材要透明底贴图能少一道抠图。
+
+腾讯云 API 的官方价是 2K 每张 0.20 元，只对输出图片收费；火山方舟上 Seedream 5.5 的输出图按像素档收，2.61M 以内 0.13 元、2.61M 到 4.63M 是 0.23 元，另加每张 0.05 元的输入图费。官方自评大幅领先 Kling Image 4.0、与 Seedream 5.5 整体持平、离 GPT-Image-2.6 还有差距，这是腾讯内部盲测，不是第三方评测。
+
+API 同步上了腾讯云 TokenHub、媒体处理 MPS 和云点播 VOD。
+
+出处：https://www.ithome.com/1/043/296.htm</description></item><item><title>Skydive 的开源平替 Freefall 两天 2 万星，Mac 上能接任意模型</title><link>https://kmemei.github.io/feed/#p-4dc374a7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4dc374a7</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>12 月 15 日建库的 Freefall 是 macOS 的语音加屏幕代理，MIT 许可，能让 OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或本地 Ollama 的模型看你屏幕、听你说话并动手点。要求 macOS 14 以上和 Apple silicon，Intel Mac 不支持，Windows 与 Linux 还在预览；截至 17 日 13 点仓库 20,213 星、3,641 fork，GitHub 的 open issues 计数 1,370。
 
 DMG 还没做 Apple 开发者签名，首次打开得去「隐私与安全性」手动放行；还要开屏幕录制、辅助功能、输入监控三项权限。整屏画面和语音会发给所选模型商，能切单应用模式只传那个应用，密码框不读；连按两次 Esc 一秒内全停，没有遥测，密钥存在登录钥匙串。
 
@@ -199,16 +209,4 @@ OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没
 
 价格和档位没跟着动，基础会员 188 元一季、年卡首年 393 元，标准 568 元一季，高级 6160 积分那档首季 4.8 折 658 元、下季续费 1399 元。
 
-出处：https://jimeng.jianying.com/</description></item><item><title>NAND 晶圆合约价 11 月首次转跌，PC 内存还在涨</title><link>https://kmemei.github.io/feed/#p-4ee47209</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4ee47209</guid><pubDate>Mon, 07 Dec 2026 18:06:00 +0800</pubDate><description>TrendForce 11 月 30 日的月报写，NAND 闪存晶圆合约价在 11 月结束自 2025 年底以来的连涨、首次全线下调，消费端需求弱、模组厂库存高又缺现金，报告判断近期还有继续跌的风险。同月 11 日那份预测里，四季度 PC 内存合约价还要环比涨 13–18%，客户端 SSD 的合约涨幅不到 5%，比上季度收窄一大截；12 月 1 日的现货报告说 DDR4 的溢价已经消失，部分颗粒跌破合约价，OEM 和模组厂在清库存。
-
-12 月 7 日发的企业级 SSD 数据是另一幅景象，五强三季度营收合计 556.9 亿美元、环比涨 48.2%，合约价环比涨近 20%，涨的是 AI 服务器那部分。NAND 的四季度报告把供给转松、合约价下跌放在 2027 年，说会进入一轮供过于求的修正。
-
-要换盘的话，固态的零售价会先松动，内存条还得再等。
-
-出处：https://www.trendforce.com/presscenter/news/20261207-13341.html</description></item><item><title>微软把 agent 的脚手架砍到 200 词提示词加一个 bash，旗舰模型上分数更高、单任务成本少一半</title><link>https://kmemei.github.io/feed/#p-364b1f4a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-364b1f4a</guid><pubDate>Mon, 07 Dec 2026 16:11:00 +0800</pubDate><description>微软研究院开源了 Freehand，MIT 许可，PyPI 包 `freehand-ai` 12 月 2 日先发的 0.1.0，现在到 0.1.3。给模型的只有一段约 200 词的运行说明、一个 bash 工具、一份模型能自己改的上下文，加一个显示 token、成本、耗时的表，没有工作流规则也没有固定阈值的压缩；论文在 arXiv 2612.02442。
-
-论文跑了 5 个基准、3 个旗舰模型共 11 组设置，全部分数最高且单任务成本最低，对 Codex、Claude Code、Gemini CLI 平均高 5.1 分、成本低 49%，同机复跑另外几家慢 17% 到 62%。Terminal-Bench 4 上 GPT-6-astra 是 57.1%、$3.12 一任务，Codex 54.6%、$5.88；Claude Opus 5.5 是 61.9%、$3.38，Claude Code 54.9%、$4.91。
-
-小模型反过来输，同一个基准上 DeepSeek V4.1 Flash 只有 23.8%，低于 DeepSeek Harness 的 28.9%，GPT-6 Sol 29.2% 也低于 Codex 的 34.9%。它没有沙箱、不弹审批，命令按当前用户权限跑；macOS 和 Linux 能用，Windows 原生还没上；任意 OpenAI 兼容的 Chat Completions 端点都能接，用 `--provider openai-chat --api-base` 指定。
-
-出处：https://github.com/microsoft/FreeHand</description></item></channel></rss>
+出处：https://jimeng.jianying.com/</description></item></channel></rss>
