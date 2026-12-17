@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Seedance 2.6 发布，国际站先挂出价目，Flash 720p 五秒 0.80 美元</title><link>https://kmemei.github.io/feed/#p-a1b265fd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a1b265fd</guid><pubDate>Wed, 16 Dec 2026 21:07:00 +0800</pubDate><description>字节 12 月 16 日在上海 FORCE 原动力大会发布 Seedance 2.6，分旗舰版和 Flash 版，升级集中在参考、编辑和延长这些多模态任务，会上说本周上线、API 近期开放。到今晚 21 点，国内方舟的模型列表和价目页还没有 2.6，能调的仍是 2.5，720p 每条 7.56 元、1080p 每条 18.71 元。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Meta 的 Muse Video 2 一条能出 30 秒带声音的 720p 视频，API 每秒 0.08 美元</title><link>https://kmemei.github.io/feed/#p-9802fee8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9802fee8</guid><pubDate>Thu, 17 Dec 2026 09:06:00 +0800</pubDate><description>Meta 12 月 16 日发布了 Muse Video 2 和 Muse Image 2，视频模型 `muse-video-2.0` 已经在 Meta Model API 开放，提交任务后轮询取片。单条 4 到 30 秒、只有 720p、六种画幅，最多带 20 张参考图、5 段参考视频和 5 段参考音频，能接着上一段继续拍，也能拿现成视频改画面、运镜或声音，输出自带同步音轨。
+
+按秒计费，生成的视频每秒 $0.08（约 0.54 元），带输入视频的编辑和续写连输入那段也按 $0.08 每秒收，10 秒片子改 10 秒一共 $1.60；参考图和音轨不另收。同是 720p，Seedance 2.6 旗舰版每秒约 $0.24，PixVerse V7 是 $0.071，秘塔的 H3 768P 是 0.035 元每秒，Muse 夹在中间，卖点是一次 30 秒和素材给得足。
+
+Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下的不计费，官方说和上一代同价。
+
+出处：https://dev.meta.ai/docs/muse-video</description></item><item><title>Seedance 2.6 发布，国际站先挂出价目，Flash 720p 五秒 0.80 美元</title><link>https://kmemei.github.io/feed/#p-a1b265fd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a1b265fd</guid><pubDate>Wed, 16 Dec 2026 21:07:00 +0800</pubDate><description>字节 12 月 16 日在上海 FORCE 原动力大会发布 Seedance 2.6，分旗舰版和 Flash 版，升级集中在参考、编辑和延长这些多模态任务，会上说本周上线、API 近期开放。到今晚 21 点，国内方舟的模型列表和价目页还没有 2.6，能调的仍是 2.5，720p 每条 7.56 元、1080p 每条 18.71 元。
 
 国际站 BytePlus 的弹窗也写着 2.6 即将开放，价目页却已经把价挂了出来。按 16:9、5 秒、不带视频输入算，旗舰版 720p 每条约 $1.22、1080p $3.01、4K $4.86，没有 480p；Flash 只有 720p $0.80 和 1080p $1.99，480p 和 4K 都不支持。同页 2.5 旗舰版 720p 是 $1.16、1080p $2.84，Flash 720p $0.76 还带一档 480p $0.34，2.6 的单价反而高了约 5%，Flash 还砍掉了 480p。
 
@@ -209,8 +215,4 @@ Notebook 在魔搭上开，社区领取记录里到账的是 192G 显存一档�
 
 国际服那边是真支持，拳头官方给了 Mac 安装包，支持页写 M1 起、8 GB 统一内存、40 GB 空间，2027 年 1 月 5 日起要求 macOS 13 以上。同一页一面写「只原生支持 Intel macOS」，一面又说 Intel Mac 可以继续玩、支持重心已转向 Apple Silicon，两句话互相打架，官方也没交代现在这个客户端到底是不是 Apple Silicon 原生编译。
 
-出处：https://lol.qq.com/download.shtml</description></item><item><title>OpenAI 六款老模型 12 月 11 日停服，换到替代款账单大多更贵</title><link>https://kmemei.github.io/feed/#p-00b9d6bd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-00b9d6bd</guid><pubDate>Mon, 07 Dec 2026 10:03:00 +0800</pubDate><description>官方弃用页把 `gpt-5`、`gpt-5-mini`、`gpt-5-nano`、`gpt-5-pro`、`o3`、`o3-pro` 都标成 Deprecated，12 月 11 日之后不再接受标准 API 请求，通知是 6 月 11 日发的，半年迁移期只剩 4 天。
-
-官方给的替代是 gpt-5 换 `gpt-6.2-sol`、gpt-5-mini 换 `gpt-6.1-terra`、gpt-5-nano 换 `gpt-6-luna`，两个 pro 档走 Responses API 的 `reasoning.mode: pro`。标准档每百万 token 的价差是 gpt-5 的 $1.25/$10 变成 $2/$10（输入贵六成、输出不变），gpt-5-mini 的 $0.25/$2 变成 $1/$5（输入四倍、输出 2.5 倍），gpt-5-nano 的 $0.05/$0.40 变成 $0.10/$0.50（输入翻倍），o3 的 $2/$8 变成 $2/$10（输出贵两成半）。
-
-出处：https://developers.openai.com/api/docs/deprecations</description></item></channel></rss>
+出处：https://lol.qq.com/download.shtml</description></item></channel></rss>
