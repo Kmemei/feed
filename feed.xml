@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SubQ 的 Savant 没有在 13 日停掉免费，改成了没写结束日的节假日促销</title><link>https://kmemei.github.io/feed/#p-856f78ff</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-856f78ff</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 8 日官网还挂着「Savant 免费到 12 月 13 日」的倒计时，现在产品页横幅换成「SubQ Savant and Snap are free for a limited time. Happy holidays!」，定价卡写着 Free for a limited time，下面仍列着每百万输入 $0.10、输出 $0.50、缓存读 $0.01 的标价，结束时间没给。文档的模型页里 Savant 1.4 的输入、图片输入、缓存读、输出全标 Free，4M 上下文，还是预览状态。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Mistral 5 首批两款开放预览，Nano 的牌价比 DeepSeek 闲时档还低</title><link>https://kmemei.github.io/feed/#p-473ce42b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-473ce42b</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>Mistral 12 月 17 日放出 Mistral 5 的 Nano 和 Flash 预览版，都是开放权重，许可基于 MIT 改了条款，做模型托管生意或年营收超过 10 亿美元要另签；Nano 95B 总参 / 6.7B 激活，Flash 422B / 24B 激活，两款都是 1M 上下文、最多 256K 输出、文本和图片输入。官方引 AA 智能指数，Flash 拿到 40.4，Flash 和 Nano 占了开放权重前五里的两席。
+
+官方 API 每百万 token 的价是 Nano 输入 $0.105 / 输出 $0.30（缓存读 $0.0125），Flash 输入 $0.21 / 输出 $0.60（缓存读 $0.025），按 6.713 的汇率折 0.70 / 2.01 元和 1.41 / 4.03 元。DeepSeek V4.1 Flash 原厂闲时 1 / 4 元、忙时 2 / 8 元，Nano 的牌价两项都低于闲时档，Flash 输出持平、输入贵四成。
+
+OpenRouter 上提供方只有 Mistral，两款都标 50% off，折后 Flash 是 $0.105 / $0.30、Nano 是 $0.0525 / $0.15，页面没写折到哪天，Mistral 官方价目页还是原价。
+
+出处：https://mistral.ai/news/mistral-5/</description></item><item><title>百炼的 DeepSeek 今天 0 点起闲时时段向原厂看齐，周末全天和晚上都算闲时</title><link>https://kmemei.github.io/feed/#p-e70f9ad7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e70f9ad7</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>阿里云公告写明，12 月 18 日 00:00 起，百炼 DeepSeek 系列的忙时缩到工作日的 9:00–12:00 和 14:00–18:00，其余时段连全部周六周日（含调休补班日）和法定节假日全天都按闲时算；调整前是每天 8:00–22:00 都算忙时。
+
+覆盖 deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4.1-flash-1214、deepseek-v4-pro-0813 和 deepseek-v4-flash-0731，按量付费和 Token Plan 个人版、团队版都适用，已上架的地域全算，单价不变。
+
+百炼价目页上 deepseek-v4.1-flash 闲时还是输入 1 元、输出 4 元、缓存命中 0.02 元每百万，忙时 2 / 8 / 0.04 元。
+
+出处：https://www.aliyun.com/notice/118983</description></item><item><title>SubQ 的 Savant 没有在 13 日停掉免费，改成了没写结束日的节假日促销</title><link>https://kmemei.github.io/feed/#p-856f78ff</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-856f78ff</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 8 日官网还挂着「Savant 免费到 12 月 13 日」的倒计时，现在产品页横幅换成「SubQ Savant and Snap are free for a limited time. Happy holidays!」，定价卡写着 Free for a limited time，下面仍列着每百万输入 $0.10、输出 $0.50、缓存读 $0.01 的标价，结束时间没给。文档的模型页里 Savant 1.4 的输入、图片输入、缓存读、输出全标 Free，4M 上下文，还是预览状态。
 
 同页的 Snap 1.3 也在免费范围里，384K 上下文，走的是 Decisions 端点做快速结构化判断，不是 Chat Completions。Command Code 客户端里那档免费是另一回事，到北京时间 12 月 17 日 16 点已经截止。
 
@@ -199,14 +211,4 @@ OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没
 
 11 月底它还是邀请制、要联系销售，国际站标每秒 0.08 美元，现在国内能自助注册调用；定价页还写着「暂不支持充值」，站内公告说充值已开放，两处口径没对齐，开通前先看一眼。同样 1080P，阿里 HappyWan 是 1.2 元每秒、单条能到 45 秒，要长镜头选 HappyWan，要便宜选这个。
 
-出处：https://platform.sandai.cn/docs/model-pricing</description></item><item><title>阿里 HappyWan 一次直出 45 秒，百炼按秒卖，1080P 每秒 1.2 元</title><link>https://kmemei.github.io/feed/#p-4ccf09f4</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4ccf09f4</guid><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><description>阿里 12 月 8 日凌晨上的视频模型，集团官方账号写的是「一次生成 45 秒」加「最多 70 个全模态参考输入」；百炼接口文档把参考拆成 50 张图、10 段视频、10 段音频，参考视频单段 2 到 45 秒。百炼已经能调 `happywan`：480P 每秒 0.3 元、720P 0.6、1080P 1.2，输入视频和输出视频都按秒收费，没有免费额度；`happywan-prime` 出片快一些，480P 输入 0.27、输出 0.45 分开算，1080P 是 1.08 加 1.8。
-
-45 秒一条 480P 是 13.5 元，1080P 是 54 元。方舟的 Seedance 2.5 到 1080P 单次最长 15 秒，30 秒档只给 480P 和 720P，要一口气出长镜头只有这边能选。
-
-接口走异步任务，创建后拿 `task_id` 轮询，24 小时内有效，查询每秒 20 次，模型默认并发 5、排队 500；视频编辑和视频延长都只能传 `duration: -1`，成片时长可能比输入短 0.2 秒左右。
-
-出处：https://help.aliyun.com/zh/model-studio/happywan</description></item><item><title>即梦把无限生成的购买截止又从 12 月 7 日推到 12 月 14 日</title><link>https://kmemei.github.io/feed/#p-db6d6834</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-db6d6834</guid><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate><description>官网每款模型的权益下面现在都写「购买截止时间：2026-12-14」，今天 18 点读到的还是 12 月 7 日，四小时内改的，页面上没有延期说明。这是第二次往后推：原定 11 月 30 日，12 月 4 日推到 7 日，现在到 14 日。
-
-价格和档位没跟着动，基础会员 188 元一季、年卡首年 393 元，标准 568 元一季，高级 6160 积分那档首季 4.8 折 658 元、下季续费 1399 元。
-
-出处：https://jimeng.jianying.com/</description></item></channel></rss>
+出处：https://platform.sandai.cn/docs/model-pricing</description></item></channel></rss>
