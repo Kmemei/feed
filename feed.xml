@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Mistral 5 首批两款开放预览，Nano 的牌价比 DeepSeek 闲时档还低</title><link>https://kmemei.github.io/feed/#p-473ce42b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-473ce42b</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>Mistral 12 月 17 日放出 Mistral 5 的 Nano 和 Flash 预览版，都是开放权重，许可基于 MIT 改了条款，做模型托管生意或年营收超过 10 亿美元要另签；Nano 95B 总参 / 6.7B 激活，Flash 422B / 24B 激活，两款都是 1M 上下文、最多 256K 输出、文本和图片输入。官方引 AA 智能指数，Flash 拿到 40.4，Flash 和 Nano 占了开放权重前五里的两席。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>方舟把 Doubao-Seed-Evolving 降价一半，还补上了音频输入</title><link>https://kmemei.github.io/feed/#p-0c526dce</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-0c526dce</guid><pubDate>Fri, 18 Dec 2026 13:05:00 +0800</pubDate><description>截至 12 月 18 日方舟价目页现读，`doubao-seed-evolving` 非音频输入每百万 3 元、缓存命中 0.15 元、输出 15 元；此前是输入 6 元、缓存命中 1.2 元、输出 30 元，输入输出降了一半，缓存命中降了近九成。
+
+这轮升级还给它加了音频输入，每百万 45 元，音频缓存命中 2.25 元。模型定位 Coding 与 Agent、周级持续迭代，1M 上下文、256K 输出、默认开深度思考，调价后和豆包 2.2 Turbo 同价。
+
+DeepSeek V4.1 Flash 高峰档是输入 2 元、输出 8 元、缓存 0.04 元，还是便宜一截，要 1M 上下文加音频输入时才值得换过去。
+
+出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item><item><title>Mistral 5 首批两款开放预览，Nano 的牌价比 DeepSeek 闲时档还低</title><link>https://kmemei.github.io/feed/#p-473ce42b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-473ce42b</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>Mistral 12 月 17 日放出 Mistral 5 的 Nano 和 Flash 预览版，都是开放权重，许可基于 MIT 改了条款，做模型托管生意或年营收超过 10 亿美元要另签；Nano 95B 总参 / 6.7B 激活，Flash 422B / 24B 激活，两款都是 1M 上下文、最多 256K 输出、文本和图片输入。官方引 AA 智能指数，Flash 拿到 40.4，Flash 和 Nano 占了开放权重前五里的两席。
 
 官方 API 每百万 token 的价是 Nano 输入 $0.105 / 输出 $0.30（缓存读 $0.0125），Flash 输入 $0.21 / 输出 $0.60（缓存读 $0.025），按 6.713 的汇率折 0.70 / 2.01 元和 1.41 / 4.03 元。DeepSeek V4.1 Flash 原厂闲时 1 / 4 元、忙时 2 / 8 元，Nano 的牌价两项都低于闲时档，Flash 输出持平、输入贵四成。
 
@@ -205,10 +211,4 @@ OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没
 
 超过 35 秒的音频会自动在静音点切开、再用 audio_chunk_index 拼回去，官方说 Nano 在单张 H100 上能跑到实时的 8,120 倍、2B 版 4,310 倍，权重已经挂在 Hugging Face，也能走 Cohere 的 API 和 Model Vault。
 
-出处：https://cohere.com/blog/transcribe-2</description></item><item><title>MAGI-2 的国内接口开了，1080P 每秒 0.5 元、批量 0.3 元</title><link>https://kmemei.github.io/feed/#p-a61931d0</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a61931d0</guid><pubDate>Tue, 08 Dec 2026 10:06:00 +0800</pubDate><description>Sand.ai 12 月 7 日开了 MAGI-2 的标准 API 和离线批量接口，国内平台 platform.sandai.cn 到 12 月 8 日官方页现读 1080P 每秒 0.5 元、批量 0.3 元，正好六折。单次只能出 4 到 30 秒，分辨率只有 1080P 一档，默认带音轨。
-
-参考素材最多 10 张图、5 段视频、5 段音频，视频单段 2 到 30 秒且总长不超过 30 秒；批量一次最多 5 万条任务、JSONL 文件不超过 200 MiB，完成窗口 1 到 168 小时、默认 72 小时，按行计费，失败或超时全额退款。
-
-11 月底它还是邀请制、要联系销售，国际站标每秒 0.08 美元，现在国内能自助注册调用；定价页还写着「暂不支持充值」，站内公告说充值已开放，两处口径没对齐，开通前先看一眼。同样 1080P，阿里 HappyWan 是 1.2 元每秒、单条能到 45 秒，要长镜头选 HappyWan，要便宜选这个。
-
-出处：https://platform.sandai.cn/docs/model-pricing</description></item></channel></rss>
+出处：https://cohere.com/blog/transcribe-2</description></item></channel></rss>
