@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Gemini Helium 接过 Hydrogen，价格没动，谷歌说写代码能省两三成</title><link>https://kmemei.github.io/feed/#p-dd8a44d3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dd8a44d3</guid><pubDate>Sat, 19 Dec 2026 09:06:00 +0800</pubDate><description>12 月 18 日谷歌把 `gemini-helium` 放上 Gemini API、AI Studio 和 Gemini app，接替上线仅一个多月的 Gemini 4 Hydrogen，免费档和付费档都能调，免费档的请求仍会用于改进产品。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>INTELLECT-4 拿 DeepSeek V4 Flash 的基座做后训练，OpenRouter 价比 DeepSeek 官方端点便宜三分之一</title><link>https://kmemei.github.io/feed/#p-c1724eba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c1724eba</guid><pubDate>Sat, 19 Dec 2026 13:03:00 +0800</pubDate><description>12 月 18 日发布，284B 总参 / 13B 激活、1M 上下文，权重 MIT 放在 Hugging Face；整套后训练（数据生成、SFT、异步 RL）都在 DeepSeek-V4-Flash 基座上做，训成递归语言模型，会写 Python 在持久内核里跑、从代码里调工具、自己压缩上下文，主攻长程 agent。
+
+OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输出 $0.40、缓存读 $0.01 每百万，按今天 6.71 的汇率约 0.67 / 2.68 元，比 DeepSeek 官方端点的 $0.15/$0.60 便宜三分之一，也低于 DeepSeek 空闲档的 1 / 4 元；同一目录里还有免费变体，没写截止日。
+
+官方自报综合 54.3%、编码 43.2%、知识工作 62.0%，同表 DeepSeek-V4-Flash-0731 是 48.0 / 37.8 / 56.6，分数在自家 Prime Agent 框架里跑、不是第三方复测；只吃文本，推理强制开，档位 low / high / max。
+
+出处：https://www.primeintellect.ai/blog/intellect-4</description></item><item><title>Gemini Helium 接过 Hydrogen，价格没动，谷歌说写代码能省两三成</title><link>https://kmemei.github.io/feed/#p-dd8a44d3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dd8a44d3</guid><pubDate>Sat, 19 Dec 2026 09:06:00 +0800</pubDate><description>12 月 18 日谷歌把 `gemini-helium` 放上 Gemini API、AI Studio 和 Gemini app，接替上线仅一个多月的 Gemini 4 Hydrogen，免费档和付费档都能调，免费档的请求仍会用于改进产品。
 
 每百万 token 输入 $1.50、输出 $7.50（思考 token 也算输出），缓存只支持隐式、命中 $0.075，Batch 半价 $0.75 / $3.75；1M 上下文由输入、思考和输出共用，单次默认最多出 64K，后台模式能到 1M。
 
@@ -205,10 +211,4 @@ Meta 12 月 8 日发的，官方 X 帖写「免费到 12 月 15 日」，开发�
 
 那组美元价按今天 6.68 的汇率折过来是 2.00 元 / 8.02 元，正好是现在的高峰价；砍一半到 1.00 / 4.01 元，也就是现在的空闲价。所谓降价一半如果真落地，等于把全时段都按现在的空闲档收，不是新的低价档。
 
-出处：https://api-docs.deepseek.com/zh-cn/quick_start/pricing</description></item><item><title>传 GPT-6.3 Astra/Sol 这周发，OpenAI 官方页面上还找不到这个名字</title><link>https://kmemei.github.io/feed/#p-b407f93c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b407f93c</guid><pubDate>Tue, 08 Dec 2026 18:07:00 +0800</pubDate><description>今天流传的说法有两个：GPT-6.3 Astra 与 6.3 Sol 已经在灰测、很快就发，而且 API 价格和订阅都会降。据说是有人在 ChatGPT 里选 GPT-6.2 Astra 会被路由到一个没见过的新模型，加上联创在 X 上发了四个词，官方没有给任何发布日期或价目。
-
-OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没有 6.3 的条目；news 页最新一条停在 12 月 5 日的密码学联合声明，changelog 最新是 12 月 6 日的 Java SDK 5.0，价目表里也搜不到 6.3 这三个字。
-
-「6.2 Astra 降价一半」那个数字来自 Batch 栏：Standard 档仍是每百万输入 $8、输出 $40、缓存 $0.40，$4/$20 是异步批量的五折价，Sol 的 $2.50/$15 同理，一直就是这个价。
-
-出处：https://developers.openai.com/api/docs/models</description></item></channel></rss>
+出处：https://api-docs.deepseek.com/zh-cn/quick_start/pricing</description></item></channel></rss>
