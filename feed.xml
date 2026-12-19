@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>INTELLECT-4 拿 DeepSeek V4 Flash 的基座做后训练，OpenRouter 价比 DeepSeek 官方端点便宜三分之一</title><link>https://kmemei.github.io/feed/#p-c1724eba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c1724eba</guid><pubDate>Sat, 19 Dec 2026 13:03:00 +0800</pubDate><description>12 月 18 日发布，284B 总参 / 13B 激活、1M 上下文，权重 MIT 放在 Hugging Face；整套后训练（数据生成、SFT、异步 RL）都在 DeepSeek-V4-Flash 基座上做，训成递归语言模型，会写 Python 在持久内核里跑、从代码里调工具、自己压缩上下文，主攻长程 agent。
 
-OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输出 $0.40、缓存读 $0.01 每百万，按今天 6.71 的汇率约 0.67 / 2.68 元，比 DeepSeek 官方端点的 $0.15/$0.60 便宜三分之一，也低于 DeepSeek 空闲档的 1 / 4 元；同一目录里还有免费变体，没写截止日。
+OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输出 $0.40、缓存读 $0.01 每百万，按今天 6.71 的汇率约 0.67 / 2.68 元，比 DeepSeek 空闲档的 1 / 4 元还低三分之一，不到高峰档 2 / 8 元的一半；同一目录里还有免费变体，没写截止日。
 
 官方自报综合 54.3%、编码 43.2%、知识工作 62.0%，同表 DeepSeek-V4-Flash-0731 是 48.0 / 37.8 / 56.6，分数在自家 Prime Agent 框架里跑、不是第三方复测；只吃文本，推理强制开，档位 low / high / max。
 
