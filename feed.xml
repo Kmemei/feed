@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>美团 LongCat 放出 2.6-Flash 预览版，API 能调但价目表还没给它单列</title><link>https://kmemei.github.io/feed/#p-98854edb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98854edb</guid><pubDate>Sat, 19 Dec 2026 17:05:00 +0800</pubDate><description>12 月 18 日 LongCat API 开放平台的更新日志上了 `LongCat-2.6-Flash-Preview`，官方定位是旗舰级性能、Flash 级速度；1M 上下文、单次最多出 256K，除文本外能吃图片和视频，支持工具调用和思考开关，兼容 OpenAI 与 Anthropic 两种接口，文档点名适配 Claude Code、Hermes、OpenClaw、OpenCode、Kilo Code。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Claude Code 的 auto mode 走网关，明年 2 月 16 日后要网关透传服务端审查</title><link>https://kmemei.github.io/feed/#p-184f9619</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-184f9619</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方文档写明 2027 年 2 月 16 日 18:00 UTC（北京时间 2 月 17 日凌晨 2 点）起，auto mode 不再用客户端内置的安全检查兜底，动作改由服务端审查，Claude Code 得升到 v2.1.345 或更高，旧版可能弹审批、被拒或报请求错误。
+
+只要链路里隔着 LLM 网关或代理，网关就要原样转发 `anthropic-beta` 请求头和请求体里的 `safeguards` 字段，响应与流式事件保留 `safeguard_results`、别重写 tool-use ID，否则该审的动作会回到逐个弹审批或被拒；设过 `CLAUDE_CODE_AUTO_MODE_SERVER=0` 的也要删掉。
+
+出处：https://code.claude.com/docs/en/auto-mode-classifier-billing</description></item><item><title>超算互联网把 0.1 元新客首单换成 6 款，DeepSeek V4.1 Flash 两个版本都是 1 亿 token</title><link>https://kmemei.github.io/feed/#p-3507ed4c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3507ed4c</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方 MaaS 特惠页 12 月 19 日现读，活动期间新注册的号花 0.10 元能在 6 款里挑 1 款，DeepSeek V4.1 Flash 的 1017 和 261214 各给 1 亿 token，其余是 GLM-5.4 1000 万、MiniMax-M4 1000 万、GLM-5.3-Flash 5000 万、DeepSeek V4.1 Flash 2000 万；每天 10 点开抢，每个账号合计限购 1 次。
+
+已经有账号的话，GLM-5.3-Flash 老用户专享是 1 亿 token 卖 0.10 元、每人限购 1 次，原价 34 元；活动期间新注册的号还能免费领 1000 万 token 的 GLM-5.3-Flash 量包，官方写先到先得、实际发放可能按供应换成别的同规格模型。
+
+量包都从生效起 30 天内有效，整个活动到 12 月 31 日 23:59；调用走平台的 OpenAI 兼容端点 `https://api.scnet.cn/api/llm/v1`。
+
+出处：https://www.scnet.cn/home/subject/maas/index.html</description></item><item><title>美团 LongCat 放出 2.6-Flash 预览版，API 能调但价目表还没给它单列</title><link>https://kmemei.github.io/feed/#p-98854edb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98854edb</guid><pubDate>Sat, 19 Dec 2026 17:05:00 +0800</pubDate><description>12 月 18 日 LongCat API 开放平台的更新日志上了 `LongCat-2.6-Flash-Preview`，官方定位是旗舰级性能、Flash 级速度；1M 上下文、单次最多出 256K，除文本外能吃图片和视频，支持工具调用和思考开关，兼容 OpenAI 与 Anthropic 两种接口，文档点名适配 Claude Code、Hermes、OpenClaw、OpenCode、Kilo Code。
 
 到 12 月 19 日，按量付费文档和定价页仍只列 LongCat-2.5 的限时价，输入 2 元、缓存命中 0.04 元、输出 8 元每百万；2.6 自己的单价、参数量和评测分数都还没公布，模型详情接口的示例里 pricing 写的也是 2 / 8 / 0.04。
 
@@ -199,16 +209,4 @@ Gemini app、AI Studio、Gemini API、Flow、Adobe、Figma、Comfy、Unreal Engi
 
 定价里没有免费档，免费层写的是 Not available，要付费 key。每百万输入 1.50 美元、文字与思考输出 7.50 美元、图片输出 30 美元，折成每张图是 1K 0.0336、2K 0.0504、4K 0.113、8K 0.3402 美元，批量档减半；按今天 6.685 的汇率，1K 两毛二一张、8K 两块三。12 月 3 日那家 FLUX 3.1 的 1MP fast 档原价 0.015 美元一张，比这个便宜一半多，但 FLUX 不给图层、不出矢量、也没有 8K。
 
-出处：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</description></item><item><title>MOSS API 的六折优惠 12 月 14 日到期，Nex-N2.6 现价每百万输入 0.48 元、输出 1.68 元</title><link>https://kmemei.github.io/feed/#p-1dc887d8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1dc887d8</guid><pubDate>Wed, 09 Dec 2026 22:11:00 +0800</pubDate><description>MOSS API 的价目页现在挂着「限时 6 折优惠即将结束，预计于 12 月 14 日恢复原价计费」，英文版同一处写的是 40% off ends soon、list price 在 12 月 14 日恢复。Nex-N2.6 折后每百万输入 0.48 元、缓存命中 0.138 元、输出 1.68 元，恢复原价后是 0.80 / 0.23 / 2.80 元。
-
-拿 DeepSeek V4.1 Flash 的空闲价 1 元 / 4 元、高峰价 2 元 / 8 元来比，折后的输入便宜一半、输出便宜近六成；就算回到原价，0.80 / 2.80 也都还在 DeepSeek 的空闲价下面。Nex-N2.6 吃文本、图片和视频，视频走 `video_url`、只收 MP4 和 WebM，整个请求体不超过 10 MiB；Chat Completions、Responses、Anthropic Messages 三套协议都接，base_url 是 `https://api.mosi.cn/v1`，单次输出上限 131,072 token，每用户并发 10 个。
-
-官方没给 benchmark，模型页也没写上下文长度，能确认的只有价格、接口和这些限额。
-
-出处：https://platform.moss.cn/pricing</description></item><item><title>Tinsel Alpha 的真身是 Meta 的 Muse Ember 1.1，免费到 12 月 15 日</title><link>https://kmemei.github.io/feed/#p-fe336277</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fe336277</guid><pubDate>Wed, 09 Dec 2026 08:06:00 +0800</pubDate><description>OpenRouter 目录里那条匿名模型 `stealth/tinsel-alpha` 已经从列表里消失，同一时间冒出来的是 `meta/muse-ember-1.1:free`，上架时间戳 12 月 8 日 22:53（北京时间）。两个名字前后脚换位，Meta 这次发的模型也叫这个名，VentureBeat 引 Reddit 上的说法把这个匿名端点和 Muse Ember 1.1 对上了。
-
-Meta 12 月 8 日发的，官方 X 帖写「免费到 12 月 15 日」，开发者博客把截止时间写成太平洋时间 12 月 15 日 23:59（北京 12 月 16 日 15:59），免费名单包括 Meta Model API、Google Cloud（受容量限制）、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel 和 Box。之后是每百万输入 $0.07、输出 $0.35、缓存读 $0.002，比 1.0 便宜三成，官方另外写了一句长 prompt 不加价。
-
-模型页给的上下文是 1M，原生吃文本、图像、音频和视频，定位是给 agent 当执行层——大模型规划、它去跑成千上万次子任务，官方自报同样的任务成本大约是对上一代的一半。OpenRouter 这个免费变体也是 1M 上下文、单次最多出 52.4 万 token，挂了两家 provider，近三天可用率 100%；免费期结束后这条免费变体还留不留，两家都没说。
-
-出处：https://dev.meta.ai/models/muse-ember</description></item></channel></rss>
+出处：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</description></item></channel></rss>
