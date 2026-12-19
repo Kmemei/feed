@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>INTELLECT-4 拿 DeepSeek V4 Flash 的基座做后训练，OpenRouter 价比 DeepSeek 官方端点便宜三分之一</title><link>https://kmemei.github.io/feed/#p-c1724eba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c1724eba</guid><pubDate>Sat, 19 Dec 2026 13:03:00 +0800</pubDate><description>12 月 18 日发布，284B 总参 / 13B 激活、1M 上下文，权重 MIT 放在 Hugging Face；整套后训练（数据生成、SFT、异步 RL）都在 DeepSeek-V4-Flash 基座上做，训成递归语言模型，会写 Python 在持久内核里跑、从代码里调工具、自己压缩上下文，主攻长程 agent。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>美团 LongCat 放出 2.6-Flash 预览版，API 能调但价目表还没给它单列</title><link>https://kmemei.github.io/feed/#p-98854edb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98854edb</guid><pubDate>Sat, 19 Dec 2026 17:05:00 +0800</pubDate><description>12 月 18 日 LongCat API 开放平台的更新日志上了 `LongCat-2.6-Flash-Preview`，官方定位是旗舰级性能、Flash 级速度；1M 上下文、单次最多出 256K，除文本外能吃图片和视频，支持工具调用和思考开关，兼容 OpenAI 与 Anthropic 两种接口，文档点名适配 Claude Code、Hermes、OpenClaw、OpenCode、Kilo Code。
+
+到 12 月 19 日，按量付费文档和定价页仍只列 LongCat-2.5 的限时价，输入 2 元、缓存命中 0.04 元、输出 8 元每百万；2.6 自己的单价、参数量和评测分数都还没公布，模型详情接口的示例里 pricing 写的也是 2 / 8 / 0.04。
+
+官方 X 帖在回复里写，之前下过单的用户每天送 500 万免费 token，00:00 清零不结转、缓存命中不计入，现有的 Token 资源包也能用在 2.6 上、按 0.5 倍扣费；大陆账号充值前要先完成实名认证。
+
+出处：https://longcat.chat/platform/docs/zh/change-log</description></item><item><title>INTELLECT-4 拿 DeepSeek V4 Flash 的基座做后训练，OpenRouter 价比 DeepSeek 官方端点便宜三分之一</title><link>https://kmemei.github.io/feed/#p-c1724eba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c1724eba</guid><pubDate>Sat, 19 Dec 2026 13:03:00 +0800</pubDate><description>12 月 18 日发布，284B 总参 / 13B 激活、1M 上下文，权重 MIT 放在 Hugging Face；整套后训练（数据生成、SFT、异步 RL）都在 DeepSeek-V4-Flash 基座上做，训成递归语言模型，会写 Python 在持久内核里跑、从代码里调工具、自己压缩上下文，主攻长程 agent。
 
 OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输出 $0.40、缓存读 $0.01 每百万，按今天 6.71 的汇率约 0.67 / 2.68 元，比 DeepSeek 空闲档的 1 / 4 元还低三分之一，不到高峰档 2 / 8 元的一半；同一目录里还有免费变体，没写截止日。
 
@@ -205,10 +211,4 @@ Meta 12 月 8 日发的，官方 X 帖写「免费到 12 月 15 日」，开发�
 
 模型页给的上下文是 1M，原生吃文本、图像、音频和视频，定位是给 agent 当执行层——大模型规划、它去跑成千上万次子任务，官方自报同样的任务成本大约是对上一代的一半。OpenRouter 这个免费变体也是 1M 上下文、单次最多出 52.4 万 token，挂了两家 provider，近三天可用率 100%；免费期结束后这条免费变体还留不留，两家都没说。
 
-出处：https://dev.meta.ai/models/muse-ember</description></item><item><title>DeepSeek 新版本和「降价 50%」都还是群里的话，官方价目一个字没动</title><link>https://kmemei.github.io/feed/#p-b4288024</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b4288024</guid><pubDate>Tue, 08 Dec 2026 20:04:00 +0800</pubDate><description>12 月 6 日（北京时间 7 日凌晨）API 平台 Command Code 在 X 上只发了四个词「V5 or V4.2」，社区把它当成发布信号；DeepSeek 的 DSH 负责人崔添翼随后在群里回了「假新闻」，这话是通过媒体转述出来的，官方没有发过任何公告。今天又有人扩散一版偷跑价，说 V4.2 Flash 上线后 API 降价一半，输入从 $0.30 到 $0.15、输出从 $1.20 到 $0.60。
-
-官方 API 文档最新一条仍是 11 月 13 日的「App 能力上 API」，价目页现读 `deepseek-flash` 空闲 1 元输入 / 4 元输出、高峰 2 元 / 8 元、缓存命中 0.02 与 0.04，跟 1017 版上线时一样，距那个版本发布已经 52 天。
-
-那组美元价按今天 6.68 的汇率折过来是 2.00 元 / 8.02 元，正好是现在的高峰价；砍一半到 1.00 / 4.01 元，也就是现在的空闲价。所谓降价一半如果真落地，等于把全时段都按现在的空闲档收，不是新的低价档。
-
-出处：https://api-docs.deepseek.com/zh-cn/quick_start/pricing</description></item></channel></rss>
+出处：https://dev.meta.ai/models/muse-ember</description></item></channel></rss>
