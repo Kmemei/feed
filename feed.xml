@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>方舟把 Doubao-Seed-Evolving 降价一半，还补上了音频输入</title><link>https://kmemei.github.io/feed/#p-0c526dce</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-0c526dce</guid><pubDate>Fri, 18 Dec 2026 13:05:00 +0800</pubDate><description>截至 12 月 18 日方舟价目页现读，`doubao-seed-evolving` 非音频输入每百万 3 元、缓存命中 0.15 元、输出 15 元；此前是输入 6 元、缓存命中 1.2 元、输出 30 元，输入输出降了一半，缓存命中降了近九成。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Gemini Helium 接过 Hydrogen，价格没动，谷歌说写代码能省两三成</title><link>https://kmemei.github.io/feed/#p-dd8a44d3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dd8a44d3</guid><pubDate>Sat, 19 Dec 2026 09:06:00 +0800</pubDate><description>12 月 18 日谷歌把 `gemini-helium` 放上 Gemini API、AI Studio 和 Gemini app，接替上线仅一个多月的 Gemini 4 Hydrogen，免费档和付费档都能调，免费档的请求仍会用于改进产品。
+
+每百万 token 输入 $1.50、输出 $7.50（思考 token 也算输出），缓存只支持隐式、命中 $0.075，Batch 半价 $0.75 / $3.75；1M 上下文由输入、思考和输出共用，单次默认最多出 64K，后台模式能到 1M。
+
+谷歌官方博客的说法是默认思考档就追平 Hydrogen 最高档的智能分、输出 token 少四成以上，内部编码测试里 medium 档成本估算低 20%–30%、xhigh 档回合速度快一倍；思考档位新增 `minimal`，现在五档，默认 `high`。
+
+出处：https://aistudio.google.com/docs/pricing</description></item><item><title>Seedance 2.6 上了方舟国内 API，Flash 便宜了、480p 没了</title><link>https://kmemei.github.io/feed/#p-2162fd1b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2162fd1b</guid><pubDate>Sat, 19 Dec 2026 09:05:00 +0800</pubDate><description>12 月 18 日晚间方舟挂出 `doubao-seedance-2-6-261215`，单条 4–30 秒、24fps，分辨率只留 720p、1080p 和 4K，2.5 时代那档 480p 撤了。
+
+按 16:9、5 秒、不带视频输入算，旗舰版 7.56 / 18.71 / 30.13 元，跟 2.5 持平；Flash 是 720p 3.02 元、1080p 6.08 元（约 0.60 / 1.22 元每秒），比 2.5 Flash 的 720p 4.97 元便宜，还多出 1080p 档。
+
+参考视频会把单价撑高，2.6 一条 8.16–31.75 / 20.12–78.25 / 33.24–129.28 元；个人号非 4K 180 RPM、并发 3，4K 只有 15 RPM、并发 1。
+
+出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item><item><title>方舟把 Doubao-Seed-Evolving 降价一半，还补上了音频输入</title><link>https://kmemei.github.io/feed/#p-0c526dce</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-0c526dce</guid><pubDate>Fri, 18 Dec 2026 13:05:00 +0800</pubDate><description>截至 12 月 18 日方舟价目页现读，`doubao-seed-evolving` 非音频输入每百万 3 元、缓存命中 0.15 元、输出 15 元；此前是输入 6 元、缓存命中 1.2 元、输出 30 元，输入输出降了一半，缓存命中降了近九成。
 
 这轮升级还给它加了音频输入，每百万 45 元，音频缓存命中 2.25 元。模型定位 Coding 与 Agent、周级持续迭代，1M 上下文、256K 输出、默认开深度思考，调价后和豆包 2.2 Turbo 同价。
 
@@ -199,16 +211,4 @@ OpenAI 的模型列表里最新的还是 `gpt-6.2-astra` 和 `gpt-6.2-sol`，没
 
 「6.2 Astra 降价一半」那个数字来自 Batch 栏：Standard 档仍是每百万输入 $8、输出 $40、缓存 $0.40，$4/$20 是异步批量的五折价，Sol 的 $2.50/$15 同理，一直就是这个价。
 
-出处：https://developers.openai.com/api/docs/models</description></item><item><title>SubQ 的 Savant 现在免费到 12 月 13 日，4M 上下文随便读</title><link>https://kmemei.github.io/feed/#p-2cb81062</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2cb81062</guid><pubDate>Tue, 08 Dec 2026 18:06:00 +0800</pubDate><description>月初它的价目还是每百万输入 $0.10、输出 $0.50、缓存命中 $0.01，现在官网顶栏和定价卡都写着「SubQ Savant is free to use until December 13」，旁边挂着「ends December 13」的倒计时，今天算还剩 5 天。这是促销不是调价，定价卡下面那三行标价没删，13 日之后按原价走。
-
-接口 `https://api.subq.ai/v1`，Chat Completions 和 Responses 都吃，模型 ID `subq-savant-1.4`，单次最多读 400 万 token，任何长度的单价一样；限流按组织算，每分钟 250 次请求、550 万 token、10 个并发。推理默认 high 且关不掉，temperature 只能填 1。
-
-默认输入输出留 60 天再删，零数据保留要另外申请；Responses 的会话历史和上传的文件不会自己过期，得手动删。羊毛号在传注册送 15 美元，官网定价页和 FAQ 里都找不到这个数，别按它算账。
-
-出处：https://subq.ai/pricing</description></item><item><title>Cohere 放出 2B 的开源转写模型，中文在 14 种语言里</title><link>https://kmemei.github.io/feed/#p-33929d32</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-33929d32</guid><pubDate>Tue, 08 Dec 2026 14:06:00 +0800</pubDate><description>12 月 7 日晚上发的 Transcribe 2，Apache 2.0，2B 参数，另有一个 450M 的 Nano 版；14 种语言包含中文（还有日韩越），支持自动识别语种、逐字稿与清洗稿两种输出，词级时间戳精度 10 毫秒，也能当强制对齐器用。
-
-官方口径是七个英文数据集平均词错率 4.39%，比 Whisper large-v3 低 3.45 个百分点，FLEURS 上 14 种语言平均 2.99%、比 Whisper large-v3 低四成多，在 Hugging Face 开放 ASR 榜上排开放权重第一；中文没有单独公布成绩，拿来做中文转写先自己测一段更稳。
-
-超过 35 秒的音频会自动在静音点切开、再用 audio_chunk_index 拼回去，官方说 Nano 在单张 H100 上能跑到实时的 8,120 倍、2B 版 4,310 倍，权重已经挂在 Hugging Face，也能走 Cohere 的 API 和 Model Vault。
-
-出处：https://cohere.com/blog/transcribe-2</description></item></channel></rss>
+出处：https://developers.openai.com/api/docs/models</description></item></channel></rss>
