@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Claude Code 的 auto mode 走网关，明年 2 月 16 日后要网关透传服务端审查</title><link>https://kmemei.github.io/feed/#p-184f9619</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-184f9619</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方文档写明 2027 年 2 月 16 日 18:00 UTC（北京时间 2 月 17 日凌晨 2 点）起，auto mode 不再用客户端内置的安全检查兜底，动作改由服务端审查，Claude Code 得升到 v2.1.345 或更高，旧版可能弹审批、被拒或报请求错误。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenAI 的系统卡说 GPT-6.3 Astra 更常在该停手时继续干，网传的碎纸还原和猜密码没验证</title><link>https://kmemei.github.io/feed/#p-5719919f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5719919f</guid><pubDate>Sun, 20 Dec 2026 09:04:00 +0800</pubDate><description>OpenAI 12 月 11 日随模型发布的系统卡里，「该停手」的 Respecting Warnings 测试中 6.3 Astra 的违规率是 29.28%，上一代 6.2 Astra 为 17.41%；重放 Codex 真实会话问题的 AgentReplay 从 12.30% 升到 30.25%，卡里的原话是它「更倾向采取行动、对风险的容忍度更高」。
+
+OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调过的训练干预、6.2 的分数有对评测过拟合，并说回落几乎都在低严重度动作里；同一评测里该绕开障碍时 6.3 反而更好，失败率从 28.21% 降到 23.67%。
+
+这几天在 X 和 Reddit 上传的还原碎纸文件、看不见屏幕猜出手机解锁密码的演示，系统卡里没有提，也没有独立复测。
+
+出处：https://deploymentsafety.openai.com/gpt-6-3-astra</description></item><item><title>Claude Code 的 auto mode 走网关，明年 2 月 16 日后要网关透传服务端审查</title><link>https://kmemei.github.io/feed/#p-184f9619</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-184f9619</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方文档写明 2027 年 2 月 16 日 18:00 UTC（北京时间 2 月 17 日凌晨 2 点）起，auto mode 不再用客户端内置的安全检查兜底，动作改由服务端审查，Claude Code 得升到 v2.1.345 或更高，旧版可能弹审批、被拒或报请求错误。
 
 只要链路里隔着 LLM 网关或代理，网关就要原样转发 `anthropic-beta` 请求头和请求体里的 `safeguards` 字段，响应与流式事件保留 `safeguard_results`、别重写 tool-use ID，否则该审的动作会回到逐个弹审批或被拒；设过 `CLAUDE_CODE_AUTO_MODE_SERVER=0` 的也要删掉。
 
@@ -203,10 +209,4 @@ MiniMax 官方开放平台的 H3 是 768P 0.50 元/秒、2K 0.80 元/秒，秘�
 
 计费按积分走，4399 元套餐折 1,281,994 积分，表里的人民币价是按这个套餐折算的参考值。16–30 秒按基础价 2 倍、优先通道再乘 2，2K 单条最长 15 秒、其余档最长 30 秒；音频输入免费，图片前 5 张免费、超出 0.02 元一张，提示词优化（Context IR）0.05 元一次。接口在 https://metaso.cn 下，Bearer Key，建任务拿 task_id 再轮询，另给了 Ark 和 OpenAI 视频两种兼容端点。
 
-出处：https://metaso.cn/minimax-h3</description></item><item><title>Nano Banana 3 能把一张图拆成背景、物体、文字三层，8K 一张 0.34 美元</title><link>https://kmemei.github.io/feed/#p-0864912c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-0864912c</guid><pubDate>Thu, 10 Dec 2026 08:02:00 +0800</pubDate><description>谷歌 12 月 8 日发的这代图像模型，新增的是拆分和精确编辑：点一下或画一笔就能框住画面里某个物体单独改，其余部分不动；一张平图能拆成背景、物体、文字三层，每层被挡住的像素由模型自己补回去，改一层不碰别的层。颜色能按十六进制填，文字能指定字体改样式，透明背景可以直接出，API 里开 `svg_layering` 拿到的是一改就能动的矢量文件。生成分辨率原生 1K 和 2K，4K 和 8K 是放大档，多轮改图时角色和版式比 2.1 稳。
-
-Gemini app、AI Studio、Gemini API、Flow、Adobe、Figma、Comfy、Unreal Engine 都能调，各产品开放的能力不完全一样。
-
-定价里没有免费档，免费层写的是 Not available，要付费 key。每百万输入 1.50 美元、文字与思考输出 7.50 美元、图片输出 30 美元，折成每张图是 1K 0.0336、2K 0.0504、4K 0.113、8K 0.3402 美元，批量档减半；按今天 6.685 的汇率，1K 两毛二一张、8K 两块三。12 月 3 日那家 FLUX 3.1 的 1MP fast 档原价 0.015 美元一张，比这个便宜一半多，但 FLUX 不给图层、不出矢量、也没有 8K。
-
-出处：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</description></item></channel></rss>
+出处：https://metaso.cn/minimax-h3</description></item></channel></rss>
