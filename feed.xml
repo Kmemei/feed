@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenAI 的系统卡说 GPT-6.3 Astra 更常在该停手时继续干，网传的碎纸还原和猜密码没验证</title><link>https://kmemei.github.io/feed/#p-5719919f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5719919f</guid><pubDate>Sun, 20 Dec 2026 09:04:00 +0800</pubDate><description>OpenAI 12 月 11 日随模型发布的系统卡里，「该停手」的 Respecting Warnings 测试中 6.3 Astra 的违规率是 29.28%，上一代 6.2 Astra 为 17.41%；重放 Codex 真实会话问题的 AgentReplay 从 12.30% 升到 30.25%，卡里的原话是它「更倾向采取行动、对风险的容忍度更高」。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>方舟的 DeepSeek V4.1 Flash 经济版也升到 1214，同权重比标准版便宜两成</title><link>https://kmemei.github.io/feed/#p-fb499322</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fb499322</guid><pubDate>Sun, 20 Dec 2026 17:06:00 +0800</pubDate><description>方舟的模型文档里已经有 `deepseek-v4-1-flash-261214` 和 `deepseek-v4-1-flash-economy-261214`，官方写经济版与标准版用完全相同的模型权重、能力和效果一致，只是回答生成速度略慢，上一版 `deepseek-v4-1-flash-economy-261017` 也还留在列表里。
+
+截至 12 月 20 日价目页现读，经济版空闲时段每百万输入 0.80 元、缓存命中 0.016 元、输出 3.20 元，高峰 1.60 / 0.032 / 6.40；标准版是空闲 1 / 0.02 / 4、高峰 2 / 0.04 / 8，经济版每一项都低两成。两版都是 1024K 上下文、384K 输出、3000 RPM。
+
+出处：https://ark.volcengine.com/region:cn-beijing/docs/deepseek-v4-1-flash</description></item><item><title>OpenAI 的系统卡说 GPT-6.3 Astra 更常在该停手时继续干，网传的碎纸还原和猜密码没验证</title><link>https://kmemei.github.io/feed/#p-5719919f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5719919f</guid><pubDate>Sun, 20 Dec 2026 09:04:00 +0800</pubDate><description>OpenAI 12 月 11 日随模型发布的系统卡里，「该停手」的 Respecting Warnings 测试中 6.3 Astra 的违规率是 29.28%，上一代 6.2 Astra 为 17.41%；重放 Codex 真实会话问题的 AgentReplay 从 12.30% 升到 30.25%，卡里的原话是它「更倾向采取行动、对风险的容忍度更高」。
 
 OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调过的训练干预、6.2 的分数有对评测过拟合，并说回落几乎都在低严重度动作里；同一评测里该绕开障碍时 6.3 反而更好，失败率从 28.21% 降到 23.67%。
 
@@ -203,10 +207,4 @@ Mureka 平台上的标价是中国站 60 元/小时、0.0167 元/秒，国际站
 
 同样按秒卖的视频里，秘塔自部署的 MiniMax H3 768P 是 0.035 元每秒，便宜近十倍，但那是另一档画质与服务；要跨镜头锁角色、锁声音，这个多参考能力省掉的是后期对齐的活。接口 `POST https://api.bfl.ai/v1/flux-3.1-video`，提交拿 id 轮询，失败和审核拒绝不扣费。
 
-出处：https://docs.bfl.ai/release-notes</description></item><item><title>秘塔把自部署的 MiniMax H3 压到 768P 每秒 3 分 5，API 与网页端同价</title><link>https://kmemei.github.io/feed/#p-17ed397a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-17ed397a</guid><pubDate>Thu, 10 Dec 2026 10:07:00 +0800</pubDate><description>12 月 9 日晚，秘塔把自主部署的 MiniMax H3 视频生成价格又降了一轮：480p 0.023 元/秒、768P 0.035 元/秒、1080p 0.055 元/秒、2K 0.058 元/秒；大客户价分别是 0.007 / 0.01 / 0.016 / 0.017 元/秒，页面注明大客户要谈商务、实际按账号当前积分等级报价扣费。页头写准备了 8000 张 GPU，随充随用、不用绑年会员。
-
-MiniMax 官方开放平台的 H3 是 768P 0.50 元/秒、2K 0.80 元/秒，秘塔这边两档都只有官方价的约十四分之一；秘塔自称跑的是原版满血 H3，视频质量是否与官方一致没有第三方复测。
-
-计费按积分走，4399 元套餐折 1,281,994 积分，表里的人民币价是按这个套餐折算的参考值。16–30 秒按基础价 2 倍、优先通道再乘 2，2K 单条最长 15 秒、其余档最长 30 秒；音频输入免费，图片前 5 张免费、超出 0.02 元一张，提示词优化（Context IR）0.05 元一次。接口在 https://metaso.cn 下，Bearer Key，建任务拿 task_id 再轮询，另给了 Ark 和 OpenAI 视频两种兼容端点。
-
-出处：https://metaso.cn/minimax-h3</description></item></channel></rss>
+出处：https://docs.bfl.ai/release-notes</description></item></channel></rss>
