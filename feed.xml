@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>方舟的 DeepSeek V4.1 Flash 经济版也升到 1214，同权重比标准版便宜两成</title><link>https://kmemei.github.io/feed/#p-fb499322</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fb499322</guid><pubDate>Sun, 20 Dec 2026 17:06:00 +0800</pubDate><description>方舟的模型文档里已经有 `deepseek-v4-1-flash-261214` 和 `deepseek-v4-1-flash-economy-261214`，官方写经济版与标准版用完全相同的模型权重、能力和效果一致，只是回答生成速度略慢，上一版 `deepseek-v4-1-flash-economy-261017` 也还留在列表里。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>CrossOver Preview 和 Whisky 都把 Wine 升到 11.23，Whisky 免费</title><link>https://kmemei.github.io/feed/#p-17473ec0</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-17473ec0</guid><pubDate>Mon, 21 Dec 2026 13:08:00 +0800</pubDate><description>CodeWeavers 12 月 11 日放出 CrossOver Preview 20261211，Wine 升到 11.23、DXMT 升到 0.81，D3DMetal 4 beta 4 在 Intel 和 ARM64 的瓶子里都能用；官方写明 Preview 只给有有效 CrossOver 授权的用户，装在正式版旁边，旧瓶子要在 Preview 里手动打开，也不会自动更新。
+
+免费的 Whisky 社区续作 12 月 15 日发 3.10.6，修好 GPTK 4.0 beta 4 的导入；12 月 14 日挂出的 beta 引擎 v4.9.0-beta.1 也换成 Wine 11.23 加 CrossOver 26.3 的 macOS 补丁，还修了 UE5 游戏在 D3DMetal 下 H.264 视频黑屏，稳定引擎仍是 4.8.11。
+
+Whisky 的 beta 引擎要在设置里自己切到 Beta Engine，D3DMetal 也得自己从 Apple 开发者页下载后导入。
+
+出处：https://github.com/frankea/Whisky/releases/tag/v4.9.0-beta.1</description></item><item><title>WorkBuddy 把 Qwen4-Max 加进内置模型，订阅用户先能调</title><link>https://kmemei.github.io/feed/#p-dea456b5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dea456b5</guid><pubDate>Sun, 20 Dec 2026 21:05:00 +0800</pubDate><description>12 月 19 日 WorkBuddy 宣布内置模型接入阿里 Qwen4-Max，官方 X 的原话是「New model in the stack: Qwen4-Max on WorkBuddy」。腾讯说因为资源紧张，目前订阅用户优先调用，之后有资源再逐步面向所有用户开放，没给时间表。
+
+Qwen4-Max 是 2.4 万亿参数、原生视觉、100 万 token 上下文。PChome 看到的积分消耗系数是 0.6 倍，和 GLM-5.4、GLM-5.3 同档，DeepSeek V4.1 Flash 是 0.1 倍；另一篇报道写 0.53，腾讯自己的介绍里没给这个数。
+
+出处：https://www.ithome.com/1/044/423.htm</description></item><item><title>方舟的 DeepSeek V4.1 Flash 经济版也升到 1214，同权重比标准版便宜两成</title><link>https://kmemei.github.io/feed/#p-fb499322</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fb499322</guid><pubDate>Sun, 20 Dec 2026 17:06:00 +0800</pubDate><description>方舟的模型文档里已经有 `deepseek-v4-1-flash-261214` 和 `deepseek-v4-1-flash-economy-261214`，官方写经济版与标准版用完全相同的模型权重、能力和效果一致，只是回答生成速度略慢，上一版 `deepseek-v4-1-flash-economy-261017` 也还留在列表里。
 
 截至 12 月 20 日价目页现读，经济版空闲时段每百万输入 0.80 元、缓存命中 0.016 元、输出 3.20 元，高峰 1.60 / 0.032 / 6.40；标准版是空闲 1 / 0.02 / 4、高峰 2 / 0.04 / 8，经济版每一项都低两成。两版都是 1024K 上下文、384K 输出、3000 RPM。
 
@@ -197,14 +207,4 @@ Mureka 平台上的标价是中国站 60 元/小时、0.0167 元/秒，国际站
 
 模型权重没有公开，GitHub 上开的是 SkyAudio-EditBench 评测集（74 项任务、2,220 个请求）和评测代码。官方技术报告里，自家基准的通过率是 90.32%，第三方 MMAE 的严格全项达标率是 10.40%——EMR 要求一条请求里每一处改动都完全正确，原样返回的对照组也只有 4.60%。Seed-TTS 的生僻字、多音字中文子集上错误率 7.90%，ElevenLabs v4 是 3.48%。
 
-出处：https://github.com/SkyworkAI/SkyAudio-V1</description></item><item><title>HappyWan 提醒来源不明的低价接入，模型版本和素材安全都没保证</title><link>https://kmemei.github.io/feed/#p-f7b123c5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f7b123c5</guid><pubDate>Thu, 10 Dec 2026 14:04:00 +0800</pubDate><description>12 月 10 日午间 HappyWan 团队发公告，说模型上线后市场上出现大量来源不明的低价促销信息。未经官方授权的第三方服务不保证模型版本和生成效果；用别人的账号接入，上传的素材、生成的作品和个人信息都有泄露风险。
-
-官方给的接入路径是 happywan.cn、千问 AI 平台官方 API 和授权伙伴平台，问题走官网客服，企业客户找阿里云商务经理。HappyWan 12 月 8 日全量上线，单次可直出 45 秒视频。
-
-出处：https://finance.sina.com.cn/stock/t/2026-12-10/doc-inkcrnar8937922.shtml</description></item><item><title>FLUX 3.1 Video 一次能混 8 个参考素材，出片自带声音，五折到 12 月 23 日</title><link>https://kmemei.github.io/feed/#p-02d34f85</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-02d34f85</guid><pubDate>Thu, 10 Dec 2026 12:03:00 +0800</pubDate><description>12 月 9 日上线的 FLUX 3.1 Video 带 Omni Reference，一次请求最多混 8 个图、视频、音频参考，可以把人物、服装、动作、声音锁在同一条片子里；也能拿现成视频当参考，换主体、改画面里的字、改运镜和打光。单条 5 到 20 秒，24fps MP4，始终带同步音轨，画幅从 21:9 到 9:21 共八种，分辨率 hd 到 uhd。
-
-计费按输出秒数算，参考素材不单独收钱。fast 文生或首帧动画 hd $0.10、fhd $0.20、qhd $0.26、uhd $0.39 每秒，quality 各档贵两分钱；带参考或做视频编辑走另一档，fast hd $0.11 到 quality uhd $0.44。12 月 9 到 23 日自动五折，23 日到 1 月 6 日七五折；hd 折后每秒 $0.05，按今天 6.6856 的汇率约 0.33 元，5 秒一条一块七。
-
-同样按秒卖的视频里，秘塔自部署的 MiniMax H3 768P 是 0.035 元每秒，便宜近十倍，但那是另一档画质与服务；要跨镜头锁角色、锁声音，这个多参考能力省掉的是后期对齐的活。接口 `POST https://api.bfl.ai/v1/flux-3.1-video`，提交拿 id 轮询，失败和审核拒绝不扣费。
-
-出处：https://docs.bfl.ai/release-notes</description></item></channel></rss>
+出处：https://github.com/SkyworkAI/SkyAudio-V1</description></item></channel></rss>
