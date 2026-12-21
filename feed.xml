@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>阶跃 StepAudio 3 转正式版，4 个预览 ID 到 12 月 31 日停用</title><link>https://kmemei.github.io/feed/#p-2717b7e5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2717b7e5</guid><pubDate>Mon, 21 Dec 2026 17:05:00 +0800</pubDate><description>阶跃 12 月 18 日把 StepAudio 3 的 Realtime、Chat、Gen、Music 从预览转成正式版，`-preview` 的 4 个旧 ID 还能调到北京时间 12 月 31 日，之后请求里的 `model`（音乐生成是 `model_id`）要换成 `stepaudio-3-realtime`、`stepaudio-3-chat`、`stepaudio-3-gen`、`stepaudio-3-music`。TTS 的 ID `stepaudio-3-tts` 不用改，这次只新增了一批音色。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>混元 Hy4.1 flash 开放公测，在 WorkBuddy 里叫 Hy4 flash dev，报名明天中午截止</title><link>https://kmemei.github.io/feed/#p-54a5835c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54a5835c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯混元 12 月 21 日宣布 Hy4.1 flash 完成研发并开放公测申请，名额有限、按报名顺序放白名单，截止时间是 12 月 22 日中午 12 点；要填一份腾讯问卷并给出 WorkBuddy ID，通过后在 WorkBuddy 里选 `Hy4 flash dev` 模型，只有申请成功的账号看得到。
+
+官方说它在日常办公任务上比 Hy4 flash 显著提升，并且以 Hy4 十二分之一的成本做到略好于 Hy4；参数量、上下文长度、独立评测和 API 价格都还没公布，官方给的体验入口只有 WorkBuddy 客户端。
+
+出处：https://ithome.com/1/045/233.htm</description></item><item><title>腾讯云 1 月 22 日下线 DeepSeek-V4.1-Flash 的 1017 和旧名，自动切换不保证落到 1214</title><link>https://kmemei.github.io/feed/#p-a8c0f07c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a8c0f07c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯云 12 月 21 日公告写明，北京时间 2027 年 1 月 22 日 0 点起，TokenHub、ADP、云开发 CloudBase 下线 `deepseek-v4.1-flash-1017` 和 `deepseek-v4.1-flash`，建议迁到 `deepseek-v4.1-flash-1214`。
+
+符合条件的账号会自动切到「切换时平台上线的 DeepSeek 系列最新模型」，公告特意说不一定是 1214；后付费 API 用户要新模型已开启按量付费才在自动切换范围内，Token Plan 用户只有用 Token Plan API Key 调用的才自动切。不符合条件的不切，下线后请求旧 ID 直接报错。
+
+ADP 的非套餐用户还得在 12 月 30 日后自己去控制台「计费资源清单」的「后付费设置」里打开替换模型的后付费开关，否则调不了新模型。切换期间可能有几秒超时，费用按新模型规则走；TokenHub 价目页现读，1214、1017 和旧名三档目前都是空闲 1 元 / 4 元、高峰 2 元 / 8 元、缓存命中 0.02 / 0.04 元每百万。
+
+出处：https://cloud.tencent.com/announce/detail/2632</description></item><item><title>阶跃 StepAudio 3 转正式版，4 个预览 ID 到 12 月 31 日停用</title><link>https://kmemei.github.io/feed/#p-2717b7e5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2717b7e5</guid><pubDate>Mon, 21 Dec 2026 17:05:00 +0800</pubDate><description>阶跃 12 月 18 日把 StepAudio 3 的 Realtime、Chat、Gen、Music 从预览转成正式版，`-preview` 的 4 个旧 ID 还能调到北京时间 12 月 31 日，之后请求里的 `model`（音乐生成是 `model_id`）要换成 `stepaudio-3-realtime`、`stepaudio-3-chat`、`stepaudio-3-gen`、`stepaudio-3-music`。TTS 的 ID `stepaudio-3-tts` 不用改，这次只新增了一批音色。
 
 定价页现读，Chat 按 token 收，输入 2.70 元、缓存命中 0.70 元、输出 22.00 元每百万；ASR 0.35 元每音频小时，ASR-Max 7.50 元；Realtime 0.65 元每会话分钟，用户和模型说话的时间都算；TTS 和音频生成 95 元每百万计费字符，一个汉字算 3 个字符，折合一万个汉字约 2.85 元；音乐生成无音频输入 16 元、带音频输入 32 元每输出音频小时。
 
@@ -193,16 +203,4 @@ WildSongBench 上官方自报开放权重里质量最高（SongBench 6.582），
 
 模型页现在输入、输出、缓存命中三条都还标「免费」，折后价没挂；同款在百炼的挂牌价是输入 1.5 元、输出 6 元每百万，按这个价两折约 0.3 / 1.2 元。它只吃文本，支持工具调用和 JSON，不支持视觉理解。
 
-出处：https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91</description></item><item><title>即梦把 HappyWan 接进来，超级会员折算 0.09 元/秒</title><link>https://kmemei.github.io/feed/#p-f1d4800c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f1d4800c</guid><pubDate>Fri, 11 Dec 2026 13:04:00 +0800</pubDate><description>12 月 8 日即梦官微宣布开放接入第三方视频模型，HappyWan、Vidu Q4、HappyHorse、Wan 3.0 都已集结在即梦，HappyWan 单次最长 45 秒、最多 70 个参考素材。
-
-官网现读 HappyWan 的会员折算价按年卡档位从 0.09 到 0.29 元/秒，0.09 那档挂在超级会员上（首年 4.5 折 ¥19,656/年、每月 54,600 积分），活动到 12 月 14 日，赠送条数只限 480P/720P、参考视频和输出都不超过 45 秒。
-
-百炼官方 720P 是 0.6 元/秒，按量调用不用先买年卡。
-
-出处：https://sina.cn/news/detail/5373640688533616.html</description></item><item><title>谷歌语音转写换新模型，8 小时音频一次过，价格降三成七</title><link>https://kmemei.github.io/feed/#p-77125c9a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-77125c9a</guid><pubDate>Fri, 11 Dec 2026 09:04:00 +0800</pubDate><description>12 月 10 日上线的 `gemini-transcribe-1` 替代 `gemini-3.5-transcribe`，Interactions API 和 `generateContent` 都能调；单次最多吃 8 小时音频，出词级时间戳，支持 8 人说话人分离、1000 个自定义词，覆盖 93 种语言。
-
-开着说话人分离时单次只到 15 分钟。付费档音频输入每百万 token $1.25、文本输出 $7.50，官方折算约 $0.0032 一分钟（$0.19 一小时），比 3.5 版便宜 37%；免费档不收钱，但请求会被拿去改进产品，付费档不用于训练。
-
-纯中文听写还是 DeepSeek ASR 便宜，官方刊例每小时 0.78 元、限时五折 0.39 元；这个胜在长音频、多语种和要分人的场景。Live 版也一起发了，88 种语言，约 $0.0064 一分钟。
-
-出处：https://aistudio.google.com/docs/models/gemini-transcribe-1</description></item></channel></rss>
+出处：https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91</description></item></channel></rss>
