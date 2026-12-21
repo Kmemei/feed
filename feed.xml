@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>CrossOver Preview 和 Whisky 都把 Wine 升到 11.23，Whisky 免费</title><link>https://kmemei.github.io/feed/#p-17473ec0</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-17473ec0</guid><pubDate>Mon, 21 Dec 2026 13:08:00 +0800</pubDate><description>CodeWeavers 12 月 11 日放出 CrossOver Preview 20261211，Wine 升到 11.23、DXMT 升到 0.81，D3DMetal 4 beta 4 在 Intel 和 ARM64 的瓶子里都能用；官方写明 Preview 只给有有效 CrossOver 授权的用户，装在正式版旁边，旧瓶子要在 Preview 里手动打开，也不会自动更新。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>阶跃 StepAudio 3 转正式版，4 个预览 ID 到 12 月 31 日停用</title><link>https://kmemei.github.io/feed/#p-2717b7e5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2717b7e5</guid><pubDate>Mon, 21 Dec 2026 17:05:00 +0800</pubDate><description>阶跃 12 月 18 日把 StepAudio 3 的 Realtime、Chat、Gen、Music 从预览转成正式版，`-preview` 的 4 个旧 ID 还能调到北京时间 12 月 31 日，之后请求里的 `model`（音乐生成是 `model_id`）要换成 `stepaudio-3-realtime`、`stepaudio-3-chat`、`stepaudio-3-gen`、`stepaudio-3-music`。TTS 的 ID `stepaudio-3-tts` 不用改，这次只新增了一批音色。
+
+定价页现读，Chat 按 token 收，输入 2.70 元、缓存命中 0.70 元、输出 22.00 元每百万；ASR 0.35 元每音频小时，ASR-Max 7.50 元；Realtime 0.65 元每会话分钟，用户和模型说话的时间都算；TTS 和音频生成 95 元每百万计费字符，一个汉字算 3 个字符，折合一万个汉字约 2.85 元；音乐生成无音频输入 16 元、带音频输入 32 元每输出音频小时。
+
+出处：https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release</description></item><item><title>CrossOver Preview 和 Whisky 都把 Wine 升到 11.23，Whisky 免费</title><link>https://kmemei.github.io/feed/#p-17473ec0</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-17473ec0</guid><pubDate>Mon, 21 Dec 2026 13:08:00 +0800</pubDate><description>CodeWeavers 12 月 11 日放出 CrossOver Preview 20261211，Wine 升到 11.23、DXMT 升到 0.81，D3DMetal 4 beta 4 在 Intel 和 ARM64 的瓶子里都能用；官方写明 Preview 只给有有效 CrossOver 授权的用户，装在正式版旁边，旧瓶子要在 Preview 里手动打开，也不会自动更新。
 
 免费的 Whisky 社区续作 12 月 15 日发 3.10.6，修好 GPTK 4.0 beta 4 的导入；12 月 14 日挂出的 beta 引擎 v4.9.0-beta.1 也换成 Wine 11.23 加 CrossOver 26.3 的 macOS 补丁，还修了 UE5 游戏在 D3DMetal 下 H.264 视频黑屏，稳定引擎仍是 4.8.11。
 
@@ -201,10 +205,4 @@ WildSongBench 上官方自报开放权重里质量最高（SongBench 6.582），
 
 纯中文听写还是 DeepSeek ASR 便宜，官方刊例每小时 0.78 元、限时五折 0.39 元；这个胜在长音频、多语种和要分人的场景。Live 版也一起发了，88 种语言，约 $0.0064 一分钟。
 
-出处：https://aistudio.google.com/docs/models/gemini-transcribe-1</description></item><item><title>SkyAudio 把配音、配乐和音效塞进一个模型，权重没开、价格按秒算</title><link>https://kmemei.github.io/feed/#p-f1fa1f97</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f1fa1f97</guid><pubDate>Thu, 10 Dec 2026 21:12:00 +0800</pubDate><description>12 月 9 日昆仑万维发布的 SkyAudio 用同一个模型做理解、生成和编辑，可以从一句描述生成 3 秒到 5 分钟的完整声景，也能按指令改已有录音，替换一句台词时保留说话人的音色和背后的音乐。官方列了 70 多项编辑功能，覆盖 400 多种语言和 26 种中文方言。
-
-Mureka 平台上的标价是中国站 60 元/小时、0.0167 元/秒，国际站 $9/小时、$0.0025/秒，按秒计费。官方 quickstart 写的是登录控制台建 API Key、Bearer 鉴权就能提交任务；有报道说还在内测、要联系销售，官方文档里没写这层门槛。
-
-模型权重没有公开，GitHub 上开的是 SkyAudio-EditBench 评测集（74 项任务、2,220 个请求）和评测代码。官方技术报告里，自家基准的通过率是 90.32%，第三方 MMAE 的严格全项达标率是 10.40%——EMR 要求一条请求里每一处改动都完全正确，原样返回的对照组也只有 4.60%。Seed-TTS 的生僻字、多音字中文子集上错误率 7.90%，ElevenLabs v4 是 3.48%。
-
-出处：https://github.com/SkyworkAI/SkyAudio-V1</description></item></channel></rss>
+出处：https://aistudio.google.com/docs/models/gemini-transcribe-1</description></item></channel></rss>
