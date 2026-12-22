@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SubQ 发布 Savant 1.5，4M 上下文照旧，前七天半价到每百万输入 0.05 美元</title><link>https://kmemei.github.io/feed/#p-e74b3a45</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e74b3a45</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Subquadratic 美西时间 12 月 21 日发布 SubQ Savant 1.5，官方说这是 1.4 之后不到三周的新 checkpoint，4M 上下文没变，改进集中在编码、长程任务完成和工具调用，4M 长度下的 RULER 检索是 90.8%。标价仍是每百万输入 0.10 美元、缓存 0.01、输出 0.50，官网写着上线起七天五折，折后 0.05 / 0.005 / 0.25，文档标的截止时间是太平洋时间 12 月 27 日 23:59（北京时间 12 月 28 日 15:59），按 12 月 22 日 6.712 的汇率折合约 0.34 / 1.68 元，低于 DeepSeek V4.1 Flash 1214 空闲档的 1 / 4 元。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>MOSS 的 MOVA-1.1 上线开放平台，限时免费但没写结束日</title><link>https://kmemei.github.io/feed/#p-ebb9a4fe</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ebb9a4fe</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>模思 12 月 22 日 15:00 在 MOSS 开放平台上线 MOSS-MOVA-1.1，按文字描述加可选的首帧、尾帧图片生成带对白、音效和背景音乐的 MP4，时长 4–15 秒、默认 12 秒，480p 和 768p 两档、五种画幅，提示词最多 2048 字符。
+
+接口是异步的 `POST /v1/videos/generations`，地址 `https://api.mosi.cn/v1`，日常用 `moss-mova-1.1`；在途任务最多 3 个、同时只跑 1 个，超出返回 429；默认右下角带「AI生成」水印、`watermark: false` 可关，任务记录和视频保存 90 天，下载链接 24 小时有效。
+
+计费页写的是限时免费、收费安排另行公告，免费期间不冻结也不扣积分，没给截止日期。
+
+出处：https://platform.moss.cn/docs/models/moss-mova-1.1</description></item><item><title>Kimi K3.2 Flash 先上 Kimi 自家产品，API 还没开放，人民币价定在 2 / 8 元</title><link>https://kmemei.github.io/feed/#p-cdc4772f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-cdc4772f</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>Kimi 12 月 22 日发布 K3.2 Flash，1M 上下文、原生支持图片和视频输入，今天起在 Kimi.com、Kimi 应用、Kimi Work 和 Kimi Code 陆续上线，官方说全量推到用户最多要 12 小时；开放平台的 API 和开源权重都要再等几周。
+
+价目页已经挂出人民币价：每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟 2 元、1 小时 4 元；同一页写着 `kimi-k3.2-flash` 暂未上线 API 开放平台，有采购需求联系销售，博客给的美元价 $0.30 / $1.20 / $0.006 也对得上。
+
+这个价跟 DeepSeek V4.1 Flash 的高峰档 2 / 8 / 0.04 元一模一样，是它闲时档 1 / 4 / 0.02 元的两倍；官方自己列了三个短板：爱过度解释、Max 推理档会想过头、偶尔越界翻目录，日常建议用 Low 或 High 档，高难任务还是 K3.1 Pro 更强。
+
+出处：https://www.kimi.com/blog/kimi-k3-2-flash</description></item><item><title>SubQ 发布 Savant 1.5，4M 上下文照旧，前七天半价到每百万输入 0.05 美元</title><link>https://kmemei.github.io/feed/#p-e74b3a45</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e74b3a45</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Subquadratic 美西时间 12 月 21 日发布 SubQ Savant 1.5，官方说这是 1.4 之后不到三周的新 checkpoint，4M 上下文没变，改进集中在编码、长程任务完成和工具调用，4M 长度下的 RULER 检索是 90.8%。标价仍是每百万输入 0.10 美元、缓存 0.01、输出 0.50，官网写着上线起七天五折，折后 0.05 / 0.005 / 0.25，文档标的截止时间是太平洋时间 12 月 27 日 23:59（北京时间 12 月 28 日 15:59），按 12 月 22 日 6.712 的汇率折合约 0.34 / 1.68 元，低于 DeepSeek V4.1 Flash 1214 空闲档的 1 / 4 元。
 
 Artificial Analysis 的跑分里，它在 SWE-Atlas-QnA-AA（对着真实代码库答题）拿到 73.7%，是表里最高，高于 Sonnet 5.5 的 64.2% 和 Opus 5.5 的 65.9%；AA Coding Agent Index 51.3，比 Haiku 5.5 的 29.6 和 GPT-6 Luna 的 25.9 高出二十多分，但低于 Opus 5.5 的 58.2 和 GPT-6.3 Astra 的 55.3，综合 Intelligence Index 37 分也略低于 DeepSeek V4.1 Flash 1214 的 38，Terminal-Bench 4.1 是 49.0%。它的长处在长上下文检索和 agent 编排，不是硬编码。
 
@@ -193,16 +205,4 @@ WildSongBench 上官方自报开放权重里质量最高（SongBench 6.582），
 
 番计划的第二季条目写的是全 52 话，从第 27 集起算，第 52 集正好是第二季第 26 集；官微到 12 月 12 日只发常规更新，没有完结口径。
 
-出处：https://v.youku.com/v_show/id_XNjUxNjI2NTI4NA==.html</description></item><item><title>硅基流动承认 siliconflow.cn 被恶意攻击，未轮转的旧 API Key 明年 1 月 1 日失效</title><link>https://kmemei.github.io/feed/#p-c28d9961</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c28d9961</guid><pubDate>Sat, 12 Dec 2026 13:07:00 +0800</pubDate><description>12 月 10 日的公告写，平台在日常监测和外部安全研究者协助排查时识别到一起针对 siliconflow.cn 的恶意攻击，部分用户的 API Key 存在被未授权获取的风险；12 月 9 日已完成系统级加固、阻断攻击路径并封堵异常访问，新的密钥体系加了归属人标识和有效期。
-
-所有 2026 年 12 月 9 日 20 点前创建的旧 Key 会在 2027 年 1 月 1 日统一失效清理，平台识别出存在明确暴露风险且当前没有正常业务调用的旧 Key 会在近期自动冻结。异常调用消耗会在 15 个工作日内按充值余额和代金券原路返还，产生的欠费自动核销。
-
-影响范围只限 siliconflow.cn，siliconflow.com 和 tokenplus.cn 的用户不受影响。
-
-出处：https://docs.siliconflow.cn/docs/release-notes/overview</description></item><item><title>Gemini 4 下月 12 日起对缓存写入收 1.25 倍输入价</title><link>https://kmemei.github.io/feed/#p-8089cd82</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-8089cd82</guid><pubDate>Sat, 12 Dec 2026 09:06:00 +0800</pubDate><description>Google 12 月 11 日的发布记录写，2027 年 1 月 12 日起所有 Gemini 4 模型的缓存写入按所在服务档基础输入价的 1.25 倍计费，读缓存仍按 0.05 倍收、等于 95% 折扣；Carbon 标准档输入每百万 $4，写入就是 $5。
-
-单轮、少复用的请求要么多付这 25%，要么在请求里把 `cache_control` 的 `mode` 设成 `off`，关掉当轮写入，已经从缓存读取的部分不受影响。
-
-缓存写入后默认保底 5 分钟内可命中，比现在随时可能被挤掉要稳；Batch 这次不动，Gemini 3 及更早的模型价格也不变。
-
-出处：https://aistudio.google.com/docs/caching</description></item></channel></rss>
+出处：https://v.youku.com/v_show/id_XNjUxNjI2NTI4NA==.html</description></item></channel></rss>
