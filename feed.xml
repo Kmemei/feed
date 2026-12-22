@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>混元 Hy4.1 flash 开放公测，在 WorkBuddy 里叫 Hy4 flash dev，报名明天中午截止</title><link>https://kmemei.github.io/feed/#p-54a5835c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54a5835c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯混元 12 月 21 日宣布 Hy4.1 flash 完成研发并开放公测申请，名额有限、按报名顺序放白名单，截止时间是 12 月 22 日中午 12 点；要填一份腾讯问卷并给出 WorkBuddy ID，通过后在 WorkBuddy 里选 `Hy4 flash dev` 模型，只有申请成功的账号看得到。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SubQ 发布 Savant 1.5，4M 上下文照旧，前七天半价到每百万输入 0.05 美元</title><link>https://kmemei.github.io/feed/#p-e74b3a45</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e74b3a45</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Subquadratic 美西时间 12 月 21 日发布 SubQ Savant 1.5，官方说这是 1.4 之后不到三周的新 checkpoint，4M 上下文没变，改进集中在编码、长程任务完成和工具调用，4M 长度下的 RULER 检索是 90.8%。标价仍是每百万输入 0.10 美元、缓存 0.01、输出 0.50，官网写着上线起七天五折，折后 0.05 / 0.005 / 0.25，文档标的截止时间是太平洋时间 12 月 27 日 23:59（北京时间 12 月 28 日 15:59），按 12 月 22 日 6.712 的汇率折合约 0.34 / 1.68 元，低于 DeepSeek V4.1 Flash 1214 空闲档的 1 / 4 元。
+
+Artificial Analysis 的跑分里，它在 SWE-Atlas-QnA-AA（对着真实代码库答题）拿到 73.7%，是表里最高，高于 Sonnet 5.5 的 64.2% 和 Opus 5.5 的 65.9%；AA Coding Agent Index 51.3，比 Haiku 5.5 的 29.6 和 GPT-6 Luna 的 25.9 高出二十多分，但低于 Opus 5.5 的 58.2 和 GPT-6.3 Astra 的 55.3，综合 Intelligence Index 37 分也略低于 DeepSeek V4.1 Flash 1214 的 38，Terminal-Bench 4.1 是 49.0%。它的长处在长上下文检索和 agent 编排，不是硬编码。
+
+接口是 OpenAI 兼容的 `https://api.subq.ai/v1`，模型 ID `subq-savant-1.5`，OpenRouter 上也有 `subquadratic/subq-savant-1.5`。文档把 1.5 标成 Early access，能不能直接用要看账号的模型列表；推理始终开着、temperature 只能省略或填 1，推理 token 按输出计费，Start 档限流 250 请求/分钟、500 万输入 token/分钟、50 万输出 token/分钟、10 并发。
+
+出处：https://subq.ai/subq-savant-1-5</description></item><item><title>Claude Opus 5.6 和 Sonnet 5.6 换代不涨价，Sonnet 5.6 成了免费版默认模型</title><link>https://kmemei.github.io/feed/#p-d6451eb2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d6451eb2</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Anthropic 美西时间 12 月 21 日发布 Claude Opus 5.6 和 Sonnet 5.6，API 模型 ID 是 `claude-opus-5-6` 和 `claude-sonnet-5-6`，单价跟 5.5 持平，Opus 5.6 每百万输入 4 美元、输出 20 美元，Sonnet 5.6 是 2 美元、10 美元；缓存命中按输入价的 5% 收（0.20 / 0.10 美元），Batch 仍是五折。
+
+两款都是 1M 上下文、128K 最大输出，知识截止到 2026 年 10 月，自适应思考常开、默认 effort 为 medium。官方基准表里 Opus 5.6 的 FrontierCode 2.0 是 57.6%、Terminal-Bench 4.1 是 73.0%、AA Intelligence Index v5.1 是 65 分，都高于 GPT-6.3 Astra 和 Gemini 4 Neon；Sonnet 5.6 的 Terminal-Bench 4.1 是 67.9%，比 Sonnet 5.5 的 68.8% 还低一点。
+
+Opus 5.6 默认要求 30 天数据保留，不符合的请求会直接返回 400；生物、网络安全、LLM 预训练研究和密码学这几类请求会被保守地转到更早的模型，Anthropic 说为此推迟过 Opus 5.6 的全面发布。Claude 应用里两款模型对全部付费档开放，免费版默认模型换成了 Sonnet 5.6。
+
+出处：https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</description></item><item><title>混元 Hy4.1 flash 开放公测，在 WorkBuddy 里叫 Hy4 flash dev，报名明天中午截止</title><link>https://kmemei.github.io/feed/#p-54a5835c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54a5835c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯混元 12 月 21 日宣布 Hy4.1 flash 完成研发并开放公测申请，名额有限、按报名顺序放白名单，截止时间是 12 月 22 日中午 12 点；要填一份腾讯问卷并给出 WorkBuddy ID，通过后在 WorkBuddy 里选 `Hy4 flash dev` 模型，只有申请成功的账号看得到。
 
 官方说它在日常办公任务上比 Hy4 flash 显著提升，并且以 Hy4 十二分之一的成本做到略好于 Hy4；参数量、上下文长度、独立评测和 API 价格都还没公布，官方给的体验入口只有 WorkBuddy 客户端。
 
@@ -193,14 +205,4 @@ WildSongBench 上官方自报开放权重里质量最高（SongBench 6.582），
 
 缓存写入后默认保底 5 分钟内可命中，比现在随时可能被挤掉要稳；Batch 这次不动，Gemini 3 及更早的模型价格也不变。
 
-出处：https://aistudio.google.com/docs/caching</description></item><item><title>GPT-6.3 Astra 12 月 11 日上了 API，价格和 6.2 一样</title><link>https://kmemei.github.io/feed/#p-3b647783</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3b647783</guid><pubDate>Sat, 12 Dec 2026 09:05:00 +0800</pubDate><description>OpenAI 12 月 11 日的发布记录把 `gpt-6.3-astra` 加进 Responses API 和 Chat Completions，1,050,000 上下文、单次最多读 922,000 token、输出 128,000，输入支持文本、图片和音频。
-
-标准价每百万输入 $8、缓存命中 $0.40、输出 $40，超过 272,000 token 的请求整单按 $16/$60 算，Batch 五折、Fast 两倍；按今天 6.692 的汇率，输入约 53.5 元、输出约 267.7 元，与 6.2 Astra 完全同价。
-
-新加的是一套 `video_read` 工具，模型自己挑视频片段、回去多抽几帧、听声音，Responses 里还有 persistent reasoning 测试版，一轮最多给 24 小时跑工具。传了几天的 6.3 Sol 没有出现，模型列表里只有 Astra。
-
-出处：https://developers.openai.com/api/docs/changelog</description></item><item><title>硅基流动的 Xing4.1-Preview 免费到 12 月 15 日，16 日起两折卖五天</title><link>https://kmemei.github.io/feed/#p-fe53db08</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fe53db08</guid><pubDate>Fri, 11 Dec 2026 21:07:00 +0800</pubDate><description>硅基流动 12 月 1 日的上新公告写，这款 285B 总参、单次激活 17B、1M 上下文的模型在平台免费调用到 12 月 15 日，12 月 16 日到 20 日转限时 2 折；公告只给了日期，没写具体到几点，也没写 20 日之后按什么价。
-
-模型页现在输入、输出、缓存命中三条都还标「免费」，折后价没挂；同款在百炼的挂牌价是输入 1.5 元、输出 6 元每百万，按这个价两折约 0.3 / 1.2 元。它只吃文本，支持工具调用和 JSON，不支持视觉理解。
-
-出处：https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91</description></item></channel></rss>
+出处：https://aistudio.google.com/docs/caching</description></item></channel></rss>
