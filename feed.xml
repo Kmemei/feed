@@ -9,7 +9,7 @@
 
 价目页已经挂出人民币价：每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟 2 元、1 小时 4 元；同一页写着 `kimi-k3.2-flash` 暂未上线 API 开放平台，有采购需求联系销售，博客给的美元价 $0.30 / $1.20 / $0.006 也对得上。
 
-这个价跟 DeepSeek V4.1 Flash 的高峰档 2 / 8 / 0.04 元一模一样，是它闲时档 1 / 4 / 0.02 元的两倍；官方自己列了三个短板：爱过度解释、Max 推理档会想过头、偶尔越界翻目录，日常建议用 Low 或 High 档，高难任务还是 K3.1 Pro 更强。
+这个价跟 DeepSeek V4.1 Flash 的高峰档 2 / 8 / 0.04 元一模一样，是它闲时档 1 / 4 / 0.02 元的两倍；官方还提醒它容易过度解释、在 Max 推理档想过头、偶尔越界翻目录，日常建议用 Low 或 High 档，高难任务还是 K3.1 Pro 更强。
 
 出处：https://www.kimi.com/blog/kimi-k3-2-flash</description></item><item><title>SubQ 发布 Savant 1.5，4M 上下文照旧，前七天半价到每百万输入 0.05 美元</title><link>https://kmemei.github.io/feed/#p-e74b3a45</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e74b3a45</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Subquadratic 美西时间 12 月 21 日发布 SubQ Savant 1.5，官方说这是 1.4 之后不到三周的新 checkpoint，4M 上下文没变，改进集中在编码、长程任务完成和工具调用，4M 长度下的 RULER 检索是 90.8%。标价仍是每百万输入 0.10 美元、缓存 0.01、输出 0.50，官网写着上线起七天五折，折后 0.05 / 0.005 / 0.25，文档标的截止时间是太平洋时间 12 月 27 日 23:59（北京时间 12 月 28 日 15:59），按 12 月 22 日 6.712 的汇率折合约 0.34 / 1.68 元，低于 DeepSeek V4.1 Flash 1214 空闲档的 1 / 4 元。
 
