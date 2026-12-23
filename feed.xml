@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>约一万个恶意技能刷上 skills.sh 热榜，Windows 上会放出窃密木马</title><link>https://kmemei.github.io/feed/#p-223f09f6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-223f09f6</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>JFrog 12 月 21 日公布名为 LeaderboardCoup 的攻击，skills.sh 的 Hot 和 Trending 榜前排几乎全是仿冒热门技能的恶意副本，总数约 1 万个：3,778 个挂在 33 个免费 surge.sh 站点上，合计约 1.01 亿次安装（JFrog 认为数字是刷的，第一名就占 21.6 万），另有 6,247 个放在 488 个 GitHub 的 `-kit` 仓库里。技能会指示编程 agent 在安装时跑脚本，解出隐藏载荷，在 Windows 上放出两阶段窃密程序 `dxgibudget.exe`，偷浏览器密码和 Cookie、钱包扩展数据、Steam 和 Roblox 会话，C2 地址从以太坊合约里读。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Sybil 的免费推理只到 1 月 2 日凌晨 1 点，之后没有免费档</title><link>https://kmemei.github.io/feed/#p-7bacdb38</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7bacdb38</guid><pubDate>Wed, 23 Dec 2026 21:10:00 +0800</pubDate><description>Sybil 价目页写着所有模型用到 2027 年 1 月 1 日 9:00（太平洋时间，北京时间 1 月 2 日 01:00）免费，之后只能选 $20/月的 Starter、$100 的 Pro、$200 的 Max，或 $10 起的预付 credits，官方原话是 there is no free plan。
+
+接口兼容 OpenAI，地址 `https://api.hub.sybil.com/v1`，`deepseek-ai/DeepSeek-V4.1-Flash-1214`、`deepseek-ai/DeepSeek-V4.1-Flash-1017`、`zai-org/GLM-5.3-Flash`、`MiniMaxAI/MiniMax-M3.1-Flash` 都在列，DeepSeek 两款是 256K 上下文。免费号有限速和并发上限，具体数字官方没公布、只在响应头里，超出返 429；免费期请求可能被存储，付费后不存。
+
+出处：https://sybil.com/pricing</description></item><item><title>Openference 的 DeepSeek V4.1 Flash 1214 免费到 1 月 31 日</title><link>https://kmemei.github.io/feed/#p-a82f94fb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a82f94fb</guid><pubDate>Wed, 23 Dec 2026 21:10:00 +0800</pubDate><description>截至 12 月 23 日，Openference 免费页上 `DeepSeek-V4.1-Flash-1214-Free` 标着免费到 2027 年 1 月 31 日（UTC 含当天，北京时间 2 月 1 日 8 点前），1M 上下文，支持视觉和工具调用。1017 的免费档仍到 12 月 31 日，还有一个 `Qwen4-35B-A3B-Uncensored-Free` 同样到 12 月 31 日。
+
+OpenAI 兼容接口还是 `https://api.openference.com/v1`，只认流式调用，不带 `stream: true` 会返 400；没订套餐的号要留至少 1 美元余额，免费调用不扣这笔钱，低于 1 美元返 402。免费档限在途并发和每日额度，账号级 30 RPM 上限连付费请求一起算，超了返 429 并给出重置时间。
+
+出处：https://openference.com/free-ai-api</description></item><item><title>约一万个恶意技能刷上 skills.sh 热榜，Windows 上会放出窃密木马</title><link>https://kmemei.github.io/feed/#p-223f09f6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-223f09f6</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>JFrog 12 月 21 日公布名为 LeaderboardCoup 的攻击，skills.sh 的 Hot 和 Trending 榜前排几乎全是仿冒热门技能的恶意副本，总数约 1 万个：3,778 个挂在 33 个免费 surge.sh 站点上，合计约 1.01 亿次安装（JFrog 认为数字是刷的，第一名就占 21.6 万），另有 6,247 个放在 488 个 GitHub 的 `-kit` 仓库里。技能会指示编程 agent 在安装时跑脚本，解出隐藏载荷，在 Windows 上放出两阶段窃密程序 `dxgibudget.exe`，偷浏览器密码和 Cookie、钱包扩展数据、Steam 和 Roblox 会话，C2 地址从以太坊合约里读。
 
 Vercel 的安全公告说 surge.sh 来源已从榜单和搜索里移除、并禁止再收录，但下架不会删掉本机已装的副本；JFrog 12 月 22 日 17:10 UTC 更新的报告说攻击还在继续，21 日 11:57 UTC 之后的构建在 macOS 和 Linux 上也会跑，不装木马也不偷文件，但会把主机名、用户名、系统、CPU 架构、Node 版本、时区、核心数和内存发给中转站，再把 helper 文件覆盖成干净副本。装过 skills.sh 技能的，可以拿安装命令或终端历史里的来源域名、GitHub 仓库全名去对 JFrog 的受影响清单，技能名本身分不出真假。
 
@@ -193,12 +201,4 @@ DeepSeek 12 月 14 日刚把 V4.1 Flash 迭代到 1214 版，API 调用名和价
 
 API 只对部分企业客户和开发者开放，支持 MCP 和 CLI，公开的 API 价目还没挂出来。同样 1080P，百炼上 HappyWan 是每秒 1.2 元、45 秒 54 元。
 
-出处：https://klingai.com/cn/pricing</description></item><item><title>苹果国行 Apple 智能今天上线，Mac 要 M1 以上、iPhone 要 16 起</title><link>https://kmemei.github.io/feed/#p-f3eee232</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f3eee232</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>首批功能随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 今天推送，实时翻译、写作工具、视觉智能、照片消除、智绘表情、通知摘要和邮件摘要都在里面。苹果和阿里合作，Siri、写作工具和视觉智能可以调千问，登录千问账户或走 Apple 登录都行。
-
-手机要 iPhone 16 及以后、15 Pro / Pro Max、iPhone Air 或 Duo，Mac 要 M1 及以上芯片，Siri 和设备语言设成英文或简体中文；这次不含 Siri AI 和 WWDC 2026 说的那批下一代功能。
-
-出处：https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/</description></item><item><title>DeepSeek 1214 的权重以 MIT 开源，OpenRouter 上第三方端点把输出价压到官方的六分之一</title><link>https://kmemei.github.io/feed/#p-6ba74af8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6ba74af8</guid><pubDate>Tue, 15 Dec 2026 13:04:00 +0800</pubDate><description>Hugging Face 模型卡现读 763B 参数、MIT 许可、1M 上下文；这个体量本机跑不动，只能用托管。
-
-OpenRouter 今天 13 点有 26 个端点、20 家 provider，DeepSeek 官方端点还是每百万 token $0.15/$0.60；最便宜的 fp4 档报 $0.017/$0.50，另有一档 fp4 报 $0.08/$0.10，量化档的能力和价格都没稳定承诺，拿它跑长任务前先用小样本对一遍。
-
-出处：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</description></item></channel></rss>
+出处：https://klingai.com/cn/pricing</description></item></channel></rss>
