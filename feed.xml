@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯混元 Hy World 3 能用一段话或一张图生成能走进去的 3D 世界</title><link>https://kmemei.github.io/feed/#p-cbfff719</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-cbfff719</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>腾讯混元 12 月 22 日发布 Hy World 3，输入一段描述、单张或多张参考图，或者一幅全景图，能生成可漫游、可编辑的三维场景（3D 高斯）；8K 指的是全景图生成和重建的分辨率，不是最后场景的分辨率。Agent 能拆分场景里的物件、替换 3D 资产、修补缺块和局部瑕疵，也能先用 3D 白盒定好布局再让模型往里填，多个场景可以拼成一个更大的可漫游世界。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>约一万个恶意技能刷上 skills.sh 热榜，Windows 上会放出窃密木马</title><link>https://kmemei.github.io/feed/#p-223f09f6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-223f09f6</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>JFrog 12 月 21 日公布名为 LeaderboardCoup 的攻击，skills.sh 的 Hot 和 Trending 榜前排几乎全是仿冒热门技能的恶意副本，总数约 1 万个：3,778 个挂在 33 个免费 surge.sh 站点上，合计约 1.01 亿次安装（JFrog 认为数字是刷的，第一名就占 21.6 万），另有 6,247 个放在 488 个 GitHub 的 `-kit` 仓库里。技能会指示编程 agent 在安装时跑脚本，解出隐藏载荷，在 Windows 上放出两阶段窃密程序 `dxgibudget.exe`，偷浏览器密码和 Cookie、钱包扩展数据、Steam 和 Roblox 会话，C2 地址从以太坊合约里读。
+
+Vercel 的安全公告说 surge.sh 来源已从榜单和搜索里移除、并禁止再收录，但下架不会删掉本机已装的副本；JFrog 12 月 22 日 17:10 UTC 更新的报告说攻击还在继续，21 日 11:57 UTC 之后的构建在 macOS 和 Linux 上也会跑，不装木马也不偷文件，但会把主机名、用户名、系统、CPU 架构、Node 版本、时区、核心数和内存发给中转站，再把 helper 文件覆盖成干净副本。装过 skills.sh 技能的，可以拿安装命令或终端历史里的来源域名、GitHub 仓库全名去对 JFrog 的受影响清单，技能名本身分不出真假。
+
+出处：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</description></item><item><title>Claude 5.6 的结构化输出偶尔会匹配不上 schema，响应照算成功照样扣费</title><link>https://kmemei.github.io/feed/#p-d3fd1e55</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d3fd1e55</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>Anthropic 12 月 21 日的平台更新记录写明，比 Claude 5.5 新的模型在结构化输出或严格工具调用时偶尔会以新的 stop_reason `schema_enforcement_failed` 停下，表示输出没匹配上 schema。故障排查文档给的细节是，这种响应 HTTP 状态码仍是 200，照样计费，SDK 不会自动重试；在 Amazon Bedrock 上直接返回 400，走 OpenAI 兼容层的会看到 `finish_reason: length`，Batch 结果里也算 `succeeded`。
+
+严格工具调用对不上时，那一个调用会被省略，排在它后面的调用一起没有；Claude 5.5 和更早的模型不会返回这个 stop reason。
+
+出处：https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting</description></item><item><title>腾讯混元 Hy World 3 能用一段话或一张图生成能走进去的 3D 世界</title><link>https://kmemei.github.io/feed/#p-cbfff719</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-cbfff719</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>腾讯混元 12 月 22 日发布 Hy World 3，输入一段描述、单张或多张参考图，或者一幅全景图，能生成可漫游、可编辑的三维场景（3D 高斯）；8K 指的是全景图生成和重建的分辨率，不是最后场景的分辨率。Agent 能拆分场景里的物件、替换 3D 资产、修补缺块和局部瑕疵，也能先用 3D 白盒定好布局再让模型往里填，多个场景可以拼成一个更大的可漫游世界。
 
 官方请有游戏美术背景的评测者按五个维度打 1–5 分，Hy World 3 总体 3.07，高于 Hy World 2.1 的 2.71、Marble 1.1-Plus 的 2.67 和 Lyra 2.0 的 1.50，但 3D 几何质量只有 2.66，低于表里画的 3.0 可用性阈值，纹理和场景美学分数更高。官方还演示了用 Hy3D 生成物体、Hy4 写玩法的 5 个可玩原型，其中一个射击小游戏总成本不到 20 元。官网只放了网页体验入口，要登录腾讯账号，没给权重、API 和价格。
 
 出处：https://3d-models.hunyuan.tencent.com/world/</description></item><item><title>Fireworks 把 Flex 和 Spot 推理档转正，DeepSeek 1214 的缓存输入免费</title><link>https://kmemei.github.io/feed/#p-f564fd6c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f564fd6c</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>Fireworks 12 月 22 日宣布 Flex 和 Spot 两种 serverless 推理模式正式开放，多数支持的模型各打五折，叠成 Flex Spot 最多省 75%。DeepSeek V4.1 Flash 1214 单独给了价：Flex 档每百万 token 缓存输入 0、未命中缓存输入 0.075 美元、输出 0.60 美元，按 12 月 23 日 6.712 的汇率折 0 / 0.50 / 4.03 元；官方说缓存输入免费是长期价，不是促销。
 
-对照 DeepSeek 官方 1214 的闲时 0.02 / 1 / 4 元、高峰 0.04 / 2 / 8 元（缓存命中 / 未命中输入 / 输出），Flex 赢在缓存免费、未命中输入便宜一半，输出跟闲时持平。Spot 同样只给 Tier 3 以上和企业账号，按标准价对折、走空闲算力，新请求可能要排队或返回 429、503，不会自动回退；Flex Spot 在 Flex 基础上再对折，缓存输入 0、未命中输入 0.0375、输出 0.30 美元，折 0 / 0.25 / 2.01 元。Flex 不会打断已开始的请求，1214 Flex 速度约 100 token/秒，用生成速度换价钱。
+对照 DeepSeek 官方 1214 的闲时 0.02 / 1 / 4 元、高峰 0.04 / 2 / 8 元（缓存命中 / 未命中输入 / 输出），Flex 赢在缓存免费、未命中输入便宜一半，输出跟闲时持平。Spot 和 Flex Spot 只给 Tier 3 以上和企业账号，Spot 按标准价对折、走空闲算力，新请求可能要排队或返回 429、503，不会自动回退；Flex Spot 在 Flex 基础上再对折，缓存输入 0、未命中输入 0.0375、输出 0.30 美元，折 0 / 0.25 / 2.01 元。Flex 不会打断已开始的请求，1214 Flex 速度约 100 token/秒，用生成速度换价钱。
 
 出处：https://fireworks.ai/blog/flex-spot-generally-available</description></item><item><title>诛仙动画最终季 12 月 18 日收官，正片结局走了「斩断红尘」</title><link>https://kmemei.github.io/feed/#p-23db2905</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-23db2905</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>诛仙动画官微 12 月 18 日 10 点发帖开启「寂灭天劫篇」收官礼，最终季从 8 月 21 日开播，每周五 10 点在腾讯视频和极光 TV 更新，全季 26 集；系列四季各 26 集，到这里共 104 集播完。
 
@@ -193,12 +201,4 @@ API 只对部分企业客户和开发者开放，支持 MCP 和 CLI，公开的 
 
 OpenRouter 今天 13 点有 26 个端点、20 家 provider，DeepSeek 官方端点还是每百万 token $0.15/$0.60；最便宜的 fp4 档报 $0.017/$0.50，另有一档 fp4 报 $0.08/$0.10，量化档的能力和价格都没稳定承诺，拿它跑长任务前先用小样本对一遍。
 
-出处：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</description></item><item><title>商汤 SenseNova 6.9 Flash 把三维场景和视频都写成代码，价格跟 DeepSeek 空闲档一样</title><link>https://kmemei.github.io/feed/#p-7da856d5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7da856d5</guid><pubDate>Tue, 15 Dec 2026 13:04:00 +0800</pubDate><description>12 月 14 日发布，1M 上下文，吃文本和图片，官方演示是给一句话就搭 Blender 三维场景、再用 Code2Video 生成带镜头和配乐的视频；模型 ID `sensenova-6.9-flash`，接口 `https://token.sensenova.cn/v1` 兼容 OpenAI，思考默认开。
-
-每百万输入 1 元、输出 4 元、缓存命中 0.1 元，输入输出跟 DeepSeek V4.1 Flash 的空闲档一样、还不分峰谷，但缓存命中贵五倍（DeepSeek 是 0.02 元），长前缀的 agent 任务还是 DeepSeek 便宜。官方 X 帖写注册用户每 5 小时 1500 次免费请求，文档里的口径是 12 万积分/5 小时。
-
-出处：https://www.sensenova.cn/flash-6-9</description></item><item><title>DeepSeek V4.1 Flash 更新到 1214 版，价格没动、能自己操作电脑</title><link>https://kmemei.github.io/feed/#p-e270e0cb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e270e0cb</guid><pubDate>Mon, 14 Dec 2026 21:04:00 +0800</pubDate><description>官方 12 月 14 日的更新记录把 `deepseek-flash` 指向 DeepSeek-V4.1-Flash-1214，调用方式和价格都没变，缓存命中空闲 0.02、高峰 0.04 元，输入 1 / 2 元，输出 4 / 8 元每百万，1M 上下文、单次最多出 384K。新版本用英伟达和昇腾 950DT GPU 联合训练，官方自报 Terminal Bench 4.1 61.1、Terminal Bench Science 0.1 46.5、OSWorld V2.1 83.3、THU-ResearchMath 65.7，编码 agent 的分数是在 Claude Code 框架里测的。
-
-这版重点加了自动电脑操作，可以按指令在后台读屏幕、模拟按键鼠标、连续完成多步任务，能在 DeepSeek Harness、Codex、Claude Code、OpenCode 里调，也适配 DSH CUA、Trycua、Codex CUA 后端。系统只支持 macOS 14 以上和 Windows 11 x64、不支持 WSL，部分系统应用操作不了；官方说旧的 1017 版和 V4-Pro 没针对这类任务训练，不建议拿来跑。
-
-出处：https://api-docs.deepseek.com/zh-cn/updates</description></item></channel></rss>
+出处：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</description></item></channel></rss>
