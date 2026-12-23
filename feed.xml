@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>MOSS 的 MOVA-1.1 上线开放平台，限时免费但没写结束日</title><link>https://kmemei.github.io/feed/#p-ebb9a4fe</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ebb9a4fe</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>模思 12 月 22 日 15:00 在 MOSS 开放平台上线 MOSS-MOVA-1.1，按文字描述加可选的首帧、尾帧图片生成带对白、音效和背景音乐的 MP4，时长 4–15 秒、默认 12 秒，480p 和 768p 两档、五种画幅，提示词最多 2048 字符。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯混元 Hy World 3 能用一段话或一张图生成能走进去的 3D 世界</title><link>https://kmemei.github.io/feed/#p-cbfff719</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-cbfff719</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>腾讯混元 12 月 22 日发布 Hy World 3，输入一段描述、单张或多张参考图，或者一幅全景图，能生成可漫游、可编辑的三维场景（3D 高斯）；8K 指的是全景图生成和重建的分辨率，不是最后场景的分辨率。Agent 能拆分场景里的物件、替换 3D 资产、修补缺块和局部瑕疵，也能先用 3D 白盒定好布局再让模型往里填，多个场景可以拼成一个更大的可漫游世界。
+
+官方请有游戏美术背景的评测者按五个维度打 1–5 分，Hy World 3 总体 3.07，高于 Hy World 2.1 的 2.71、Marble 1.1-Plus 的 2.67 和 Lyra 2.0 的 1.50，但 3D 几何质量只有 2.66，低于表里画的 3.0 可用性阈值，纹理和场景美学分数更高。官方还演示了用 Hy3D 生成物体、Hy4 写玩法的 5 个可玩原型，其中一个射击小游戏总成本不到 20 元。官网只放了网页体验入口，要登录腾讯账号，没给权重、API 和价格。
+
+出处：https://3d-models.hunyuan.tencent.com/world/</description></item><item><title>Fireworks 把 Flex 和 Spot 推理档转正，DeepSeek 1214 的缓存输入免费</title><link>https://kmemei.github.io/feed/#p-f564fd6c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f564fd6c</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>Fireworks 12 月 22 日宣布 Flex 和 Spot 两种 serverless 推理模式正式开放，多数支持的模型各打五折，叠成 Flex Spot 最多省 75%。DeepSeek V4.1 Flash 1214 单独给了价：Flex 档每百万 token 缓存输入 0、未命中缓存输入 0.075 美元、输出 0.60 美元，按 12 月 23 日 6.712 的汇率折 0 / 0.50 / 4.03 元；官方说缓存输入免费是长期价，不是促销。
+
+对照 DeepSeek 官方 1214 的闲时 0.02 / 1 / 4 元、高峰 0.04 / 2 / 8 元（缓存命中 / 未命中输入 / 输出），Flex 赢在缓存免费、未命中输入便宜一半，输出跟闲时持平。Spot 同样只给 Tier 3 以上和企业账号，按标准价对折、走空闲算力，新请求可能要排队或返回 429、503，不会自动回退；Flex Spot 在 Flex 基础上再对折，缓存输入 0、未命中输入 0.0375、输出 0.30 美元，折 0 / 0.25 / 2.01 元。Flex 不会打断已开始的请求，1214 Flex 速度约 100 token/秒，用生成速度换价钱。
+
+出处：https://fireworks.ai/blog/flex-spot-generally-available</description></item><item><title>诛仙动画最终季 12 月 18 日收官，正片结局走了「斩断红尘」</title><link>https://kmemei.github.io/feed/#p-23db2905</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-23db2905</guid><pubDate>Wed, 23 Dec 2026 09:09:00 +0800</pubDate><description>诛仙动画官微 12 月 18 日 10 点发帖开启「寂灭天劫篇」收官礼，最终季从 8 月 21 日开播，每周五 10 点在腾讯视频和极光 TV 更新，全季 26 集；系列四季各 26 集，到这里共 104 集播完。
+
+正片大结局走了原创路线，张小凡为击败鬼王斩断所有红尘因缘，代价是陆雪琪和所有人都忘了他，凡雪在正片里没有成婚，微博上不少原著党看完在吐槽。片尾出现了番外《红鸾笑》的预告，截至 12 月 23 日官方还没公布上线日期。
+
+出处：https://www.sina.cn/news/detail/5377415393576494.html</description></item><item><title>MOSS 的 MOVA-1.1 上线开放平台，限时免费但没写结束日</title><link>https://kmemei.github.io/feed/#p-ebb9a4fe</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ebb9a4fe</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>模思 12 月 22 日 15:00 在 MOSS 开放平台上线 MOSS-MOVA-1.1，按文字描述加可选的首帧、尾帧图片生成带对白、音效和背景音乐的 MP4，时长 4–15 秒、默认 12 秒，480p 和 768p 两档、五种画幅，提示词最多 2048 字符。
 
 接口是异步的 `POST /v1/videos/generations`，地址 `https://api.mosi.cn/v1`，日常用 `moss-mova-1.1`；在途任务最多 3 个、同时只跑 1 个，超出返回 429；默认右下角带「AI生成」水印、`watermark: false` 可关，任务记录和视频保存 90 天，下载链接 24 小时有效。
 
@@ -189,20 +201,4 @@ OpenRouter 今天 13 点有 26 个端点、20 家 provider，DeepSeek 官方端�
 
 这版重点加了自动电脑操作，可以按指令在后台读屏幕、模拟按键鼠标、连续完成多步任务，能在 DeepSeek Harness、Codex、Claude Code、OpenCode 里调，也适配 DSH CUA、Trycua、Codex CUA 后端。系统只支持 macOS 14 以上和 Windows 11 x64、不支持 WSL，部分系统应用操作不了；官方说旧的 1017 版和 V4-Pro 没针对这类任务训练，不建议拿来跑。
 
-出处：https://api-docs.deepseek.com/zh-cn/updates</description></item><item><title>ACE Music v1 Flash 开源，8GB 显存能本地生成整首歌</title><link>https://kmemei.github.io/feed/#p-35646e40</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-35646e40</guid><pubDate>Mon, 14 Dec 2026 13:13:00 +0800</pubDate><description>12 月 14 日公开的 ACE Music v1 Flash，用 Qwen3.5-2B 改的循环 Transformer 加 DiT 和音频解码器，按风格和歌词直接生成整首歌；代码 Apache 2.0，权重走单独的社区许可。
-
-官方说 Apple Silicon、NVIDIA、AMD、Vulkan 和 CPU 都能跑，最低 8GB 显存、约 13GB 磁盘；RTX 5090 首段音频 4.4 秒、3 分 40 秒的歌 55 秒跑完，M5 Max 首段 10.7 秒。它自带 HTTP API，也能当桌面应用、网页或命令行用。
-
-WildSongBench 上官方自报开放权重里质量最高（SongBench 6.582），托管版 v1 在 AA 人声榜以 1160 排在 Suno v6 前面；这些是官方自报和榜单快照，不是第三方复测。社区许可允许商用，年营收超过 50 万美元要另签，单独拿它做音乐生成服务或 API 也要另签。
-
-出处：https://github.com/ACE-Music/ACE-Music-V1-Flash</description></item><item><title>京东云 JoyMaaS 的 2 元新客包，官方按 GLM-5.3-Flash 估约 1574 万 token</title><link>https://kmemei.github.io/feed/#p-7fc3a7b2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7fc3a7b2</guid><pubDate>Mon, 14 Dec 2026 13:13:00 +0800</pubDate><description>京东云 12 月 11 日宣布上线的 JoyMaaS 积分包，新客 2 元买 500 积分，限购 1 个，积分 7 天到期清零；官方按 GLM-5.3-Flash、输入输出 100:1、缓存命中率 75% 估算，500 积分约等于 1574 万 token。
-
-模型清单里 DeepSeek V4.1 Flash 标白天 4 折、夜间 1 折，GLM-5.3 与 GLM-5.3-Flash 也是 4 折，Kimi K3.1 Pro 7 折；夜间档限北京时间 22:00 到次日 08:00。DeepSeek V4.1 Flash 在模型页标的单价是输入 1 元、输出 4 元每百万，1M 上下文、384K 输出、100K TPM / 60 RPM。
-
-接入给 Chat Completions、Responses、Messages 三套协议，OpenAI 和 Anthropic 兼容；1574 万是按特定模型和缓存命中率估的参考值，不是承诺量，换 DeepSeek 跑会少很多。
-
-出处：https://joymaas.jd.com/token-buy</description></item><item><title>《光阴之外》52 集不是大结局，第二季才播到一半</title><link>https://kmemei.github.io/feed/#p-f0057e7f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f0057e7f</guid><pubDate>Sun, 13 Dec 2026 17:04:00 +0800</pubDate><description>优酷正片页现读「更新至 52/78 话」，页面还标着每周日 10 点 VIP、周六 10 点 SVIP 更新；第 52 集《三年和明天》今天 VIP 上线，后面还有 26 话。
-
-番计划的第二季条目写的是全 52 话，从第 27 集起算，第 52 集正好是第二季第 26 集；官微到 12 月 12 日只发常规更新，没有完结口径。
-
-出处：https://v.youku.com/v_show/id_XNjUxNjI2NTI4NA==.html</description></item></channel></rss>
+出处：https://api-docs.deepseek.com/zh-cn/updates</description></item></channel></rss>
