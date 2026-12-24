@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Sybil 的免费推理只到 1 月 2 日凌晨 1 点，之后没有免费档</title><link>https://kmemei.github.io/feed/#p-7bacdb38</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7bacdb38</guid><pubDate>Wed, 23 Dec 2026 21:10:00 +0800</pubDate><description>Sybil 价目页写着所有模型用到 2027 年 1 月 1 日 9:00（太平洋时间，北京时间 1 月 2 日 01:00）免费，之后只能选 $20/月的 Starter、$100 的 Pro、$200 的 Max，或 $10 起的预付 credits，官方原话是 there is no free plan。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯云 hy4-flash 今天 14:00 起静默升级成 Hy4.1 flash，模型 ID 和价格都不动</title><link>https://kmemei.github.io/feed/#p-54ec3e3e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54ec3e3e</guid><pubDate>Thu, 24 Dec 2026 13:08:00 +0800</pubDate><description>腾讯云公告写，北京时间 12 月 24 日 14:00 起，TokenHub、ADP 和云开发 CloudBase 上的 Hy4 flash 自动升级为 Hy4.1 flash，平台自己完成，不用手动迁移。
+
+请求里的 model 参数继续写 `hy4-flash`，实际由 Hy4.1 flash 处理，现有代码和配置不用改；计费标准维持现状，不受影响。
+
+出处：https://cloud.tencent.com/announce/detail/2636</description></item><item><title>腾讯混元 Hy4.1 flash 正式发布并开源，定价不变，WorkBuddy 限免到明年 1 月 31 日</title><link>https://kmemei.github.io/feed/#p-048b05ed</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-048b05ed</guid><pubDate>Thu, 24 Dec 2026 13:08:00 +0800</pubDate><description>腾讯混元 12 月 24 日正式发布并开源 Hy4.1 flash，总参 220B（含 64B Engram）、每 token 激活 12B，原生文本加图片输入、1M 上下文，权重和 INT4 量化版已上 Hugging Face 与 ModelScope，许可是 Tencent Hy License。
+
+官方说数千人公测里，自愿反馈案例中它比 Hy4 flash 提速 25%、总 token 消耗少 30% 以上，PPT 编辑、Word 文档和表格处理提升明显；自动电脑操作已在 WorkBuddy 上线，OSWorld 2.1 任务成功率 74.9%，比 Hy4 flash 高 6.8 个百分点，跨应用协作和精细专业任务仍是短板。
+
+API 维持 Hy4 flash 的定价，每百万输入 0.5 元、输出 2 元、缓存命中 0.02 元；WorkBuddy 限免到 2027 年 1 月 31 日，元宝、ima、企业微信、QQ 等也已接入。OpenRouter 上的腾讯云端点标着五折，输入 $0.035、输出 $0.1405、缓存读 $0.0015，原价是 $0.07 / $0.281 / $0.003。
+
+出处：https://huggingface.co/tencent/Hy4.1-flash</description></item><item><title>Sybil 的免费推理只到 1 月 2 日凌晨 1 点，之后没有免费档</title><link>https://kmemei.github.io/feed/#p-7bacdb38</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7bacdb38</guid><pubDate>Wed, 23 Dec 2026 21:10:00 +0800</pubDate><description>Sybil 价目页写着所有模型用到 2027 年 1 月 1 日 9:00（太平洋时间，北京时间 1 月 2 日 01:00）免费，之后只能选 $20/月的 Starter、$100 的 Pro、$200 的 Max，或 $10 起的预付 credits，官方原话是 there is no free plan。
 
 接口兼容 OpenAI，地址 `https://api.hub.sybil.com/v1`，`deepseek-ai/DeepSeek-V4.1-Flash-1214`、`deepseek-ai/DeepSeek-V4.1-Flash-1017`、`zai-org/GLM-5.3-Flash`、`MiniMaxAI/MiniMax-M3.1-Flash` 都在列，DeepSeek 两款是 256K 上下文。免费号有限速和并发上限，具体数字官方没公布、只在响应头里，超出返 429；免费期请求可能被存储，付费后不存。
 
@@ -193,12 +203,4 @@ Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下�
 
 DeepSeek V4.1 Flash 高峰 2 元 / 8 元、空闲 1 元 / 4 元，豆包这档输入贵一半、输出贵近九成；要长上下文或音频输入时再看它。
 
-出处：https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seed-2-2-turbo</description></item><item><title>WorkBuddy 把 DeepSeek V4.1 Flash 的免费期延到 12 月 31 日，模型换成 1214 版</title><link>https://kmemei.github.io/feed/#p-bd6a2f17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-bd6a2f17</guid><pubDate>Tue, 15 Dec 2026 21:05:00 +0800</pubDate><description>官方 X 上一轮说的是 12 月 1 日到 14 日免费，12 月 14 日（北京时间 15 日凌晨 2 点 56 分）置顶的新帖改成「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December」，账号另一条写「FREE on WorkBuddy until December 31」。国际版定价页的 Free 档热门模型列表里也列着 DeepSeek-V4.1-Flash。
-
-DeepSeek 12 月 14 日刚把 V4.1 Flash 迭代到 1214 版，API 调用名和价格不变。WorkBuddy 这次没说免费到当天几点、有没有并发或次数限制，帖子下有人反映客户端里只看到 1017；国内版是否同步也没提。
-
-出处：https://x.com/WorkBuddy_AI/status/2132550219271479469</description></item><item><title>可灵 4.5 Preview 开放会员，45 秒一条、1080p 最低 0.57 元/秒</title><link>https://kmemei.github.io/feed/#p-5c963dc9</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5c963dc9</guid><pubDate>Tue, 15 Dec 2026 17:05:00 +0800</pubDate><description>12 月 14 日晚发布，今天向会员开放，单次最长 45 秒，提示词上限 1.6 万 token，带样片模式，先用 480p 低成本试镜头，定了再转 1080p 正片。官网挂的是会员生成低至 0.11 元/秒；可灵给每日经济新闻的口径是 480p 最低 0.11、1080p 最低 0.57 元/秒，45 秒分别约 4.95 和 25.65 元，具体按会员档位扣。
-
-API 只对部分企业客户和开发者开放，支持 MCP 和 CLI，公开的 API 价目还没挂出来。同样 1080P，百炼上 HappyWan 是每秒 1.2 元、45 秒 54 元。
-
-出处：https://klingai.com/cn/pricing</description></item></channel></rss>
+出处：https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seed-2-2-turbo</description></item></channel></rss>
