@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯云 hy4-flash 今天 14:00 起静默升级成 Hy4.1 flash，模型 ID 和价格都不动</title><link>https://kmemei.github.io/feed/#p-54ec3e3e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54ec3e3e</guid><pubDate>Thu, 24 Dec 2026 13:08:00 +0800</pubDate><description>腾讯云公告写，北京时间 12 月 24 日 14:00 起，TokenHub、ADP 和云开发 CloudBase 上的 Hy4 flash 自动升级为 Hy4.1 flash，平台自己完成，不用手动迁移。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Fireworks 测 DeepSeek V4.1 Flash 1214，软件工程完成率 80% 与 GPT-6.3 Astra 打平，单次成本 0.16 美元</title><link>https://kmemei.github.io/feed/#p-f26b94c6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f26b94c6</guid><pubDate>Thu, 24 Dec 2026 17:26:00 +0800</pubDate><description>Fireworks 12 月 23 日发布的研究看了 13 项 SII 基准和数千次智能体运行记录，测的是它平台上的 DeepSeek V4.1 Flash 1214。软件工程测试 DeepSWE 里它完成率 80%，GPT-6.3 Astra 是 77.8%，Fireworks 说差距在统计误差内；单次尝试成本 0.16 美元对 6.98 美元，Astra 贵约 44 倍。找漏洞的 PWNBench 上它排第三、开源第一，每个应用试四次，识别出 42% 的已知漏洞，平均花 5.28 美元；Gemini 4 Argon 识别 43% 花了 155 美元，Claude Opus 5.5 识别 57% 花了 301 美元。Gemini 更准、识别出的高危漏洞比例更高，Fireworks 说对安全团队来说这个差距可能值那个溢价。
+
+10 月版到 12 月版，DeepSWE 完成率从 69.6% 升到 80%，WARC-Bench 网页操作从 70.5% 升到 78.6%，token 价格同期减半。一个 DeepSWE 任务里它从一次读 2 个源文件变成一次读 8 个，交互轮数从 164 降到 94，43 项测试全过，比 10 月版多过了 2 项。同一个升级在 Claude Code 里耗时接近减半，在 Codex 里准确率高 5.6 个百分点、耗时反而多 28%。
+
+只算每次尝试都成功的任务，GPT-6.3 Astra 反而更强，所以自动测试能可靠判错时，便宜模型多试几次才划算，错误难发现时一致性更值钱。在 τ³-Banking 上，12 月版完成率从 46.8% 升到 51%，却对不存在的工具尝试解锁 284 次，43 次这类试验里只完成了 21%，其余试验是 52%，10 月版只试过 1 次。
+
+出处：https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/</description></item><item><title>腾讯云 hy4-flash 今天 14:00 起静默升级成 Hy4.1 flash，模型 ID 和价格都不动</title><link>https://kmemei.github.io/feed/#p-54ec3e3e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54ec3e3e</guid><pubDate>Thu, 24 Dec 2026 13:08:00 +0800</pubDate><description>腾讯云公告写，北京时间 12 月 24 日 14:00 起，TokenHub、ADP 和云开发 CloudBase 上的 Hy4 flash 自动升级为 Hy4.1 flash，平台自己完成，不用手动迁移。
 
 请求里的 model 参数继续写 `hy4-flash`，实际由 Hy4.1 flash 处理，现有代码和配置不用改；计费标准维持现状，不受影响。
 
@@ -197,10 +203,4 @@ Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下�
 
 这些文件平时只写项目说明和代码风格，agent 很少先审再执行；配置文件通常又不在版本管理里，感染后很难退回上一版。报道里 Air 的 CTO 说，针对 agent 文件的扫描和管控现在基本是空白。
 
-出处：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description></item><item><title>豆包 2.2 Turbo 的 API 上了方舟，1M 上下文、输入每百万 3 元</title><link>https://kmemei.github.io/feed/#p-dc7d8447</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dc7d8447</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>火山方舟的模型列表 12 月 16 日更新，新出现 `doubao-seed-2-2-turbo-261215`，1M 上下文、单次最多出 256K，文本、图片、视频、音频都能输入，带工具调用和 GUI 操作；同批还有 `coze-2-2-turbo-261215`，价目一样。
-
-官方价目表现读，非音频输入每百万 3 元、输出 15 元、缓存命中 0.15 元，音频输入单独按 45 元算。上一代 2.1 Pro 是 6 元 / 30 元，2.1 Turbo 是 3 元 / 15 元但上下文只有 256K，这代用 Turbo 的价把上下文翻到 1M。
-
-DeepSeek V4.1 Flash 高峰 2 元 / 8 元、空闲 1 元 / 4 元，豆包这档输入贵一半、输出贵近九成；要长上下文或音频输入时再看它。
-
-出处：https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seed-2-2-turbo</description></item></channel></rss>
+出处：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description></item></channel></rss>
