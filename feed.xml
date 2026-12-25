@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>HappyShrimp 2.0 上线百炼，一首歌 0.2 元起、最长 10 分钟</title><link>https://kmemei.github.io/feed/#p-77bdc21d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-77bdc21d</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>阿里旗下的音乐模型 HappyShrimp 2.0 今天出现在百炼模型上架页，支持文生音乐、参考生音乐和音乐编辑，单次 10 秒到 10 分钟，输出 44.1 kHz 的 MP3 和 WAV。参考生音乐最多传 3 条参考音频，旋律、音色、曲风都能参考，还能用自己或经授权的录音克隆音色、做对唱；音乐编辑可以只改指定的某句歌词或某段旋律。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenCode 那个免费的 Hy4 档换成了 Hy4.1 flash，模型 ID 不用改</title><link>https://kmemei.github.io/feed/#p-1b1c5705</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1b1c5705</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenCode 12 月 24 日宣布 Hy4.1 flash 在它那里免费，原来 `hy4-flash-free` 这一格直接改挂新模型，模型 ID 还是 `hy4-flash-free`。免费档输入、输出、缓存读都是 $0，上下文 1,048,576 token、单次最多出 65,536，支持图片输入、工具调用和思考档。
+
+官方只写限时免费，没给结束日；文档说提供方零留存、不拿数据训模型，免费聊天模型要在 OpenCode 客户端里用，换别的客户端得走付费档或 Go 订阅。
+
+出处：https://x.com/opencode/status/2136115095973532103</description></item><item><title>OpenRouter 开出 3D 生成 API，首发只有混元 HY 3D 3.6，一次 1.4 美元</title><link>https://kmemei.github.io/feed/#p-47eefc5a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-47eefc5a</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenRouter 12 月 24 日挂出 3D Generation API 的 Alpha 版，往 `POST https://openrouter.ai/api/alpha/3d` 异步提交、轮询取结果，目前只接了一个模型 `tencent/hy-3d-3.6`，输出只列了 `.glb`。文生 3D 一次 1.40 美元、图生 3D 一次 1.30 美元，按 6.68 折约 9.35 和 8.68 元，这是基础价，加额外视角另算、加多少没写。
+
+提示词最多 1024 字符；参考图收 PNG/JPEG，单张不超过 4 MB、边长 128 到 5000 像素，最多能再补背面、左侧、右侧三个视角；面数 `face_count` 能在 3,000 到 150 万之间调，也能选开 PBR 材质。官方说一单通常跑 4 到 8 分钟，30 分钟没跑完算失败、不扣钱。
+
+还在 Alpha，只跑 Global 数据区，BYOK、零留存和 HIPAA 都不支持，端点和价格随时可能改。
+
+出处：https://openrouter.ai/docs/guides/overview/multimodal/3d-generation</description></item><item><title>HappyShrimp 2.0 上线百炼，一首歌 0.2 元起、最长 10 分钟</title><link>https://kmemei.github.io/feed/#p-77bdc21d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-77bdc21d</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>阿里旗下的音乐模型 HappyShrimp 2.0 今天出现在百炼模型上架页，支持文生音乐、参考生音乐和音乐编辑，单次 10 秒到 10 分钟，输出 44.1 kHz 的 MP3 和 WAV。参考生音乐最多传 3 条参考音频，旋律、音色、曲风都能参考，还能用自己或经授权的录音克隆音色、做对唱；音乐编辑可以只改指定的某句歌词或某段旋律。
 
 价格按首算，没参考音频 0.2 元/首，带参考音频 0.4 元/首，传几条参考音频都不加价；任务成功时同一首歌的 MP3 和 WAV 两个链接一起给，只计 1 首。这个模型没有免费额度，只在华北 2（北京）地域能用。
 
@@ -193,16 +203,4 @@ DMG 还没做 Apple 开发者签名，首次打开得去「隐私与安全性」
 
 快科技 12 月 16 日汇总多名微博网友的实测，只要微信主窗口出现在屏幕上、Skydive 正在操作，Mac 微信就弹安全提示并登出账号，没让 AI 动微信也会中；窗口不在屏幕上或收在侧边栏就不触发，重新登录能回，没见封号。快科技提到微信 11 月 25 日就屏蔽了 Codex 电脑操作对微信主窗口的截图，12 月 3 日微信安全中心把模拟按键、自动化脚本这类非正常自动化功能列进治理范围。
 
-出处：https://openai.com/index/meet-skydive/</description></item><item><title>Meta 的 Muse Video 2 一条能出 30 秒带声音的 720p 视频，API 每秒 0.08 美元</title><link>https://kmemei.github.io/feed/#p-9802fee8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9802fee8</guid><pubDate>Thu, 17 Dec 2026 09:06:00 +0800</pubDate><description>Meta 12 月 16 日发布了 Muse Video 2 和 Muse Image 2，视频模型 `muse-video-2.0` 已经在 Meta Model API 开放，提交任务后轮询取片。单条 4 到 30 秒、只有 720p、六种画幅，最多带 20 张参考图、5 段参考视频和 5 段参考音频，能接着上一段继续拍，也能拿现成视频改画面、运镜或声音，输出自带同步音轨。
-
-按秒计费，生成的视频每秒 $0.08（约 0.54 元），带输入视频的编辑和续写连输入那段也按 $0.08 每秒收，10 秒片子改 10 秒一共 $1.60；参考图和音轨不另收。同是 720p，Seedance 2.6 旗舰版每秒约 $0.24，PixVerse V7 是 $0.071，秘塔的 H3 768P 是 0.035 元每秒，Muse 夹在中间，卖点是一次 30 秒和素材给得足。
-
-Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下的不计费，官方说和上一代同价。
-
-出处：https://dev.meta.ai/docs/muse-video</description></item><item><title>Seedance 2.6 发布，国际站先挂出价目，Flash 720p 五秒 0.80 美元</title><link>https://kmemei.github.io/feed/#p-a1b265fd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a1b265fd</guid><pubDate>Wed, 16 Dec 2026 21:07:00 +0800</pubDate><description>字节 12 月 16 日在上海 FORCE 原动力大会发布 Seedance 2.6，分旗舰版和 Flash 版，升级集中在参考、编辑和延长这些多模态任务，会上说本周上线、API 近期开放。到今晚 21 点，国内方舟的模型列表和价目页还没有 2.6，能调的仍是 2.5，720p 每条 7.56 元、1080p 每条 18.71 元。
-
-国际站 BytePlus 的弹窗也写着 2.6 即将开放，价目页却已经把价挂了出来。按 16:9、5 秒、不带视频输入算，旗舰版 720p 每条约 $1.22、1080p $3.01、4K $4.86，没有 480p；Flash 只有 720p $0.80 和 1080p $1.99，480p 和 4K 都不支持。同页 2.5 旗舰版 720p 是 $1.16、1080p $2.84，Flash 720p $0.76 还带一档 480p $0.34，2.6 的单价反而高了约 5%，Flash 还砍掉了 480p。
-
-带参考视频输入时按素材时长另算，旗舰版 1080p 在 2 到 30 秒输入下是 $3.24 到 $12.59 一条。
-
-出处：https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing</description></item></channel></rss>
+出处：https://openai.com/index/meet-skydive/</description></item></channel></rss>
