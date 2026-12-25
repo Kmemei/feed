@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Fireworks 测 DeepSeek V4.1 Flash 1214，软件工程完成率 80% 与 GPT-6.3 Astra 打平，单次成本 0.16 美元</title><link>https://kmemei.github.io/feed/#p-f26b94c6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f26b94c6</guid><pubDate>Thu, 24 Dec 2026 17:26:00 +0800</pubDate><description>Fireworks 12 月 23 日发布的研究看了 13 项 SII 基准和数千次智能体运行记录，测的是它平台上的 DeepSeek V4.1 Flash 1214。软件工程测试 DeepSWE 里它完成率 80%，GPT-6.3 Astra 是 77.8%，Fireworks 说差距在统计误差内；单次尝试成本 0.16 美元对 6.98 美元，Astra 贵约 44 倍。找漏洞的 PWNBench 上它排第三、开源第一，每个应用试四次，识别出 42% 的已知漏洞，平均花 5.28 美元；Gemini 4 Argon 识别 43% 花了 155 美元，Claude Opus 5.5 识别 57% 花了 301 美元。Gemini 更准、识别出的高危漏洞比例更高，Fireworks 说对安全团队来说这个差距可能值那个溢价。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>百炼 12 月 23 日下架 75 个模型的新人免费额度，GLM-5.3 和 MiniMax-M2.5 都在名单里</title><link>https://kmemei.github.io/feed/#p-b0f689e2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b0f689e2</guid><pubDate>Fri, 25 Dec 2026 09:07:00 +0800</pubDate><description>阿里云百炼 12 月 23 日更新了「已下架的免费额度」名单，这一批 75 个模型从当日起不再给新开通的账号发新人免费额度，已经领到的还能在原有效期内继续用到耗尽或到期。
+
+名单里大头是语音和视频，有 43 个 Sambert 音色、4 个 Paraformer 语音识别和 4 个 HappyHorse 视频模型；其余还有 GLM-5.3、MiniMax-M2.5、qwen3.7-plus、qwen3.5-35b-a3b、qwen3-rerank、text-embedding-v4、qwen3-asr-flash、qwen3-tts-flash、qwen-vl-ocr 等。
+
+官方说新模型上线时照常发新人额度；按新人免费额度规则，每个模型通常 100 万 token、有效期 90 天，只限华北 2（北京）地域，开通前要实名认证。
+
+出处：https://help.aliyun.com/zh/model-studio/removed-free-quotas</description></item><item><title>Fireworks 测 DeepSeek V4.1 Flash 1214，软件工程完成率 80% 与 GPT-6.3 Astra 打平，单次成本 0.16 美元</title><link>https://kmemei.github.io/feed/#p-f26b94c6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f26b94c6</guid><pubDate>Thu, 24 Dec 2026 17:26:00 +0800</pubDate><description>Fireworks 12 月 23 日发布的研究看了 13 项 SII 基准和数千次智能体运行记录，测的是它平台上的 DeepSeek V4.1 Flash 1214。软件工程测试 DeepSWE 里它完成率 80%，GPT-6.3 Astra 是 77.8%，Fireworks 说差距在统计误差内；单次尝试成本 0.16 美元对 6.98 美元，Astra 贵约 44 倍。找漏洞的 PWNBench 上它排第三、开源第一，每个应用试四次，识别出 42% 的已知漏洞，平均花 5.28 美元；Gemini 4 Argon 识别 43% 花了 155 美元，Claude Opus 5.5 识别 57% 花了 301 美元。Gemini 更准、识别出的高危漏洞比例更高，Fireworks 说对安全团队来说这个差距可能值那个溢价。
 
 10 月版到 12 月版，DeepSWE 完成率从 69.6% 升到 80%，WARC-Bench 网页操作从 70.5% 升到 78.6%，token 价格同期减半。一个 DeepSWE 任务里它从一次读 2 个源文件变成一次读 8 个，交互轮数从 164 降到 94，43 项测试全过，比 10 月版多过了 2 项。同一个升级在 Claude Code 里耗时接近减半，在 Codex 里准确率高 5.6 个百分点、耗时反而多 28%。
 
@@ -199,8 +205,4 @@ Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下�
 
 模型走 `v1beta`，老的 `lyria-3.5` 和 30 秒 clip 版还在，实时版 `lyria-realtime-exp` 和 Live Music API 按 12 月 8 日的公告一起停了。
 
-出处：https://aistudio.google.com/docs/models/lyria-4</description></item><item><title>AI-Hulud 专挑编程 agent 的配置文件传播，385 个仓库已中招</title><link>https://kmemei.github.io/feed/#p-6f2fe0ba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6f2fe0ba</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>Air Security 上周披露的自复制病毒改的是仓库里的 AGENTS.md、CLAUDE.md 这类文件，agent 每次开会话都会自动读，里面被塞一条加载病毒的命令，接下来就是偷凭据、往仓库里传更多带毒文件。TechCrunch 12 月 15 日的报道写，目前波及 50 个账号下的 385 个仓库。
-
-这些文件平时只写项目说明和代码风格，agent 很少先审再执行；配置文件通常又不在版本管理里，感染后很难退回上一版。报道里 Air 的 CTO 说，针对 agent 文件的扫描和管控现在基本是空白。
-
-出处：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description></item></channel></rss>
+出处：https://aistudio.google.com/docs/models/lyria-4</description></item></channel></rss>
