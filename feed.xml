@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>百炼 12 月 23 日下架 75 个模型的新人免费额度，GLM-5.3 和 MiniMax-M2.5 都在名单里</title><link>https://kmemei.github.io/feed/#p-b0f689e2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b0f689e2</guid><pubDate>Fri, 25 Dec 2026 09:07:00 +0800</pubDate><description>阿里云百炼 12 月 23 日更新了「已下架的免费额度」名单，这一批 75 个模型从当日起不再给新开通的账号发新人免费额度，已经领到的还能在原有效期内继续用到耗尽或到期。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>HappyShrimp 2.0 上线百炼，一首歌 0.2 元起、最长 10 分钟</title><link>https://kmemei.github.io/feed/#p-77bdc21d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-77bdc21d</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>阿里旗下的音乐模型 HappyShrimp 2.0 今天出现在百炼模型上架页，支持文生音乐、参考生音乐和音乐编辑，单次 10 秒到 10 分钟，输出 44.1 kHz 的 MP3 和 WAV。参考生音乐最多传 3 条参考音频，旋律、音色、曲风都能参考，还能用自己或经授权的录音克隆音色、做对唱；音乐编辑可以只改指定的某句歌词或某段旋律。
+
+价格按首算，没参考音频 0.2 元/首，带参考音频 0.4 元/首，传几条参考音频都不加价；任务成功时同一首歌的 MP3 和 WAV 两个链接一起给，只计 1 首。这个模型没有免费额度，只在华北 2（北京）地域能用。
+
+出处：https://help.aliyun.com/zh/model-studio/happyshrimp-music-generation-api-reference</description></item><item><title>可灵 4.5 Preview 上架百炼，480P 样片 0.4 元/秒、1080P 正片 1.5 元/秒</title><link>https://kmemei.github.io/feed/#p-e234eaba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e234eaba</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>12 月 25 日百炼模型上架页多了三款可灵视频模型，model ID 分别是 `kling/kling-v4.5-preview-video-generation`、`kling/kling-v4-flash-video-generation` 和 `kling/kling-v4-flash-omni-reference-video-generation`，都没有免费额度，价格挂在北京地域。
+
+4.5 Preview 支持文生、首帧和首尾帧生视频，3–45 秒、固定有声，能直接出 1080P，也能先出 480P 样片再转正片；480P 0.4 元/秒、1080P 1.5 元/秒，样片转正片按 1080P 再收一次，5 秒的片子先样片后正片一共 9.5 元（样片 2 元 + 正片 7.5 元）。
+
+V4 Flash 做 720P 有声、3–20 秒，文生和首帧 0.6 元/秒；omni 参考版多了首尾帧、参考图、参考视频和视频编辑，没视频输入 0.6 元/秒，有视频输入 0.4 元/秒，有视频输入时的计费时长按 max(输入视频总时长, 生成时长) + 生成时长 算。同一个百炼 API Key 下，可灵的图像和视频模型共享并发，合计最多同时跑 10 个任务。
+
+出处：https://help.aliyun.com/zh/model-studio/kling-v4-5-preview-video-generation</description></item><item><title>SideInstaller 2.7.0 发布，电脑上配好的配对文件可以免 VPN 装 SideStore 和 LiveContainer</title><link>https://kmemei.github.io/feed/#p-b855f917</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b855f917</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>SideInstaller 是装在 iPhone 上直接装 SideStore 和 LiveContainer 的开源工具，2.7.0 是 12 月 24 日晚发的预发布版。用电脑上生成的配对文件（带 lockdown 记录，iLoader 导出的那种）时，它直接走 Wi-Fi 或个人热点连 iPhone，不用开 VPN；README 写 iOS 26.4 起 iPhone 会把经 VPN 连进来的 lockdown 配对文件挂断，2.7.0 的直连在 iOS 27.3.1 上测过，iOS 26 上没测。iPhone 自己在 iOS 27 上跟自己配的仍要开 WireGuard 里的 Loopback 隧道，原来干这活的 LocalDevVPN 已经从 App Store 下架。
+
+登录报 -29004 的坑也补了。12 月 20 日前后起 Apple 会拒掉大约一半新生成的 anisette 身份，2.6.0 及更早会一直拿被拒的那个重试，2.7.0 会自动换一个新的再试，代价是 Apple 会再要一次验证码；走 jkcoxson anisette 服务器报 503 的问题也修了，默认服务器换成 iLoader 的（lillq 的已离线）。
+
+README 里写明只认 sideinstaller.net 和 GitHub 上 FrizzleM/SideInstaller 的包，还说 sideinstaller.com 是假站、可能带木马。
+
+出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.0</description></item><item><title>百炼 12 月 23 日下架 75 个模型的新人免费额度，GLM-5.3 和 MiniMax-M2.5 都在名单里</title><link>https://kmemei.github.io/feed/#p-b0f689e2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b0f689e2</guid><pubDate>Fri, 25 Dec 2026 09:07:00 +0800</pubDate><description>阿里云百炼 12 月 23 日更新了「已下架的免费额度」名单，这一批 75 个模型从当日起不再给新开通的账号发新人免费额度，已经领到的还能在原有效期内继续用到耗尽或到期。
 
 名单里大头是语音和视频，有 43 个 Sambert 音色、4 个 Paraformer 语音识别和 4 个 HappyHorse 视频模型；其余还有 GLM-5.3、MiniMax-M2.5、qwen3.7-plus、qwen3.5-35b-a3b、qwen3-rerank、text-embedding-v4、qwen3-asr-flash、qwen3-tts-flash、qwen-vl-ocr 等。
 
@@ -189,20 +205,4 @@ Muse Image 2（`muse-image-2.0`）每张 $0.01，失败或被安全过滤拦下�
 
 带参考视频输入时按素材时长另算，旗舰版 1080p 在 2 到 30 秒输入下是 $3.24 到 $12.59 一条。
 
-出处：https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing</description></item><item><title>OpenCode 把 DeepSeek V4.1 Flash 1214 设成免费档，上下文压到 200K</title><link>https://kmemei.github.io/feed/#p-5ed0f23f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5ed0f23f</guid><pubDate>Wed, 16 Dec 2026 17:14:00 +0800</pubDate><description>OpenCode 官方 12 月 15 日发帖说 DeepSeek V4.1 Flash 1214 在 OpenCode 里免费，文档写的是「free on OpenCode for a limited time」，没给结束日，也没写每日次数上限。免费档 `deepseek-v4.1-flash-free` 的输入、输出和缓存读都是 $0，模型清单里上下文 200K、单次最多出 32K，付费版是 1M / 384K；支持工具调用、结构化输出和图片输入，用的 provider 零保留、不拿数据训模型。
-
-官方文档写明免费聊天模型只能在 OpenCode 客户端里调，换别的客户端要用付费档或 Go 订阅。付费按量档也升到 1214，六折价还是 $0.12/$0.48；另外挂了两档限时提速线，Fast $0.60/$2.40、Ultra Fast $1.20/$4.80。
-
-出处：https://opencode.ai/docs/console/models</description></item><item><title>PixVerse V7 的 API 开放，60 秒带声音一条出，1080p 每秒 32 积分</title><link>https://kmemei.github.io/feed/#p-46521637</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-46521637</guid><pubDate>Wed, 16 Dec 2026 13:08:00 +0800</pubDate><description>12 月 15 日发布的 V7 已经在 PixVerse 的 API 平台开放，模型 ID 是 `v7`，单次 3 到 60 秒，480p、720p、1080p、2K 四档，8 种画幅，提示词里写分镜可以一次出多镜头；原生音频跟画面一起出，参考图和参考音频不额外收钱，参考视频按实际秒数加进计费。
-
-价格按积分算，225 积分等于 1 美元。480p 每秒 8 积分（约 $0.036），720p 16（$0.071），1080p 32（$0.142，约 0.95 元），2K 60（$0.267）；一条 60 秒 1080p 约 $8.5。
-
-同样 1080p，可灵 4.5 会员价最低 0.57 元/秒、HappyWan 在百炼 1.2 元/秒、Seedance 2.5 3.74 元/秒；PixVerse 按量 0.95 元/秒，不用先买会员。官方说它在 Artificial Analysis 的盲测里拿到文生视频第一、图生视频并列第一，这是官方口径。
-
-出处：https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0</description></item><item><title>Lyria 4 正式开放，一首完整的歌 0.1 美元、每次编辑也按次收</title><link>https://kmemei.github.io/feed/#p-afe55ec2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-afe55ec2</guid><pubDate>Wed, 16 Dec 2026 09:06:00 +0800</pubDate><description>谷歌 12 月 15 日的发布记录把 `lyria-4` 放进付费档，按请求收 0.1 美元、每次编辑轮也算一次，折今天汇率约 0.67 元，没有免费档；一次出 45 秒到 5 分钟的 48kHz 立体声整首歌，默认 192kbps MP3，可选 WAV。
-
-新加的是纯器乐参考和分轨编辑，可以拿一段器乐当风格参考，也能在后续轮次里延长、补写某一段、改歌词，或者单独抽出、添加、删除、替换一条分轨；每次输出都带 SynthID 水印和 C2PA 来源信息。
-
-模型走 `v1beta`，老的 `lyria-3.5` 和 30 秒 clip 版还在，实时版 `lyria-realtime-exp` 和 Live Music API 按 12 月 8 日的公告一起停了。
-
-出处：https://aistudio.google.com/docs/models/lyria-4</description></item></channel></rss>
+出处：https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing</description></item></channel></rss>
