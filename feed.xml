@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>蚂蚁开源 Ling-3.3-flash，AA 41 分，但 API 价没比 DeepSeek 1214 便宜</title><link>https://kmemei.github.io/feed/#p-85636800</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-85636800</guid><pubDate>Sat, 26 Dec 2026 13:04:00 +0800</pubDate><description>蚂蚁百灵 12 月 26 日发布并开源 Ling-3.3-flash，560B 总参数、每个 token 激活 25B，原生收文本、图片和视频，1M 上下文，MIT 协议，权重已经上 Hugging Face 和 ModelScope；模型卡给的部署配方要 8 张 141GB 级显卡（H200 / B200）或 4 张 GB300。它引用的 Artificial Analysis 智能指数 v5.1.1 是 41 分，比上一代 Ling-3.2-flash 的 30 分高 11 分。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>AMD Radeon Cloud 国内站的免费模型目录更新，换上了 Hy4.1-flash</title><link>https://kmemei.github.io/feed/#p-3932e90e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3932e90e</guid><pubDate>Sat, 26 Dec 2026 17:05:00 +0800</pubDate><description>AMD Radeon Cloud 国内站的 Token Factory 模型目录 12 月 25 日更新，12 月 24 日起新增 Meta 的 Muse-Glimmer-1.5-30B 和 ROCm-Handbook-27B。Muse-Glimmer-1.5-30B 是 30B 模型，100 万上下文，能收图片、调工具，思考关不掉；ROCm-Handbook-27B 是 AMD ROCm 的中文问答模型，每次提问要附参考资料。
+
+Hy4.1-flash 从 12 月 24 日起取代 Hy4-flash，老名字仍能调用，单价从 12 月 25 日起减半，目录里每百万 token 输入 0.07、输出 0.14 pts、缓存命中 0.0014 pts。决策模型 d3 和 d3-flash 会在北京时间 2027 年 1 月 1 日 0 点下线，原接口改用 Clef。
+
+Token Factory 可以免费调用，但每个 API Key 限每分钟 30 次、并发 8，每个账号每分钟 20 次，每天有按 pts 算的用量上限、北京时间 0 点重置。
+
+出处：https://amd-aim.github.io/radeon-cloud-docs/zh-cn/models/overview/</description></item><item><title>SideInstaller 2.7.1 正式发布，修好登录报 -20970</title><link>https://kmemei.github.io/feed/#p-990df893</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-990df893</guid><pubDate>Sat, 26 Dec 2026 17:05:00 +0800</pubDate><description>今天凌晨发的 SideInstaller 2.7.1 修了登录时报 -20970、提示「Apple ID 或密码不对」的问题：12 月 25 日起 Apple 会拒掉没说明来自哪个 App 的登录，密码都还没验就回这个错，2.7.1 现在会报上自己的名字。
+
+-29004 也少了一些，Apple 现在大约十二个新 anisette 身份里只收一个，2.7.1 改成在两台服务器上各试最多 20 个，之前只试 6 个。首次登录平均要等 40 秒、最长两分半，被接受的身份会留着下次用；登不上的旧版没法自己升级，得按 README 里的其他办法装这一版。
+
+出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.1</description></item><item><title>蚂蚁开源 Ling-3.3-flash，AA 41 分，但 API 价没比 DeepSeek 1214 便宜</title><link>https://kmemei.github.io/feed/#p-85636800</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-85636800</guid><pubDate>Sat, 26 Dec 2026 13:04:00 +0800</pubDate><description>蚂蚁百灵 12 月 26 日发布并开源 Ling-3.3-flash，560B 总参数、每个 token 激活 25B，原生收文本、图片和视频，1M 上下文，MIT 协议，权重已经上 Hugging Face 和 ModelScope；模型卡给的部署配方要 8 张 141GB 级显卡（H200 / B200）或 4 张 GB300。它引用的 Artificial Analysis 智能指数 v5.1.1 是 41 分，比上一代 Ling-3.2-flash 的 30 分高 11 分。
 
 官方 12 月 25 日更新的价目页挂着每百万 token 输入 2.2 元、输出 8.8 元、缓存命中 0.22 元，比 Ling-3.2-flash 输入贵 10%、输出贵 47%。DeepSeek 官方价目页截至 12 月 26 日还是闲时 1 / 4 / 0.02 元、高峰 2 / 8 / 0.04 元，Ling-3.3-flash 的输入略贵、输出和缓存读都更贵；官方 API 还没开放，第三方 DeepInfra 已经挂出 $0.30 / $0.90、262K 上下文的版本。想省钱没必要换，要 1M 多模态的开源权重可以看。
 
@@ -187,16 +197,4 @@ OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输�
 
 参考视频会把单价撑高，2.6 一条 8.16–31.75 / 20.12–78.25 / 33.24–129.28 元；个人号非 4K 180 RPM、并发 3，4K 只有 15 RPM、并发 1。
 
-出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item><item><title>方舟把 Doubao-Seed-Evolving 降价一半，还补上了音频输入</title><link>https://kmemei.github.io/feed/#p-0c526dce</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-0c526dce</guid><pubDate>Fri, 18 Dec 2026 13:05:00 +0800</pubDate><description>截至 12 月 18 日方舟价目页现读，`doubao-seed-evolving` 非音频输入每百万 3 元、缓存命中 0.15 元、输出 15 元；此前是输入 6 元、缓存命中 1.2 元、输出 30 元，输入输出降了一半，缓存命中降了近九成。
-
-这轮升级还给它加了音频输入，每百万 45 元，音频缓存命中 2.25 元。模型定位 Coding 与 Agent、周级持续迭代，1M 上下文、256K 输出、默认开深度思考，调价后和豆包 2.2 Turbo 同价。
-
-DeepSeek V4.1 Flash 高峰档是输入 2 元、输出 8 元、缓存 0.04 元，还是便宜一截，要 1M 上下文加音频输入时才值得换过去。
-
-出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item><item><title>Mistral 5 首批两款开放预览，Nano 的牌价比 DeepSeek 闲时档还低</title><link>https://kmemei.github.io/feed/#p-473ce42b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-473ce42b</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>Mistral 12 月 17 日放出 Mistral 5 的 Nano 和 Flash 预览版，都是开放权重，许可基于 MIT 改了条款，做模型托管生意或年营收超过 10 亿美元要另签；Nano 95B 总参 / 6.7B 激活，Flash 422B / 24B 激活，两款都是 1M 上下文、最多 256K 输出、文本和图片输入。官方引 AA 智能指数，Flash 拿到 40.4，Flash 和 Nano 占了开放权重前五里的两席。
-
-官方 API 每百万 token 的价是 Nano 输入 $0.105 / 输出 $0.30（缓存读 $0.0125），Flash 输入 $0.21 / 输出 $0.60（缓存读 $0.025），按 6.713 的汇率折 0.70 / 2.01 元和 1.41 / 4.03 元。DeepSeek V4.1 Flash 原厂闲时 1 / 4 元、忙时 2 / 8 元，Nano 的牌价两项都低于闲时档，Flash 输出持平、输入贵四成。
-
-OpenRouter 上提供方只有 Mistral，两款都标 50% off，折后 Flash 是 $0.105 / $0.30、Nano 是 $0.0525 / $0.15，页面没写折到哪天，Mistral 官方价目页还是原价。
-
-出处：https://mistral.ai/news/mistral-5/</description></item></channel></rss>
+出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item></channel></rss>
