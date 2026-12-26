@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>英伟达开源 nano-code2video，让 agent 写代码在 Blender 里出 3D 片子</title><link>https://kmemei.github.io/feed/#p-ba8bc022</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ba8bc022</guid><pubDate>Sat, 26 Dec 2026 09:07:00 +0800</pubDate><description>NVlabs 12 月 24 日把 nano-code2video 合进 Apache 2.0 的 nanolize 仓库，标成研究预览。一个 skill 教编码 agent 用代码搭 3D 场景、编镜头、配声音再渲染，单独拷进 skills 目录就能用；带多个 agent 协作、对比镜头并出片的 harness 要 Linux、Slurm 和 GPU 节点。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>蚂蚁开源 Ling-3.3-flash，AA 41 分，但 API 价没比 DeepSeek 1214 便宜</title><link>https://kmemei.github.io/feed/#p-85636800</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-85636800</guid><pubDate>Sat, 26 Dec 2026 13:04:00 +0800</pubDate><description>蚂蚁百灵 12 月 26 日发布并开源 Ling-3.3-flash，560B 总参数、每个 token 激活 25B，原生收文本、图片和视频，1M 上下文，MIT 协议，权重已经上 Hugging Face 和 ModelScope；模型卡给的部署配方要 8 张 141GB 级显卡（H200 / B200）或 4 张 GB300。它引用的 Artificial Analysis 智能指数 v5.1.1 是 41 分，比上一代 Ling-3.2-flash 的 30 分高 11 分。
+
+官方 12 月 25 日更新的价目页挂着每百万 token 输入 2.2 元、输出 8.8 元、缓存命中 0.22 元，比 Ling-3.2-flash 输入贵 10%、输出贵 47%。DeepSeek 官方价目页截至 12 月 26 日还是闲时 1 / 4 / 0.02 元、高峰 2 / 8 / 0.04 元，Ling-3.3-flash 的输入略贵、输出和缓存读都更贵；官方 API 还没开放，第三方 DeepInfra 已经挂出 $0.30 / $0.90、262K 上下文的版本。想省钱没必要换，要 1M 多模态的开源权重可以看。
+
+出处：https://huggingface.co/inclusionAI/Ling-3.3-flash</description></item><item><title>ZCode 的 1 亿 GLM-5.4 Token 第二轮 27 日 0 点开放，领过的号不能再领</title><link>https://kmemei.github.io/feed/#p-97d8960f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-97d8960f</guid><pubDate>Sat, 26 Dec 2026 13:04:00 +0800</pubDate><description>智谱 ZCode 12 月 25 日发了圣诞 Token 礼包，每个账号 1 亿 Token，分两轮发：首轮 12 月 25 日 21 点，第二轮北京时间 12 月 27 日 0 点，每批限量、先到先得。要在最新版官方 ZCode 应用里通过自动弹窗领，每账号、每设备两轮合计只能领一次，首轮领到的号第二轮不用再等。
+
+这些 Token 只能在 ZCode 的 Start Plan 里用，使用窗口是北京时间 12 月 25 日 23 点到 12 月 28 日 9 点，过期作废，不是能调 API 的通用余额。
+
+出处：https://x.com/zcode_ai/status/2136417258276569553</description></item><item><title>英伟达开源 nano-code2video，让 agent 写代码在 Blender 里出 3D 片子</title><link>https://kmemei.github.io/feed/#p-ba8bc022</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ba8bc022</guid><pubDate>Sat, 26 Dec 2026 09:07:00 +0800</pubDate><description>NVlabs 12 月 24 日把 nano-code2video 合进 Apache 2.0 的 nanolize 仓库，标成研究预览。一个 skill 教编码 agent 用代码搭 3D 场景、编镜头、配声音再渲染，单独拷进 skills 目录就能用；带多个 agent 协作、对比镜头并出片的 harness 要 Linux、Slurm 和 GPU 节点。
 
 README 里 40 秒的《Rally in the Rain》用了 515 个 agent、62.8 亿 token，模型成本 $4,518.60（约 3 万元），GPU 时间另算。仓库说 23 组有没有这个 skill 的对照，平均代码少 51.4%、token 少 68.7%、成本低 53.2%，都是团队自报的数字。
 
@@ -191,14 +199,4 @@ DeepSeek V4.1 Flash 高峰档是输入 2 元、输出 8 元、缓存 0.04 元，
 
 OpenRouter 上提供方只有 Mistral，两款都标 50% off，折后 Flash 是 $0.105 / $0.30、Nano 是 $0.0525 / $0.15，页面没写折到哪天，Mistral 官方价目页还是原价。
 
-出处：https://mistral.ai/news/mistral-5/</description></item><item><title>百炼的 DeepSeek 今天 0 点起闲时时段向原厂看齐，周末全天和晚上都算闲时</title><link>https://kmemei.github.io/feed/#p-e70f9ad7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e70f9ad7</guid><pubDate>Fri, 18 Dec 2026 09:08:00 +0800</pubDate><description>阿里云公告写明，12 月 18 日 00:00 起，百炼 DeepSeek 系列的忙时缩到工作日的 9:00–12:00 和 14:00–18:00，其余时段连全部周六周日（含调休补班日）和法定节假日全天都按闲时算；调整前是每天 8:00–22:00 都算忙时。
-
-覆盖 deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4.1-flash-1214、deepseek-v4-pro-0813 和 deepseek-v4-flash-0731，按量付费和 Token Plan 个人版、团队版都适用，已上架的地域全算，单价不变。
-
-百炼价目页上 deepseek-v4.1-flash 闲时还是输入 1 元、输出 4 元、缓存命中 0.02 元每百万，忙时 2 / 8 / 0.04 元。
-
-出处：https://www.aliyun.com/notice/118983</description></item><item><title>SubQ 的 Savant 没有在 13 日停掉免费，改成了没写结束日的节假日促销</title><link>https://kmemei.github.io/feed/#p-856f78ff</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-856f78ff</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 8 日官网还挂着「Savant 免费到 12 月 13 日」的倒计时，现在产品页横幅换成「SubQ Savant and Snap are free for a limited time. Happy holidays!」，定价卡写着 Free for a limited time，下面仍列着每百万输入 $0.10、输出 $0.50、缓存读 $0.01 的标价，结束时间没给。文档的模型页里 Savant 1.4 的输入、图片输入、缓存读、输出全标 Free，4M 上下文，还是预览状态。
-
-同页的 Snap 1.3 也在免费范围里，384K 上下文，走的是 Decisions 端点做快速结构化判断，不是 Chat Completions。Command Code 客户端里那档免费是另一回事，到北京时间 12 月 17 日 16 点已经截止。
-
-出处：https://docs.subq.ai/using-the-api/models</description></item></channel></rss>
+出处：https://mistral.ai/news/mistral-5/</description></item></channel></rss>
