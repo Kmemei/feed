@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>OpenCode 那个免费的 Hy4 档换成了 Hy4.1 flash，模型 ID 不用改</title><link>https://kmemei.github.io/feed/#p-1b1c5705</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1b1c5705</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenCode 12 月 24 日宣布 Hy4.1 flash 在它那里免费，原来 `hy4-flash-free` 这一格直接改挂新模型，模型 ID 还是 `hy4-flash-free`。免费档输入、输出、缓存读都是 $0，上下文 1,048,576 token、单次最多出 65,536，支持图片输入、工具调用和思考档。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>英伟达开源 nano-code2video，让 agent 写代码在 Blender 里出 3D 片子</title><link>https://kmemei.github.io/feed/#p-ba8bc022</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ba8bc022</guid><pubDate>Sat, 26 Dec 2026 09:07:00 +0800</pubDate><description>NVlabs 12 月 24 日把 nano-code2video 合进 Apache 2.0 的 nanolize 仓库，标成研究预览。一个 skill 教编码 agent 用代码搭 3D 场景、编镜头、配声音再渲染，单独拷进 skills 目录就能用；带多个 agent 协作、对比镜头并出片的 harness 要 Linux、Slurm 和 GPU 节点。
+
+README 里 40 秒的《Rally in the Rain》用了 515 个 agent、62.8 亿 token，模型成本 $4,518.60（约 3 万元），GPU 时间另算。仓库说 23 组有没有这个 skill 的对照，平均代码少 51.4%、token 少 68.7%、成本低 53.2%，都是团队自报的数字。
+
+出处：https://github.com/NVlabs/nanolize</description></item><item><title>DeepSeek 的 Search API 加了图片搜索，按次收费跟文本搜索一样</title><link>https://kmemei.github.io/feed/#p-b60a357d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b60a357d</guid><pubDate>Sat, 26 Dec 2026 09:07:00 +0800</pubDate><description>12 月 25 日的更新日志里，DeepSeek 给 Search API 加了 `text_to_image`（以文搜图）和 `image_to_image`（以图搜图），接口还是 `POST https://api.deepseek.com/v1/tools/search`。以图搜图可以附文字描述，也能用 `region` 把搜索范围框在图片里的某一块，查询图传 URL 或 base64，单张上限 32 MiB，支持 JPEG、PNG、GIF（取首帧）和 WebP。
+
+返回的每条结果带匹配到的图片和来源页，要正文就开 `need_content`。价目表里 Search API 按每千次成功请求 5 元收，括号写明了含文本与图片搜索。
+
+出处：https://api-docs.deepseek.com/zh-cn/guides/search</description></item><item><title>Kimi K3.2 Flash 的 API 先上了 OpenRouter，还是 2 元输入 8 元输出</title><link>https://kmemei.github.io/feed/#p-a1f12bf3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a1f12bf3</guid><pubDate>Sat, 26 Dec 2026 09:07:00 +0800</pubDate><description>12 月 25 日晚上 9 点多，OpenRouter 挂出 `moonshotai/kimi-k3.2-flash`，提供方只有月之暗面自己。每百万 token 输入 $0.30、输出 $1.20、缓存命中 $0.006，跟官方公布的人民币 2 / 8 / 0.04 元对得上；1M 上下文，原生收图片和视频，能调工具。
+
+截至 12 月 26 日 9 点，Kimi 开放平台的价目页和 K3.2 Flash 快速开始页还写着「kimi-k3.2-flash 暂未上线 API 开放平台，如有采购需求，请联系销售」。
+
+出处：https://openrouter.ai/moonshotai/kimi-k3.2-flash</description></item><item><title>OpenCode 那个免费的 Hy4 档换成了 Hy4.1 flash，模型 ID 不用改</title><link>https://kmemei.github.io/feed/#p-1b1c5705</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1b1c5705</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenCode 12 月 24 日宣布 Hy4.1 flash 在它那里免费，原来 `hy4-flash-free` 这一格直接改挂新模型，模型 ID 还是 `hy4-flash-free`。免费档输入、输出、缓存读都是 $0，上下文 1,048,576 token、单次最多出 65,536，支持图片输入、工具调用和思考档。
 
 官方只写限时免费，没给结束日；文档说提供方零留存、不拿数据训模型，免费聊天模型要在 OpenCode 客户端里用，换别的客户端得走付费档或 Go 订阅。
 
@@ -189,18 +201,4 @@ OpenRouter 上提供方只有 Mistral，两款都标 50% off，折后 Flash 是 
 
 同页的 Snap 1.3 也在免费范围里，384K 上下文，走的是 Decisions 端点做快速结构化判断，不是 Chat Completions。Command Code 客户端里那档免费是另一回事，到北京时间 12 月 17 日 16 点已经截止。
 
-出处：https://docs.subq.ai/using-the-api/models</description></item><item><title>混元 Hy Image 3.5 转正，2K 一张 0.20 元，能直出透明图和组图</title><link>https://kmemei.github.io/feed/#p-af670799</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-af670799</guid><pubDate>Thu, 17 Dec 2026 21:07:00 +0800</pubDate><description>12 月 17 日上午腾讯混元发布 Hy Image 3.5 正式版，文生图和图生图放在同一个模型里，单次最多传 5 张参考图，最高 2K，支持多轮连续编辑，官方说前序修改在后面的轮次里继续生效、局部编辑不会带偏主体。新加透明图直出和抠图、组图生成、视觉指代三项，做视频素材要透明底贴图能少一道抠图。
-
-腾讯云 API 的官方价是 2K 每张 0.20 元，只对输出图片收费；火山方舟上 Seedream 5.5 的输出图按像素档收，2.61M 以内 0.13 元、2.61M 到 4.63M 是 0.23 元，另加每张 0.05 元的输入图费。官方自评大幅领先 Kling Image 4.0、与 Seedream 5.5 整体持平、离 GPT-Image-2.6 还有差距，这是腾讯内部盲测，不是第三方评测。
-
-API 同步上了腾讯云 TokenHub、媒体处理 MPS 和云点播 VOD。
-
-出处：https://www.ithome.com/1/043/296.htm</description></item><item><title>Skydive 的开源平替 Freefall 两天 2 万星，Mac 上能接任意模型</title><link>https://kmemei.github.io/feed/#p-4dc374a7</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-4dc374a7</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>12 月 15 日建库的 Freefall 是 macOS 的语音加屏幕代理，MIT 许可，能让 OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或本地 Ollama 的模型看你屏幕、听你说话并动手点。要求 macOS 14 以上和 Apple silicon，Intel Mac 不支持，Windows 与 Linux 还在预览；截至 17 日 13 点仓库 20,213 星、3,641 fork，GitHub 的 open issues 计数 1,370。
-
-DMG 还没做 Apple 开发者签名，首次打开得去「隐私与安全性」手动放行；还要开屏幕录制、辅助功能、输入监控三项权限。整屏画面和语音会发给所选模型商，能切单应用模式只传那个应用，密码框不读；连按两次 Esc 一秒内全停，没有遥测，密钥存在登录钥匙串。
-
-出处：https://github.com/walidboulanouar/freefall</description></item><item><title>Skydive 开着的时候，Mac 微信主窗口一露面就强制登出</title><link>https://kmemei.github.io/feed/#p-b41835bd</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b41835bd</guid><pubDate>Thu, 17 Dec 2026 13:07:00 +0800</pubDate><description>Skydive 是 OpenAI 12 月 14 日给 macOS 版 ChatGPT 桌面端加的新界面，说话或打字就能让它动鼠标键盘、跨应用操作。官方说默认档比 ChatGPT 原来的电脑操作快 17 倍、最快档快 26 倍，但会吃 ChatGPT 和 Codex 的每周用量，整周只拿来跑它的话，Pro 100 是 5 小时、Pro 200 是 10 小时、Pro 500 默认档 25 小时、最快档 2.7 小时。官方页面只写了 macOS 桌面端，Pro 用户（欧洲经济区、英国、瑞士除外）和 Business Premium 全球可用，没提 API。
-
-快科技 12 月 16 日汇总多名微博网友的实测，只要微信主窗口出现在屏幕上、Skydive 正在操作，Mac 微信就弹安全提示并登出账号，没让 AI 动微信也会中；窗口不在屏幕上或收在侧边栏就不触发，重新登录能回，没见封号。快科技提到微信 11 月 25 日就屏蔽了 Codex 电脑操作对微信主窗口的截图，12 月 3 日微信安全中心把模拟按键、自动化脚本这类非正常自动化功能列进治理范围。
-
-出处：https://openai.com/index/meet-skydive/</description></item></channel></rss>
+出处：https://docs.subq.ai/using-the-api/models</description></item></channel></rss>
