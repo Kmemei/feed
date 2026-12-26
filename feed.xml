@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>AMD Radeon Cloud 国内站的免费模型目录更新，换上了 Hy4.1-flash</title><link>https://kmemei.github.io/feed/#p-3932e90e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3932e90e</guid><pubDate>Sat, 26 Dec 2026 17:05:00 +0800</pubDate><description>AMD Radeon Cloud 国内站的 Token Factory 模型目录 12 月 25 日更新，12 月 24 日起新增 Meta 的 Muse-Glimmer-1.5-30B 和 ROCm-Handbook-27B。Muse-Glimmer-1.5-30B 是 30B 模型，100 万上下文，能收图片、调工具，思考关不掉；ROCm-Handbook-27B 是 AMD ROCm 的中文问答模型，每次提问要附参考资料。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>开源圈开始给项目加 MITNC 许可，把 Anthropic 和 Claude 排除在外</title><link>https://kmemei.github.io/feed/#p-e0979e17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e0979e17</guid><pubDate>Sat, 26 Dec 2026 21:05:00 +0800</pubDate><description>Anthropic 12 月 18 日宣布，从下一代 Opus 起外部用户不能拿 Claude 做 LLM 预训练研究，范围包括预训练数据、分词器、模型架构、优化器和规模扩展，它自家的内部研究模型不受这条限制；19 日开源社区推出 MITNC（MIT + No Claude）许可，在 MIT 的授权上加了一条，把 Anthropic 及其关联方、代表其行事的人员，以及 Claude、Claude Code、ClaudeBot 这类产品和爬虫排除在外。
+
+国内已经有几家跟进。蚂蚁 inclusionAI 12 月 22 日把表格基础模型 RefineICL-2 的代码、权重和技术报告改用 MITNC-1.0；原点星辉 12 月 24 日发布推理引擎 StartLux-Prism v1.1，许可证带上 MITNC-1.0 的排除条款，商用还要另签协议；声湃同在 12 月 22 日公告，在音频分发链接和 API/MCP 接口按 User-Agent 定向限制 Claude，普通听众收听和 RSS 分发不受影响。
+
+MITNC 协议 12 月 24 日更新出 1.1 版，不再点名公司，改成按行为判定，用公开数据训练通用模型、又限制公众做正当研究，或只把前沿模型开放给少数受邀者的实验室会被排除在授权外，停止这类行为 30 天后恢复权利，1.0 版则冻结保留。跟踪站 MITNC.fyi 按 1.0 原文核对，截至 12 月 26 日 13:04 UTC 有 16,766 个公开 GitHub 仓库用上 MITNC 许可，来自 4,000 个账号、共 23.9 万星，其中 8,486 个是从 MIT、Apache 等原有许可换过来的。
+
+出处：https://www.ithome.com/1/047/928.htm</description></item><item><title>AMD Radeon Cloud 国内站的免费模型目录更新，换上了 Hy4.1-flash</title><link>https://kmemei.github.io/feed/#p-3932e90e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3932e90e</guid><pubDate>Sat, 26 Dec 2026 17:05:00 +0800</pubDate><description>AMD Radeon Cloud 国内站的 Token Factory 模型目录 12 月 25 日更新，12 月 24 日起新增 Meta 的 Muse-Glimmer-1.5-30B 和 ROCm-Handbook-27B。Muse-Glimmer-1.5-30B 是 30B 模型，100 万上下文，能收图片、调工具，思考关不掉；ROCm-Handbook-27B 是 AMD ROCm 的中文问答模型，每次提问要附参考资料。
 
 Hy4.1-flash 从 12 月 24 日起取代 Hy4-flash，老名字仍能调用，单价从 12 月 25 日起减半，目录里每百万 token 输入 0.07、输出 0.14 pts、缓存命中 0.0014 pts。决策模型 d3 和 d3-flash 会在北京时间 2027 年 1 月 1 日 0 点下线，原接口改用 Clef。
 
@@ -191,10 +197,4 @@ OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输�
 
 谷歌官方博客的说法是默认思考档就追平 Hydrogen 最高档的智能分、输出 token 少四成以上，内部编码测试里 medium 档成本估算低 20%–30%、xhigh 档回合速度快一倍；思考档位新增 `minimal`，现在五档，默认 `high`。
 
-出处：https://aistudio.google.com/docs/pricing</description></item><item><title>Seedance 2.6 上了方舟国内 API，Flash 便宜了、480p 没了</title><link>https://kmemei.github.io/feed/#p-2162fd1b</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2162fd1b</guid><pubDate>Sat, 19 Dec 2026 09:05:00 +0800</pubDate><description>12 月 18 日晚间方舟挂出 `doubao-seedance-2-6-261215`，单条 4–30 秒、24fps，分辨率只留 720p、1080p 和 4K，2.5 时代那档 480p 撤了。
-
-按 16:9、5 秒、不带视频输入算，旗舰版 7.56 / 18.71 / 30.13 元，跟 2.5 持平；Flash 是 720p 3.02 元、1080p 6.08 元（约 0.60 / 1.22 元每秒），比 2.5 Flash 的 720p 4.97 元便宜，还多出 1080p 档。
-
-参考视频会把单价撑高，2.6 一条 8.16–31.75 / 20.12–78.25 / 33.24–129.28 元；个人号非 4K 180 RPM、并发 3，4K 只有 15 RPM、并发 1。
-
-出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item></channel></rss>
+出处：https://aistudio.google.com/docs/pricing</description></item></channel></rss>
