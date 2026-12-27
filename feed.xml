@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>开源圈开始给项目加 MITNC 许可，把 Anthropic 和 Claude 排除在外</title><link>https://kmemei.github.io/feed/#p-e0979e17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e0979e17</guid><pubDate>Sat, 26 Dec 2026 21:05:00 +0800</pubDate><description>Anthropic 12 月 18 日宣布，从下一代 Opus 起外部用户不能拿 Claude 做 LLM 预训练研究，范围包括预训练数据、分词器、模型架构、优化器和规模扩展，它自家的内部研究模型不受这条限制；19 日开源社区推出 MITNC（MIT + No Claude）许可，在 MIT 的授权上加了一条，把 Anthropic 及其关联方、代表其行事的人员，以及 Claude、Claude Code、ClaudeBot 这类产品和爬虫排除在外。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SideInstaller 2.7.2 给 LiveContainer 里的 App 也开了 JIT，刷新不再重新签名</title><link>https://kmemei.github.io/feed/#p-52d1d4ca</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-52d1d4ca</guid><pubDate>Sun, 27 Dec 2026 13:06:00 +0800</pubDate><description>SideInstaller 今天上午发了 2.7.2。新增的 Developer portal 能在手机上直接看团队的 App ID、描述文件、App Group 和设备，也能注册、改名、删除；LiveContainer 里的 App 现在能开 JIT，配套加了「Open App with JIT」快捷指令；Sources 开始显示 beta 版和截图，来源连不上时会保留已列出的 App。
+
+刷新改成给 App 换新描述文件而不重新签名，几秒钟完成、几乎不占空间，默认开着，自己关掉的另说。
+
+修掉的问题包括等双重认证验证码时安装被取消、Refresh all 把排在 SideInstaller 后面的 App 漏掉、刷新会把 fork 认回原版 App、IPA 删了就没法刷新、JIT 的 Auto 模式读错 fork 的代码，以及 Customize 卸掉两个注入库后 App 打不开。
+
+出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.2</description></item><item><title>Google Antigravity 能把应用直接发到云端，个人 AI Pro/Ultra 有 10 个免费应用位</title><link>https://kmemei.github.io/feed/#p-2cb51dd3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2cb51dd3</guid><pubDate>Sun, 27 Dec 2026 13:06:00 +0800</pubDate><description>在 Antigravity 新上线的 Antigravity Apps 里，从 Remote Agents 对话说一声要建什么，它就会发到 Google Cloud Run，配好 `.cloud.run` 的 HTTPS 地址、Cloud Firestore 数据库和 Google 登录，不用碰云控制台；本地会话不行，桌面端、网页、手机和 CLI 的远程模式都能用。
+
+符合条件的个人 Google AI Pro 或 Ultra 账号会拿到一个无成本 Starter Tier 项目，送最多 10 个在线应用、不用绑信用卡，名额跟 Google AI Studio 等工具共用；免费项目只支持单一区域、可缩到零、每个服务最多 1 个实例，超出要在原项目里升级计费，不用重新部署。
+
+据 IT之家 12 月 27 日报道，Antigravity 负责人 Varun Mohan 在 X 上说所有用户现在都能从远程代理直接部署，官方文档到 12 月 27 日下午仍写着只限个人 Google AI Pro 或 Ultra 账号，两边还没对上。
+
+出处：https://antigravity.google/docs/apps</description></item><item><title>开源圈开始给项目加 MITNC 许可，把 Anthropic 和 Claude 排除在外</title><link>https://kmemei.github.io/feed/#p-e0979e17</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e0979e17</guid><pubDate>Sat, 26 Dec 2026 21:05:00 +0800</pubDate><description>Anthropic 12 月 18 日宣布，从下一代 Opus 起外部用户不能拿 Claude 做 LLM 预训练研究，范围包括预训练数据、分词器、模型架构、优化器和规模扩展，它自家的内部研究模型不受这条限制；19 日开源社区推出 MITNC（MIT + No Claude）许可，在 MIT 的授权上加了一条，把 Anthropic 及其关联方、代表其行事的人员，以及 Claude、Claude Code、ClaudeBot 这类产品和爬虫排除在外。
 
 国内已经有几家跟进。蚂蚁 inclusionAI 12 月 22 日把表格基础模型 RefineICL-2 的代码、权重和技术报告改用 MITNC-1.0；原点星辉 12 月 24 日发布推理引擎 StartLux-Prism v1.1，许可证带上 MITNC-1.0 的排除条款，商用还要另签协议；声湃同在 12 月 22 日公告，在音频分发链接和 API/MCP 接口按 User-Agent 定向限制 Claude，普通听众收听和 RSS 分发不受影响。
 
@@ -185,16 +197,4 @@ OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调
 
 官方 X 帖在回复里写，之前下过单的用户每天送 500 万免费 token，00:00 清零不结转、缓存命中不计入，现有的 Token 资源包也能用在 2.6 上、按 0.5 倍扣费；大陆账号充值前要先完成实名认证。
 
-出处：https://longcat.chat/platform/docs/zh/change-log</description></item><item><title>INTELLECT-4 拿 DeepSeek V4 Flash 的基座做后训练，OpenRouter 价比 DeepSeek 官方端点便宜三分之一</title><link>https://kmemei.github.io/feed/#p-c1724eba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c1724eba</guid><pubDate>Sat, 19 Dec 2026 13:03:00 +0800</pubDate><description>12 月 18 日发布，284B 总参 / 13B 激活、1M 上下文，权重 MIT 放在 Hugging Face；整套后训练（数据生成、SFT、异步 RL）都在 DeepSeek-V4-Flash 基座上做，训成递归语言模型，会写 Python 在持久内核里跑、从代码里调工具、自己压缩上下文，主攻长程 agent。
-
-OpenRouter 上只有 Prime Intellect 一家在供，mxfp8，输入 $0.10、输出 $0.40、缓存读 $0.01 每百万，按今天 6.71 的汇率约 0.67 / 2.68 元，比 DeepSeek 空闲档的 1 / 4 元还低三分之一，不到高峰档 2 / 8 元的一半；同一目录里还有免费变体，没写截止日。
-
-官方自报综合 54.3%、编码 43.2%、知识工作 62.0%，同表 DeepSeek-V4-Flash-0731 是 48.0 / 37.8 / 56.6，分数在自家 Prime Agent 框架里跑、不是第三方复测；只吃文本，推理强制开，档位 low / high / max。
-
-出处：https://www.primeintellect.ai/blog/intellect-4</description></item><item><title>Gemini Helium 接过 Hydrogen，价格没动，谷歌说写代码能省两三成</title><link>https://kmemei.github.io/feed/#p-dd8a44d3</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dd8a44d3</guid><pubDate>Sat, 19 Dec 2026 09:06:00 +0800</pubDate><description>12 月 18 日谷歌把 `gemini-helium` 放上 Gemini API、AI Studio 和 Gemini app，接替上线仅一个多月的 Gemini 4 Hydrogen，免费档和付费档都能调，免费档的请求仍会用于改进产品。
-
-每百万 token 输入 $1.50、输出 $7.50（思考 token 也算输出），缓存只支持隐式、命中 $0.075，Batch 半价 $0.75 / $3.75；1M 上下文由输入、思考和输出共用，单次默认最多出 64K，后台模式能到 1M。
-
-谷歌官方博客的说法是默认思考档就追平 Hydrogen 最高档的智能分、输出 token 少四成以上，内部编码测试里 medium 档成本估算低 20%–30%、xhigh 档回合速度快一倍；思考档位新增 `minimal`，现在五档，默认 `high`。
-
-出处：https://aistudio.google.com/docs/pricing</description></item></channel></rss>
+出处：https://longcat.chat/platform/docs/zh/change-log</description></item></channel></rss>
