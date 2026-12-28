@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>SideInstaller 2.7.2 给 LiveContainer 里的 App 也开了 JIT，刷新不再重新签名</title><link>https://kmemei.github.io/feed/#p-52d1d4ca</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-52d1d4ca</guid><pubDate>Sun, 27 Dec 2026 13:06:00 +0800</pubDate><description>SideInstaller 今天上午发了 2.7.2。新增的 Developer portal 能在手机上直接看团队的 App ID、描述文件、App Group 和设备，也能注册、改名、删除；LiveContainer 里的 App 现在能开 JIT，配套加了「Open App with JIT」快捷指令；Sources 开始显示 beta 版和截图，来源连不上时会保留已列出的 App。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>火山方舟 Seedance 2.6 Flash 全档打八折，480p 档回来了</title><link>https://kmemei.github.io/feed/#p-561b62e6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-561b62e6</guid><pubDate>Mon, 28 Dec 2026 09:07:00 +0800</pubDate><description>截至 12 月 28 日，火山方舟价目页写着 Seedance 2.6 Flash（`doubao-seedance-2-6-flash-261215`）所有分辨率按刊例价 8 折计费，活动从 12 月 22 日 21:00 开始，个人用户到 2027 年 1 月 14 日 24:00，企业用户到 1 月 31 日 24:00；旗舰版 Seedance 2.6 和 2.5、2.0 系列都没标优惠。
+
+12 月 18 日 2.6 刚上方舟时分辨率从 720p 起步、480p 被撤，现在 Flash 把它加了回来，480p、720p、1080p 三档都能出，单条 4–30 秒、24fps。折后每百万 token 输入 480p 24.8 元（含视频输入 15.2 元）、720p 22.4 / 13.6 元、1080p 20 / 12 元；按 16:9、5 秒、不带视频输入算，480p 一条 1.19 元（约 0.24 元/秒）、720p 2.42 元、1080p 4.86 元。
+
+出处：https://ark.volcengine.com/region:cn-beijing/docs/model-pricing</description></item><item><title>SideInstaller 2.7.2 给 LiveContainer 里的 App 也开了 JIT，刷新不再重新签名</title><link>https://kmemei.github.io/feed/#p-52d1d4ca</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-52d1d4ca</guid><pubDate>Sun, 27 Dec 2026 13:06:00 +0800</pubDate><description>SideInstaller 今天上午发了 2.7.2。新增的 Developer portal 能在手机上直接看团队的 App ID、描述文件、App Group 和设备，也能注册、改名、删除；LiveContainer 里的 App 现在能开 JIT，配套加了「Open App with JIT」快捷指令；Sources 开始显示 beta 版和截图，来源连不上时会保留已列出的 App。
 
 刷新改成给 App 换新描述文件而不重新签名，几秒钟完成、几乎不占空间，默认开着，自己关掉的另说。
 
@@ -191,10 +195,4 @@ OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调
 
 量包都从生效起 30 天内有效，整个活动到 12 月 31 日 23:59；调用走平台的 OpenAI 兼容端点 `https://api.scnet.cn/api/llm/v1`。
 
-出处：https://www.scnet.cn/home/subject/maas/index.html</description></item><item><title>美团 LongCat 放出 2.6-Flash 预览版，API 能调但价目表还没给它单列</title><link>https://kmemei.github.io/feed/#p-98854edb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98854edb</guid><pubDate>Sat, 19 Dec 2026 17:05:00 +0800</pubDate><description>12 月 18 日 LongCat API 开放平台的更新日志上了 `LongCat-2.6-Flash-Preview`，官方定位是旗舰级性能、Flash 级速度；1M 上下文、单次最多出 256K，除文本外能吃图片和视频，支持工具调用和思考开关，兼容 OpenAI 与 Anthropic 两种接口，文档点名适配 Claude Code、Hermes、OpenClaw、OpenCode、Kilo Code。
-
-到 12 月 19 日，按量付费文档和定价页仍只列 LongCat-2.5 的限时价，输入 2 元、缓存命中 0.04 元、输出 8 元每百万；2.6 自己的单价、参数量和评测分数都还没公布，模型详情接口的示例里 pricing 写的也是 2 / 8 / 0.04。
-
-官方 X 帖在回复里写，之前下过单的用户每天送 500 万免费 token，00:00 清零不结转、缓存命中不计入，现有的 Token 资源包也能用在 2.6 上、按 0.5 倍扣费；大陆账号充值前要先完成实名认证。
-
-出处：https://longcat.chat/platform/docs/zh/change-log</description></item></channel></rss>
+出处：https://www.scnet.cn/home/subject/maas/index.html</description></item></channel></rss>
