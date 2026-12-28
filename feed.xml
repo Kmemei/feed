@@ -5,11 +5,11 @@ LiteLoaderCC 的拆解报告写，Windows 版 20.3155.1 的 `resources/umber-fin
 
 macOS 版客户端里也发现了同名模块，SHA-256 一致，文件现在还留在客户端里；Anthropic 没有公开实际上了哪些数据、保留多久，以及这项测试有没有直接触发过封号。
 
-出处：https://github.com/LiteLoaderCC/claude-risk-control-report</description></item><item><title>MOSS MOVA-1.1 今天 15 点开始计费，480p 每秒 0.5 元、768p 每秒 0.9 元</title><link>https://kmemei.github.io/feed/#p-1f8b1679</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1f8b1679</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>MOSS 开放平台的模型文档和价格页现在写着，MOSS-MOVA-1.1 从 12 月 28 日 15:00 起开始计费：480p 每秒 0.5 元，768p 每秒 0.9 元，按视频时长乘单价算，时长 4–15 秒；官方举的例子是 12 秒视频 480p 6 元、768p 10.8 元。之前一直是 0 积分限时免费，现在首页横幅、文档和价目表都改成了 15:00 开始计费。
+出处：https://github.com/LiteLoaderCC/claude-risk-control-report</description></item><item><title>MOSS MOVA-1.1 今天 15 点开始计费，480p 每秒 0.5 元、768p 每秒 0.9 元</title><link>https://kmemei.github.io/feed/#p-1f8b1679</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1f8b1679</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>MOSS 开放平台的模型文档和价格页现在写着，MOSS-MOVA-1.1 从 12 月 28 日 15:00 起开始计费，480p 每秒 0.5 元，768p 每秒 0.9 元，按视频时长乘单价算，时长 4–15 秒；官方举的例子是 12 秒视频 480p 6 元、768p 10.8 元。之前一直是 0 积分限时免费，现在首页横幅、文档和价目表都改成了 15:00 开始计费。
 
 模型支持文生、首帧、尾帧和首尾帧生成带对白、音效与背景音乐的视频，输出 MP4 为 24fps H.264 加 44.1kHz 双声道 AAC，480p 和 768p 都支持 16:9、9:16、4:3、3:4、1:1，默认 12 秒，提示词最多 2048 字符。每个用户同时只处理 1 个任务，处理和排队合计最多 3 个，超了返 429；任务记录和生成视频保存 90 天，下载链接有效期 24 小时。
 
-出处：https://platform.moss.cn/pricing</description></item><item><title>Kimi 开放平台把 kimi-k3.2-flash 列进了可用模型，文档今天 17 点刚改</title><link>https://kmemei.github.io/feed/#p-71504732</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-71504732</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Kimi 开放平台的模型列表、价格页和 K3.2 Flash 快速开始页今天 17:01 一起更新了：原先那句「kimi-k3.2-flash 暂未上线 API 开放平台」已经撤掉，模型列表把它列进当前可用的多模态模型，价目表也补上了它的价格。每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟档 2 元、1 小时档 4 元；上下文 1M，原生支持图片和视频输入，思考档分 low、medium、high、xhigh、max 五档。
+出处：https://platform.moss.cn/pricing</description></item><item><title>Kimi 开放平台把 kimi-k3.2-flash 列进了可用模型，文档今天 17 点刚改</title><link>https://kmemei.github.io/feed/#p-71504732</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-71504732</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Kimi 开放平台的模型列表、价格页和 K3.2 Flash 快速开始页今天 17:01 一起更新，原先那句「kimi-k3.2-flash 暂未上线 API 开放平台」已经撤掉，模型列表把它列进当前可用的多模态模型，价目表也补上了它的价格。每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟档 2 元、1 小时档 4 元；上下文 1M，原生支持图片和视频输入，思考档分 low、medium、high、xhigh、max 五档。
 
 快速开始页的访问条件变成调用前保证账户有可用余额，开放平台最低充值 10 元，累计充值额决定账户等级和限速。截至 17:05，Kimi 资讯页还没有单独的上线公告；这个模型 12 月 25 日先上了 OpenRouter，当时官方开放平台还写着暂未上线。
 
