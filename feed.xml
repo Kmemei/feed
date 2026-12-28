@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>火山方舟 Seedance 2.6 Flash 全档打八折，480p 档回来了</title><link>https://kmemei.github.io/feed/#p-561b62e6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-561b62e6</guid><pubDate>Mon, 28 Dec 2026 09:07:00 +0800</pubDate><description>截至 12 月 28 日，火山方舟价目页写着 Seedance 2.6 Flash（`doubao-seedance-2-6-flash-261215`）所有分辨率按刊例价 8 折计费，活动从 12 月 22 日 21:00 开始，个人用户到 2027 年 1 月 14 日 24:00，企业用户到 1 月 31 日 24:00；旗舰版 Seedance 2.6 和 2.5、2.0 系列都没标优惠。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>伪装成 Windows 服务的木马盯上 AI 开发环境，挖矿之外还偷编程助手和浏览器凭据</title><link>https://kmemei.github.io/feed/#p-ec0aa124</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ec0aa124</guid><pubDate>Mon, 28 Dec 2026 13:03:00 +0800</pubDate><description>国家计算机病毒应急处理中心 12 月 28 日发布预警，在国内发现针对 Windows 平台 AI 开发环境的复合型木马，样本伪装成 Windows 系统服务，在后台长期驻留。
+
+它能在后台运行 7 款主流挖矿程序，用本机 CPU 和 GPU 算力挖 30 多种虚拟货币，还会窃取主流 AI 编程助手、即时通信软件的登录凭据，以及 Chrome、Edge 等 18 款浏览器里保存的凭据和 Cookie。样本用了 ConfuserEx 混淆、反调试、伪造签名证书和进程镂空，C2 走加密 WebSocket，还会根据 GPU 温度和系统空闲程度调节挖矿强度。
+
+官方建议发现感染后先隔离主机、改掉可能泄露的登录凭据，来源不明的安装包和插件可以提交到国家计算机病毒协同分析平台检测。
+
+出处：https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm</description></item><item><title>火山方舟 Seedance 2.6 Flash 全档打八折，480p 档回来了</title><link>https://kmemei.github.io/feed/#p-561b62e6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-561b62e6</guid><pubDate>Mon, 28 Dec 2026 09:07:00 +0800</pubDate><description>截至 12 月 28 日，火山方舟价目页写着 Seedance 2.6 Flash（`doubao-seedance-2-6-flash-261215`）所有分辨率按刊例价 8 折计费，活动从 12 月 22 日 21:00 开始，个人用户到 2027 年 1 月 14 日 24:00，企业用户到 1 月 31 日 24:00；旗舰版 Seedance 2.6 和 2.5、2.0 系列都没标优惠。
 
 12 月 18 日 2.6 刚上方舟时分辨率从 720p 起步、480p 被撤，现在 Flash 把它加了回来，480p、720p、1080p 三档都能出，单条 4–30 秒、24fps。折后每百万 token 输入 480p 24.8 元（含视频输入 15.2 元）、720p 22.4 / 13.6 元、1080p 20 / 12 元；按 16:9、5 秒、不带视频输入算，480p 一条 1.19 元（约 0.24 元/秒）、720p 2.42 元、1080p 4.86 元。
 
@@ -189,10 +195,4 @@ OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调
 
 只要链路里隔着 LLM 网关或代理，网关就要原样转发 `anthropic-beta` 请求头和请求体里的 `safeguards` 字段，响应与流式事件保留 `safeguard_results`、别重写 tool-use ID，否则该审的动作会回到逐个弹审批或被拒；设过 `CLAUDE_CODE_AUTO_MODE_SERVER=0` 的也要删掉。
 
-出处：https://code.claude.com/docs/en/auto-mode-classifier-billing</description></item><item><title>超算互联网把 0.1 元新客首单换成 6 款，DeepSeek V4.1 Flash 两个版本都是 1 亿 token</title><link>https://kmemei.github.io/feed/#p-3507ed4c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3507ed4c</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方 MaaS 特惠页 12 月 19 日现读，活动期间新注册的号花 0.10 元能在 6 款里挑 1 款，DeepSeek V4.1 Flash 的 1017 和 261214 各给 1 亿 token，其余是 GLM-5.4 1000 万、MiniMax-M4 1000 万、GLM-5.3-Flash 5000 万、DeepSeek V4.1 Flash 2000 万；每天 10 点开抢，每个账号合计限购 1 次。
-
-已经有账号的话，GLM-5.3-Flash 老用户专享是 1 亿 token 卖 0.10 元、每人限购 1 次，原价 34 元；活动期间新注册的号还能免费领 1000 万 token 的 GLM-5.3-Flash 量包，官方写先到先得、实际发放可能按供应换成别的同规格模型。
-
-量包都从生效起 30 天内有效，整个活动到 12 月 31 日 23:59；调用走平台的 OpenAI 兼容端点 `https://api.scnet.cn/api/llm/v1`。
-
-出处：https://www.scnet.cn/home/subject/maas/index.html</description></item></channel></rss>
+出处：https://code.claude.com/docs/en/auto-mode-classifier-billing</description></item></channel></rss>
