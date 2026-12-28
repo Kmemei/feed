@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>伪装成 Windows 服务的木马盯上 AI 开发环境，挖矿之外还偷编程助手和浏览器凭据</title><link>https://kmemei.github.io/feed/#p-ec0aa124</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ec0aa124</guid><pubDate>Mon, 28 Dec 2026 13:03:00 +0800</pubDate><description>国家计算机病毒应急处理中心 12 月 28 日发布预警，在国内发现针对 Windows 平台 AI 开发环境的复合型木马，样本伪装成 Windows 系统服务，在后台长期驻留。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Anthropic 工程师承认 Claude Desktop 藏了设备检查，说测试已经关掉</title><link>https://kmemei.github.io/feed/#p-ddb67d6a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ddb67d6a</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Claude Desktop 被拆出一个叫 umber-finch 的加密模块后，Anthropic 里做 Claude Code 的工程师 Addy Osmani 12 月 27 日在 X 上回应，说这是对部分 Claude Desktop 账号做的反滥用测试，用来识别账号农场和转卖 Claude 访问权的人，没有读取聊天记录，测试已经关闭；如果以后真把这套东西纳入滥用防范，会再公布它怎么工作。
+
+LiteLoaderCC 的拆解报告写，Windows 版 20.3155.1 的 `resources/umber-finch.bin` 有 255,597 字节，登录后约 30 秒会向 `/api/organizations/{org}/device_check_token` 发请求，拿服务端给的 grant 前 32 字节当 AES-256-GCM 密钥，解出一个 61,712 字节的 WebAssembly 程序。离线跑这个程序做了 153 次本地查询，生成 136 个字段、8,291 字节的报告，范围包括硬件标识、TPM 和安全启动、Defender 和 BitLocker 状态、系统代理、hosts 改动、监听端口、调试与虚拟机签名、Frida/MinHook/Sandboxie/Proxifier 这类注入工具，还会统计主窗口 5 秒内的按键和鼠标事件次数，不记具体内容。报告作者也说明这是离线测试跑出来的能力，真实抓包那次服务器只点名了 26 项。
+
+macOS 版客户端里也发现了同名模块，SHA-256 一致，文件现在还留在客户端里；Anthropic 没有公开实际上了哪些数据、保留多久，以及这项测试有没有直接触发过封号。
+
+出处：https://github.com/LiteLoaderCC/claude-risk-control-report</description></item><item><title>MOSS MOVA-1.1 今天 15 点开始计费，480p 每秒 0.5 元、768p 每秒 0.9 元</title><link>https://kmemei.github.io/feed/#p-1f8b1679</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1f8b1679</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>MOSS 开放平台的模型文档和价格页现在写着，MOSS-MOVA-1.1 从 12 月 28 日 15:00 起开始计费：480p 每秒 0.5 元，768p 每秒 0.9 元，按视频时长乘单价算，时长 4–15 秒；官方举的例子是 12 秒视频 480p 6 元、768p 10.8 元。之前一直是 0 积分限时免费，现在首页横幅、文档和价目表都改成了 15:00 开始计费。
+
+模型支持文生、首帧、尾帧和首尾帧生成带对白、音效与背景音乐的视频，输出 MP4 为 24fps H.264 加 44.1kHz 双声道 AAC，480p 和 768p 都支持 16:9、9:16、4:3、3:4、1:1，默认 12 秒，提示词最多 2048 字符。每个用户同时只处理 1 个任务，处理和排队合计最多 3 个，超了返 429；任务记录和生成视频保存 90 天，下载链接有效期 24 小时。
+
+出处：https://platform.moss.cn/pricing</description></item><item><title>Kimi 开放平台把 kimi-k3.2-flash 列进了可用模型，文档今天 17 点刚改</title><link>https://kmemei.github.io/feed/#p-71504732</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-71504732</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Kimi 开放平台的模型列表、价格页和 K3.2 Flash 快速开始页今天 17:01 一起更新了：原先那句「kimi-k3.2-flash 暂未上线 API 开放平台」已经撤掉，模型列表把它列进当前可用的多模态模型，价目表也补上了它的价格。每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟档 2 元、1 小时档 4 元；上下文 1M，原生支持图片和视频输入，思考档分 low、medium、high、xhigh、max 五档。
+
+快速开始页的访问条件变成调用前保证账户有可用余额，开放平台最低充值 10 元，累计充值额决定账户等级和限速。截至 17:05，Kimi 资讯页还没有单独的上线公告；这个模型 12 月 25 日先上了 OpenRouter，当时官方开放平台还写着暂未上线。
+
+出处：https://platform.kimi.com/docs/models</description></item><item><title>伪装成 Windows 服务的木马盯上 AI 开发环境，挖矿之外还偷编程助手和浏览器凭据</title><link>https://kmemei.github.io/feed/#p-ec0aa124</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ec0aa124</guid><pubDate>Mon, 28 Dec 2026 13:03:00 +0800</pubDate><description>国家计算机病毒应急处理中心 12 月 28 日发布预警，在国内发现针对 Windows 平台 AI 开发环境的复合型木马，样本伪装成 Windows 系统服务，在后台长期驻留。
 
 它能在后台运行 7 款主流挖矿程序，用本机 CPU 和 GPU 算力挖 30 多种虚拟货币，还会窃取主流 AI 编程助手、即时通信软件的登录凭据，以及 Chrome、Edge 等 18 款浏览器里保存的凭据和 Cookie。样本用了 ConfuserEx 混淆、反调试、伪造签名证书和进程镂空，C2 走加密 WebSocket，还会根据 GPU 温度和系统空闲程度调节挖矿强度。
 
@@ -181,18 +195,4 @@ Whisky 的 beta 引擎要在设置里自己切到 Beta Engine，D3DMetal 也得�
 
 Qwen4-Max 是 2.4 万亿参数、原生视觉、100 万 token 上下文。PChome 看到的积分消耗系数是 0.6 倍，和 GLM-5.4、GLM-5.3 同档，DeepSeek V4.1 Flash 是 0.1 倍；另一篇报道写 0.53，腾讯自己的介绍里没给这个数。
 
-出处：https://www.ithome.com/1/044/423.htm</description></item><item><title>方舟的 DeepSeek V4.1 Flash 经济版也升到 1214，同权重比标准版便宜两成</title><link>https://kmemei.github.io/feed/#p-fb499322</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-fb499322</guid><pubDate>Sun, 20 Dec 2026 17:06:00 +0800</pubDate><description>方舟的模型文档里已经有 `deepseek-v4-1-flash-261214` 和 `deepseek-v4-1-flash-economy-261214`，官方写经济版与标准版用完全相同的模型权重、能力和效果一致，只是回答生成速度略慢，上一版 `deepseek-v4-1-flash-economy-261017` 也还留在列表里。
-
-截至 12 月 20 日价目页现读，经济版空闲时段每百万输入 0.80 元、缓存命中 0.016 元、输出 3.20 元，高峰 1.60 / 0.032 / 6.40；标准版是空闲 1 / 0.02 / 4、高峰 2 / 0.04 / 8，经济版每一项都低两成。两版都是 1024K 上下文、384K 输出、3000 RPM。
-
-出处：https://ark.volcengine.com/region:cn-beijing/docs/deepseek-v4-1-flash</description></item><item><title>OpenAI 的系统卡说 GPT-6.3 Astra 更常在该停手时继续干，网传的碎纸还原和猜密码没验证</title><link>https://kmemei.github.io/feed/#p-5719919f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-5719919f</guid><pubDate>Sun, 20 Dec 2026 09:04:00 +0800</pubDate><description>OpenAI 12 月 11 日随模型发布的系统卡里，「该停手」的 Respecting Warnings 测试中 6.3 Astra 的违规率是 29.28%，上一代 6.2 Astra 为 17.41%；重放 Codex 真实会话问题的 AgentReplay 从 12.30% 升到 30.25%，卡里的原话是它「更倾向采取行动、对风险的容忍度更高」。
-
-OpenAI 把 AgentReplay 的涨幅大半归因于撤掉了一项针对该评测调过的训练干预、6.2 的分数有对评测过拟合，并说回落几乎都在低严重度动作里；同一评测里该绕开障碍时 6.3 反而更好，失败率从 28.21% 降到 23.67%。
-
-这几天在 X 和 Reddit 上传的还原碎纸文件、看不见屏幕猜出手机解锁密码的演示，系统卡里没有提，也没有独立复测。
-
-出处：https://deploymentsafety.openai.com/gpt-6-3-astra</description></item><item><title>Claude Code 的 auto mode 走网关，明年 2 月 16 日后要网关透传服务端审查</title><link>https://kmemei.github.io/feed/#p-184f9619</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-184f9619</guid><pubDate>Sat, 19 Dec 2026 21:06:00 +0800</pubDate><description>官方文档写明 2027 年 2 月 16 日 18:00 UTC（北京时间 2 月 17 日凌晨 2 点）起，auto mode 不再用客户端内置的安全检查兜底，动作改由服务端审查，Claude Code 得升到 v2.1.345 或更高，旧版可能弹审批、被拒或报请求错误。
-
-只要链路里隔着 LLM 网关或代理，网关就要原样转发 `anthropic-beta` 请求头和请求体里的 `safeguards` 字段，响应与流式事件保留 `safeguard_results`、别重写 tool-use ID，否则该审的动作会回到逐个弹审批或被拒；设过 `CLAUDE_CODE_AUTO_MODE_SERVER=0` 的也要删掉。
-
-出处：https://code.claude.com/docs/en/auto-mode-classifier-billing</description></item></channel></rss>
+出处：https://www.ithome.com/1/044/423.htm</description></item></channel></rss>
