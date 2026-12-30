@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯云 TokenHub 的新人 100 万 token 体验包只到 12 月 31 日</title><link>https://kmemei.github.io/feed/#p-66e3cca8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66e3cca8</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>腾讯云 TokenHub 文档写着，本期新人免费体验包活动截至 12 月 31 日，每个主账号每个模型 100 万 tokens，语言模型和多模态理解模型都是这个数，视频和 3D 按积分发；额度从领取起算有效 1 年，过期没用完的部分作废。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Sand.ai 发 MAGI-2.5，价格没变，一次能放 70 个参考素材</title><link>https://kmemei.github.io/feed/#p-d692144d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d692144d</guid><pubDate>Wed, 30 Dec 2026 13:06:00 +0800</pubDate><description>Sand.ai（三呆科技）12 月 30 日发布视频生成模型 MAGI-2.5，出 1080P 原生音视频、单次最长 30 秒，价格沿用上一代：1080p 即时生成 API 输出 0.5 元/秒，参考图限时免费，参考视频按输入时长 0.3 元/秒，批量 API 输入 0.18 元/秒、输出 0.3 元/秒，是即时价的六折。
+
+「全能参考」模式单次能放 50 张图片、10 段视频和 10 段音频，一共 70 个素材，上一代是 20 个；每段视频和音频长 2 到 30 秒，视频、音频两类各自的总时长都不超过 30 秒。
+
+MAGI-2.5 没放权重，开源的还是上一代 MAGI-2；个人创作者可以在 VidMuse 上用它，国内 API 平台也同步上线了。
+
+出处：https://sandai.cn/</description></item><item><title>腾讯云 TokenHub 的新人 100 万 token 体验包只到 12 月 31 日</title><link>https://kmemei.github.io/feed/#p-66e3cca8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66e3cca8</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>腾讯云 TokenHub 文档写着，本期新人免费体验包活动截至 12 月 31 日，每个主账号每个模型 100 万 tokens，语言模型和多模态理解模型都是这个数，视频和 3D 按积分发；额度从领取起算有效 1 年，过期没用完的部分作废。
 
 首次调用支持免费体验的模型会自动领，也能在模型广场右上角「新用户福利免费体验」手动领；扣费先扣免费额度，用完后没开后付费服务就停，开了按量计费。文档说之后延不延续看运营安排。
 
-出处：https://cloud.tencent.com/document/product/1823/130053</description></item><item><title>DeepSeek 昨天下午断了两次，12 月第 10 次</title><link>https://kmemei.github.io/feed/#p-628c2b70</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-628c2b70</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>12 月 29 日 15:25 到 15:59，DeepSeek 网页和 API 性能下降 34 分钟，V4 Pro API、V4.1 Flash API 和对话服务都受影响；15:59 刚标恢复，16:41 又降一次，到 17:09 才恢复，28 分钟。
+出处：https://cloud.tencent.com/document/product/1823/130053</description></item><item><title>DeepSeek 昨天断了三次，12 月第 11 次</title><link>https://kmemei.github.io/feed/#p-b9f2bbfb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b9f2bbfb</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>12 月 29 日 15:25 到 15:59，DeepSeek 网页和 API 性能下降 34 分钟，V4 Pro API、V4.1 Flash API 和对话服务都受影响；15:59 刚标恢复，16:41 又降一次，到 17:09 才恢复，28 分钟。晚上 19:54 到 20:35 还有第三次，40 分钟，还是这三项服务性能下降。
 
-IT之家统计这是 12 月第 10 次较严重故障，之前每次不到 15 分钟，11 月全月只有 4 次。状态页现在挂着 V4.1 Flash API 99.71% 的可用率，官方没说原因和影响范围。
+状态页 12 月一共记了 11 起事件，29 日一天占 3 起，之前每次最长 14 分钟，11 月全月 4 起。按 10 月到 12 月这档看，V4.1 Flash API 可用率 99.71%，官方没说原因和影响范围。
 
-出处：https://www.ithome.com/0/104/9229.htm</description></item><item><title>SideInstaller 两连更，-29004 和超大源卡死都修了</title><link>https://kmemei.github.io/feed/#p-f4fe89e1</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f4fe89e1</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>SideInstaller 12 月 28 日晚上的 2.7.3 把 anisette 身份改成带序列号生成，跟 iLoader 一样，绕开 Apple 拒掉大多数无序列号新身份造成的 -29004；首次登录从几分钟缩到几秒，已登录的不会掉，2.7.3 新装的 SideStore 也带同一个序列号。2.7.2 也能在 Settings › Anisette Server › Client config 里把序列号填成 C02000000000（C02 加九个 0）再登录，release note 里写的。
+出处：https://www.ithome.com/1/049/229.htm</description></item><item><title>SideInstaller 两连更，-29004 和超大源卡死都修了</title><link>https://kmemei.github.io/feed/#p-f4fe89e1</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f4fe89e1</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>SideInstaller 12 月 28 日晚上的 2.7.3 把 anisette 身份改成带序列号生成，跟 iLoader 一样，绕开 Apple 拒掉大多数无序列号新身份造成的 -29004；首次登录从几分钟缩到几秒，已登录的不会掉，2.7.3 新装的 SideStore 也带同一个序列号。2.7.2 也能在 Settings › Anisette Server › Client config 里把序列号填成 C02000000000（C02 加九个 0）再登录，release note 里写的。
 
 今天凌晨 1:56 的 2.7.4 修的是一个约 11,000 个 App 的源。之前一打开 Sources 就逐条给每个 App 建行、按原尺寸解图标，iOS 几秒后会把 SideInstaller 关掉，源也删不掉；现在只建屏幕里的行，图标按显示尺寸在后台线程解，排序只在源变化时做一次。
 
@@ -187,10 +193,4 @@ Opus 5.6 默认要求 30 天数据保留，不符合的请求会直接返回 400
 
 官方说它在日常办公任务上比 Hy4 flash 显著提升，并且以 Hy4 十二分之一的成本做到略好于 Hy4；参数量、上下文长度、独立评测和 API 价格都还没公布，官方给的体验入口只有 WorkBuddy 客户端。
 
-出处：https://ithome.com/1/045/233.htm</description></item><item><title>腾讯云 1 月 22 日下线 DeepSeek-V4.1-Flash 的 1017 和旧名，自动切换不保证落到 1214</title><link>https://kmemei.github.io/feed/#p-a8c0f07c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a8c0f07c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯云 12 月 21 日公告写明，北京时间 2027 年 1 月 22 日 0 点起，TokenHub、ADP、云开发 CloudBase 下线 `deepseek-v4.1-flash-1017` 和 `deepseek-v4.1-flash`，建议迁到 `deepseek-v4.1-flash-1214`。
-
-符合条件的账号会自动切到「切换时平台上线的 DeepSeek 系列最新模型」，公告特意说不一定是 1214；后付费 API 用户要新模型已开启按量付费才在自动切换范围内，Token Plan 用户只有用 Token Plan API Key 调用的才自动切。不符合条件的不切，下线后请求旧 ID 直接报错。
-
-ADP 的非套餐用户还得在 12 月 30 日后自己去控制台「计费资源清单」的「后付费设置」里打开替换模型的后付费开关，否则调不了新模型。切换期间可能有几秒超时，费用按新模型规则走；TokenHub 价目页现读，1214、1017 和旧名三档目前都是空闲 1 元 / 4 元、高峰 2 元 / 8 元、缓存命中 0.02 / 0.04 元每百万。
-
-出处：https://cloud.tencent.com/announce/detail/2632</description></item></channel></rss>
+出处：https://ithome.com/1/045/233.htm</description></item></channel></rss>
