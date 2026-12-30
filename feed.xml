@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Sand.ai 发 MAGI-2.5，价格没变，一次能放 70 个参考素材</title><link>https://kmemei.github.io/feed/#p-d692144d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d692144d</guid><pubDate>Wed, 30 Dec 2026 13:06:00 +0800</pubDate><description>Sand.ai（三呆科技）12 月 30 日发布视频生成模型 MAGI-2.5，出 1080P 原生音视频、单次最长 30 秒，价格沿用上一代，1080p 即时生成 API 输出 0.5 元/秒，参考图限时免费，参考视频按输入时长 0.3 元/秒，批量 API 输入 0.18 元/秒、输出 0.3 元/秒，是即时价的六折。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>《凡人修仙传》网剧版第二季官宣，原班人马回归、档期待定</title><link>https://kmemei.github.io/feed/#p-c0ba2c59</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c0ba2c59</guid><pubDate>Wed, 30 Dec 2026 17:03:00 +0800</pubDate><description>网剧《凡人修仙传》的官方微博今天宣布第二季原班人马回归，档期待定，预告里的故事是韩立去乱星海。导演杨阳、杨洋领衔主演，王裕仁还是总制片人兼总编剧。
+
+第一季 2025 年上线，豆瓣 7.5。
+
+出处：https://www.ithome.com/1/049/819.htm</description></item><item><title>Sand.ai 发 MAGI-2.5，价格没变，一次能放 70 个参考素材</title><link>https://kmemei.github.io/feed/#p-d692144d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d692144d</guid><pubDate>Wed, 30 Dec 2026 13:06:00 +0800</pubDate><description>Sand.ai（三呆科技）12 月 30 日发布视频生成模型 MAGI-2.5，出 1080P 原生音视频、单次最长 30 秒，价格沿用上一代，1080p 即时生成 API 输出 0.5 元/秒，参考图限时免费，参考视频按输入时长 0.3 元/秒，批量 API 输入 0.18 元/秒、输出 0.3 元/秒，是即时价的六折。
 
 「全能参考」模式单次能放 50 张图片、10 段视频和 10 段音频，一共 70 个素材，上一代是 20 个；每段视频和音频长 2 到 30 秒，视频、音频两类各自的总时长都不超过 30 秒。
 
@@ -189,8 +193,4 @@ Artificial Analysis 的跑分里，它在 SWE-Atlas-QnA-AA（对着真实代码�
 
 Opus 5.6 默认要求 30 天数据保留，不符合的请求会直接返回 400；生物、网络安全、LLM 预训练研究和密码学这几类请求会被保守地转到更早的模型，Anthropic 说为此推迟过 Opus 5.6 的全面发布。Claude 应用里两款模型对全部付费档开放，免费版默认模型换成了 Sonnet 5.6。
 
-出处：https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</description></item><item><title>混元 Hy4.1 flash 开放公测，在 WorkBuddy 里叫 Hy4 flash dev，报名明天中午截止</title><link>https://kmemei.github.io/feed/#p-54a5835c</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54a5835c</guid><pubDate>Mon, 21 Dec 2026 21:05:00 +0800</pubDate><description>腾讯混元 12 月 21 日宣布 Hy4.1 flash 完成研发并开放公测申请，名额有限、按报名顺序放白名单，截止时间是 12 月 22 日中午 12 点；要填一份腾讯问卷并给出 WorkBuddy ID，通过后在 WorkBuddy 里选 `Hy4 flash dev` 模型，只有申请成功的账号看得到。
-
-官方说它在日常办公任务上比 Hy4 flash 显著提升，并且以 Hy4 十二分之一的成本做到略好于 Hy4；参数量、上下文长度、独立评测和 API 价格都还没公布，官方给的体验入口只有 WorkBuddy 客户端。
-
-出处：https://ithome.com/1/045/233.htm</description></item></channel></rss>
+出处：https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</description></item></channel></rss>
