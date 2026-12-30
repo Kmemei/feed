@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Anthropic 工程师承认 Claude Desktop 藏了设备检查，说测试已经关掉</title><link>https://kmemei.github.io/feed/#p-ddb67d6a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ddb67d6a</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Claude Desktop 被拆出一个叫 umber-finch 的加密模块后，Anthropic 里做 Claude Code 的工程师 Addy Osmani 12 月 27 日在 X 上回应，说这是对部分 Claude Desktop 账号做的反滥用测试，用来识别账号农场和转卖 Claude 访问权的人，没有读取聊天记录，测试已经关闭；如果以后真把这套东西纳入滥用防范，会再公布它怎么工作。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>腾讯云 TokenHub 的新人 100 万 token 体验包只到 12 月 31 日</title><link>https://kmemei.github.io/feed/#p-66e3cca8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66e3cca8</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>腾讯云 TokenHub 文档写着，本期新人免费体验包活动截至 12 月 31 日，每个主账号每个模型 100 万 tokens，语言模型和多模态理解模型都是这个数，视频和 3D 按积分发；额度从领取起算有效 1 年，过期没用完的部分作废。
+
+首次调用支持免费体验的模型会自动领，也能在模型广场右上角「新用户福利免费体验」手动领；扣费先扣免费额度，用完后没开后付费服务就停，开了按量计费。文档说之后延不延续看运营安排。
+
+出处：https://cloud.tencent.com/document/product/1823/130053</description></item><item><title>DeepSeek 昨天下午断了两次，12 月第 10 次</title><link>https://kmemei.github.io/feed/#p-628c2b70</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-628c2b70</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>12 月 29 日 15:25 到 15:59，DeepSeek 网页和 API 性能下降 34 分钟，V4 Pro API、V4.1 Flash API 和对话服务都受影响；15:59 刚标恢复，16:41 又降一次，到 17:09 才恢复，28 分钟。
+
+IT之家统计这是 12 月第 10 次较严重故障，之前每次不到 15 分钟，11 月全月只有 4 次。状态页现在挂着 V4.1 Flash API 99.71% 的可用率，官方没说原因和影响范围。
+
+出处：https://www.ithome.com/0/104/9229.htm</description></item><item><title>SideInstaller 两连更，-29004 和超大源卡死都修了</title><link>https://kmemei.github.io/feed/#p-f4fe89e1</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f4fe89e1</guid><pubDate>Wed, 30 Dec 2026 09:31:00 +0800</pubDate><description>SideInstaller 12 月 28 日晚上的 2.7.3 把 anisette 身份改成带序列号生成，跟 iLoader 一样，绕开 Apple 拒掉大多数无序列号新身份造成的 -29004；首次登录从几分钟缩到几秒，已登录的不会掉，2.7.3 新装的 SideStore 也带同一个序列号。2.7.2 也能在 Settings › Anisette Server › Client config 里把序列号填成 C02000000000（C02 加九个 0）再登录，release note 里写的。
+
+今天凌晨 1:56 的 2.7.4 修的是一个约 11,000 个 App 的源。之前一打开 Sources 就逐条给每个 App 建行、按原尺寸解图标，iOS 几秒后会把 SideInstaller 关掉，源也删不掉；现在只建屏幕里的行，图标按显示尺寸在后台线程解，排序只在源变化时做一次。
+
+出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.3</description></item><item><title>Anthropic 工程师承认 Claude Desktop 藏了设备检查，说测试已经关掉</title><link>https://kmemei.github.io/feed/#p-ddb67d6a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ddb67d6a</guid><pubDate>Mon, 28 Dec 2026 17:05:00 +0800</pubDate><description>Claude Desktop 被拆出一个叫 umber-finch 的加密模块后，Anthropic 里做 Claude Code 的工程师 Addy Osmani 12 月 27 日在 X 上回应，说这是对部分 Claude Desktop 账号做的反滥用测试，用来识别账号农场和转卖 Claude 访问权的人，没有读取聊天记录，测试已经关闭；如果以后真把这套东西纳入滥用防范，会再公布它怎么工作。
 
 LiteLoaderCC 的拆解报告写，Windows 版 20.3155.1 的 `resources/umber-finch.bin` 有 255,597 字节，登录后约 30 秒会向 `/api/organizations/{org}/device_check_token` 发请求，拿服务端给的 grant 前 32 字节当 AES-256-GCM 密钥，解出一个 61,712 字节的 WebAssembly 程序。离线跑这个程序做了 153 次本地查询，生成 136 个字段、8,291 字节的报告，范围包括硬件标识、TPM 和安全启动、Defender 和 BitLocker 状态、系统代理、hosts 改动、监听端口、调试与虚拟机签名、Frida/MinHook/Sandboxie/Proxifier 这类注入工具，还会统计主窗口 5 秒内的按键和鼠标事件次数，不记具体内容。报告作者也说明这是离线测试跑出来的能力，真实抓包那次服务器只点名了 26 项。
 
@@ -181,18 +193,4 @@ Opus 5.6 默认要求 30 天数据保留，不符合的请求会直接返回 400
 
 ADP 的非套餐用户还得在 12 月 30 日后自己去控制台「计费资源清单」的「后付费设置」里打开替换模型的后付费开关，否则调不了新模型。切换期间可能有几秒超时，费用按新模型规则走；TokenHub 价目页现读，1214、1017 和旧名三档目前都是空闲 1 元 / 4 元、高峰 2 元 / 8 元、缓存命中 0.02 / 0.04 元每百万。
 
-出处：https://cloud.tencent.com/announce/detail/2632</description></item><item><title>阶跃 StepAudio 3 转正式版，4 个预览 ID 到 12 月 31 日停用</title><link>https://kmemei.github.io/feed/#p-2717b7e5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-2717b7e5</guid><pubDate>Mon, 21 Dec 2026 17:05:00 +0800</pubDate><description>阶跃 12 月 18 日把 StepAudio 3 的 Realtime、Chat、Gen、Music 从预览转成正式版，`-preview` 的 4 个旧 ID 还能调到北京时间 12 月 31 日，之后请求里的 `model`（音乐生成是 `model_id`）要换成 `stepaudio-3-realtime`、`stepaudio-3-chat`、`stepaudio-3-gen`、`stepaudio-3-music`。TTS 的 ID `stepaudio-3-tts` 不用改，这次只新增了一批音色。
-
-定价页现读，Chat 按 token 收，输入 2.70 元、缓存命中 0.70 元、输出 22.00 元每百万；ASR 0.35 元每音频小时，ASR-Max 7.50 元；Realtime 0.65 元每会话分钟，用户和模型说话的时间都算；TTS 和音频生成 95 元每百万计费字符，一个汉字算 3 个字符，折合一万个汉字约 2.85 元；音乐生成无音频输入 16 元、带音频输入 32 元每输出音频小时。
-
-出处：https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release</description></item><item><title>CrossOver Preview 和 Whisky 都把 Wine 升到 11.23，Whisky 免费</title><link>https://kmemei.github.io/feed/#p-17473ec0</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-17473ec0</guid><pubDate>Mon, 21 Dec 2026 13:08:00 +0800</pubDate><description>CodeWeavers 12 月 11 日放出 CrossOver Preview 20261211，Wine 升到 11.23、DXMT 升到 0.81，D3DMetal 4 beta 4 在 Intel 和 ARM64 的瓶子里都能用；官方写明 Preview 只给有有效 CrossOver 授权的用户，装在正式版旁边，旧瓶子要在 Preview 里手动打开，也不会自动更新。
-
-免费的 Whisky 社区续作 12 月 15 日发 3.10.6，修好 GPTK 4.0 beta 4 的导入；12 月 14 日挂出的 beta 引擎 v4.9.0-beta.1 也换成 Wine 11.23 加 CrossOver 26.3 的 macOS 补丁，还修了 UE5 游戏在 D3DMetal 下 H.264 视频黑屏，稳定引擎仍是 4.8.11。
-
-Whisky 的 beta 引擎要在设置里自己切到 Beta Engine，D3DMetal 也得自己从 Apple 开发者页下载后导入。
-
-出处：https://github.com/frankea/Whisky/releases/tag/v4.9.0-beta.1</description></item><item><title>WorkBuddy 把 Qwen4-Max 加进内置模型，订阅用户先能调</title><link>https://kmemei.github.io/feed/#p-dea456b5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-dea456b5</guid><pubDate>Sun, 20 Dec 2026 21:05:00 +0800</pubDate><description>12 月 19 日 WorkBuddy 宣布内置模型接入阿里 Qwen4-Max，官方 X 的原话是「New model in the stack: Qwen4-Max on WorkBuddy」。腾讯说因为资源紧张，目前订阅用户优先调用，之后有资源再逐步面向所有用户开放，没给时间表。
-
-Qwen4-Max 是 2.4 万亿参数、原生视觉、100 万 token 上下文。PChome 看到的积分消耗系数是 0.6 倍，和 GLM-5.4、GLM-5.3 同档，DeepSeek V4.1 Flash 是 0.1 倍；另一篇报道写 0.53，腾讯自己的介绍里没给这个数。
-
-出处：https://www.ithome.com/1/044/423.htm</description></item></channel></rss>
+出处：https://cloud.tencent.com/announce/detail/2632</description></item></channel></rss>
