@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>《凡人修仙传》网剧版第二季官宣，原班人马回归、档期待定</title><link>https://kmemei.github.io/feed/#p-c0ba2c59</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c0ba2c59</guid><pubDate>Wed, 30 Dec 2026 17:03:00 +0800</pubDate><description>网剧《凡人修仙传》的官方微博今天宣布第二季原班人马回归，档期待定，预告里的故事是韩立去乱星海。导演杨阳、杨洋领衔主演，王裕仁还是总制片人兼总编剧。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>七牛 Conatus 每天 1 亿的免费额度又续到 1 月 31 日，这是第二次延期</title><link>https://kmemei.github.io/feed/#p-ce4bee94</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ce4bee94</guid><pubDate>Thu, 31 Dec 2026 09:06:00 +0800</pubDate><description>七牛云 Conatus Free 的活动页现在写的活动时间是 2026 年 10 月 24 日到 2027 年 1 月 31 日 23:59，上一版还是 12 月 31 日 23:59，等于又续了 31 天；这活动最初定的是 11 月 30 日结束，已经悄悄续过一次。
+
+额度规则没改，实名认证后每天 1 亿 token，任意一笔大于 100 元且到账的充值提到每天 10 亿，每天 0 点重置、不结转，同账号所有 Key 共享；额度用完直接拒请求，不扣余额也不自动切别的模型，活动到点就停，不会转成付费。
+
+出处：https://www.qiniu.com/ai/free-models/conatus-2026</description></item><item><title>《凡人修仙传》网剧版第二季官宣，原班人马回归、档期待定</title><link>https://kmemei.github.io/feed/#p-c0ba2c59</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c0ba2c59</guid><pubDate>Wed, 30 Dec 2026 17:03:00 +0800</pubDate><description>网剧《凡人修仙传》的官方微博今天宣布第二季原班人马回归，档期待定，预告里的故事是韩立去乱星海。导演杨阳、杨洋领衔主演，王裕仁还是总制片人兼总编剧。
 
 第一季 2025 年上线，豆瓣 7.5。
 
@@ -187,10 +191,4 @@ Artificial Analysis 的跑分里，它在 SWE-Atlas-QnA-AA（对着真实代码�
 
 接口是 OpenAI 兼容的 `https://api.subq.ai/v1`，模型 ID `subq-savant-1.5`，OpenRouter 上也有 `subquadratic/subq-savant-1.5`。文档把 1.5 标成 Early access，能不能直接用要看账号的模型列表；推理始终开着、temperature 只能省略或填 1，推理 token 按输出计费，Start 档限流 250 请求/分钟、500 万输入 token/分钟、50 万输出 token/分钟、10 并发。
 
-出处：https://subq.ai/subq-savant-1-5</description></item><item><title>Claude Opus 5.6 和 Sonnet 5.6 换代不涨价，Sonnet 5.6 成了免费版默认模型</title><link>https://kmemei.github.io/feed/#p-d6451eb2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d6451eb2</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Anthropic 美西时间 12 月 21 日发布 Claude Opus 5.6 和 Sonnet 5.6，API 模型 ID 是 `claude-opus-5-6` 和 `claude-sonnet-5-6`，单价跟 5.5 持平，Opus 5.6 每百万输入 4 美元、输出 20 美元，Sonnet 5.6 是 2 美元、10 美元；缓存命中按输入价的 5% 收（0.20 / 0.10 美元），Batch 仍是五折。
-
-两款都是 1M 上下文、128K 最大输出，知识截止到 2026 年 10 月，自适应思考常开、默认 effort 为 medium。官方基准表里 Opus 5.6 的 FrontierCode 2.0 是 57.6%、Terminal-Bench 4.1 是 73.0%、AA Intelligence Index v5.1 是 65 分，都高于 GPT-6.3 Astra 和 Gemini 4 Neon；Sonnet 5.6 的 Terminal-Bench 4.1 是 67.9%，比 Sonnet 5.5 的 68.8% 还低一点。
-
-Opus 5.6 默认要求 30 天数据保留，不符合的请求会直接返回 400；生物、网络安全、LLM 预训练研究和密码学这几类请求会被保守地转到更早的模型，Anthropic 说为此推迟过 Opus 5.6 的全面发布。Claude 应用里两款模型对全部付费档开放，免费版默认模型换成了 Sonnet 5.6。
-
-出处：https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6</description></item></channel></rss>
+出处：https://subq.ai/subq-savant-1-5</description></item></channel></rss>
