@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>七牛 Conatus 每天 1 亿的免费额度又续到 1 月 31 日，这是第二次延期</title><link>https://kmemei.github.io/feed/#p-ce4bee94</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ce4bee94</guid><pubDate>Thu, 31 Dec 2026 09:06:00 +0800</pubDate><description>七牛云 Conatus Free 的活动页现在写的活动时间是 2026 年 10 月 24 日到 2027 年 1 月 31 日 23:59，上一版还是 12 月 31 日 23:59，等于又续了 31 天；这活动最初定的是 11 月 30 日结束，已经悄悄续过一次。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>中国电信开源 Xing4.1-Flash，8192 张昇腾 910C 训出来的 285B 模型</title><link>https://kmemei.github.io/feed/#p-ceeddf73</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ceeddf73</guid><pubDate>Thu, 31 Dec 2026 13:10:00 +0800</pubDate><description>12 月 30 日中国电信人工智能科技把 Xing4.1-Flash 的权重放上 Hugging Face，285B 总参、每个 token 激活 17B 的稀疏 MoE，原生 1M 上下文，Apache 2.0 许可；训练用的是 8192 张华为昇腾 910C 芯片和 MindSpore 框架。仓库里的原生权重是 MindSpore 格式，另外给了转好的 PyTorch safetensors，BF16 精度光权重就要约 8 张 80GB 显存。Artificial Analysis 给它的智能指数是 33 分，在 150B 以上的开源模型里高于中位数 30；模型卡链到天翼 AI 开放平台，但到 12 月 31 日还没公布 API 价格。
+
+出处：https://huggingface.co/XingChen-AGI/Xing4.1-Flash</description></item><item><title>《完美世界》动画停更 13 周，今晚 18 点复播、当周连更两集</title><link>https://kmemei.github.io/feed/#p-d7e375b5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d7e375b5</guid><pubDate>Thu, 31 Dec 2026 13:10:00 +0800</pubDate><description>官方微博 9 月 24 日的公告写第 288 集（9 月 25 日）更新后正片暂停 13 周，12 月 31 日恢复播出，复播当周连更两集；官微 12 月 29 日把复更时间定在 12 月 31 日 18:00。从 9 月 25 日停更算到今天隔了 97 天。
+
+出处：https://m.weibo.cn/detail/5346737845964033</description></item><item><title>WorkBuddy 把 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 也划进限免，到 1 月 14 日</title><link>https://kmemei.github.io/feed/#p-343face5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-343face5</guid><pubDate>Thu, 31 Dec 2026 13:10:00 +0800</pubDate><description>腾讯 WorkBuddy 12 月 31 日宣布，除 Hy4.1 flash 继续免费到 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 从今天起限时免费两周，到 2027 年 1 月 14 日。个人版、企业旗舰版已全量开放限免，企业专享版稍后上线；12 月 31 日到 1 月 14 日每天赠送免费额度，订阅用户配额更高，客户端模型列表里这三款都标着「限时免费」。
+
+出处：https://www.ithome.com/1/050/193.htm</description></item><item><title>七牛 Conatus 每天 1 亿的免费额度又续到 1 月 31 日，这是第二次延期</title><link>https://kmemei.github.io/feed/#p-ce4bee94</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ce4bee94</guid><pubDate>Thu, 31 Dec 2026 09:06:00 +0800</pubDate><description>七牛云 Conatus Free 的活动页现在写的活动时间是 2026 年 10 月 24 日到 2027 年 1 月 31 日 23:59，上一版还是 12 月 31 日 23:59，等于又续了 31 天；这活动最初定的是 11 月 30 日结束，已经悄悄续过一次。
 
 额度规则没改，实名认证后每天 1 亿 token，任意一笔大于 100 元且到账的充值提到每天 10 亿，每天 0 点重置、不结转，同账号所有 Key 共享；额度用完直接拒请求，不扣余额也不自动切别的模型，活动到点就停，不会转成付费。
 
@@ -173,22 +179,4 @@ Vercel 的安全公告说 surge.sh 来源已从榜单和搜索里移除、并禁
 
 正片大结局走了原创路线，张小凡为击败鬼王斩断所有红尘因缘，代价是陆雪琪和所有人都忘了他，凡雪在正片里没有成婚，微博上不少原著党看完在吐槽。片尾出现了番外《红鸾笑》的预告，截至 12 月 23 日官方还没公布上线日期。
 
-出处：https://www.sina.cn/news/detail/5377415393576494.html</description></item><item><title>MOSS 的 MOVA-1.1 上线开放平台，限时免费但没写结束日</title><link>https://kmemei.github.io/feed/#p-ebb9a4fe</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-ebb9a4fe</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>模思 12 月 22 日 15:00 在 MOSS 开放平台上线 MOSS-MOVA-1.1，按文字描述加可选的首帧、尾帧图片生成带对白、音效和背景音乐的 MP4，时长 4–15 秒、默认 12 秒，480p 和 768p 两档、五种画幅，提示词最多 2048 字符。
-
-接口是异步的 `POST /v1/videos/generations`，地址 `https://api.mosi.cn/v1`，日常用 `moss-mova-1.1`；在途任务最多 3 个、同时只跑 1 个，超出返回 429；默认右下角带「AI生成」水印、`watermark: false` 可关，任务记录和视频保存 90 天，下载链接 24 小时有效。
-
-计费页写的是限时免费、收费安排另行公告，免费期间不冻结也不扣积分，没给截止日期。
-
-出处：https://platform.moss.cn/docs/models/moss-mova-1.1</description></item><item><title>Kimi K3.2 Flash 先上 Kimi 自家产品，API 还没开放，人民币价定在 2 / 8 元</title><link>https://kmemei.github.io/feed/#p-cdc4772f</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-cdc4772f</guid><pubDate>Tue, 22 Dec 2026 17:06:00 +0800</pubDate><description>Kimi 12 月 22 日发布 K3.2 Flash，1M 上下文、原生支持图片和视频输入，今天起在 Kimi.com、Kimi 应用、Kimi Work 和 Kimi Code 陆续上线，官方说全量推到用户最多要 12 小时；开放平台的 API 和开源权重都要再等几周。
-
-价目页已经挂出人民币价：每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，缓存写入 5 分钟 2 元、1 小时 4 元；同一页写着 `kimi-k3.2-flash` 暂未上线 API 开放平台，有采购需求联系销售，博客给的美元价 $0.30 / $1.20 / $0.006 也对得上。
-
-这个价跟 DeepSeek V4.1 Flash 的高峰档 2 / 8 / 0.04 元一模一样，是它闲时档 1 / 4 / 0.02 元的两倍；官方还提醒它容易过度解释、在 Max 推理档想过头、偶尔越界翻目录，日常建议用 Low 或 High 档，高难任务还是 K3.1 Pro 更强。
-
-出处：https://www.kimi.com/blog/kimi-k3-2-flash</description></item><item><title>SubQ 发布 Savant 1.5，4M 上下文照旧，前七天半价到每百万输入 0.05 美元</title><link>https://kmemei.github.io/feed/#p-e74b3a45</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e74b3a45</guid><pubDate>Tue, 22 Dec 2026 09:08:00 +0800</pubDate><description>Subquadratic 美西时间 12 月 21 日发布 SubQ Savant 1.5，官方说这是 1.4 之后不到三周的新 checkpoint，4M 上下文没变，改进集中在编码、长程任务完成和工具调用，4M 长度下的 RULER 检索是 90.8%。标价仍是每百万输入 0.10 美元、缓存 0.01、输出 0.50，官网写着上线起七天五折，折后 0.05 / 0.005 / 0.25，文档标的截止时间是太平洋时间 12 月 27 日 23:59（北京时间 12 月 28 日 15:59），按 12 月 22 日 6.712 的汇率折合约 0.34 / 1.68 元，低于 DeepSeek V4.1 Flash 1214 空闲档的 1 / 4 元。
-
-Artificial Analysis 的跑分里，它在 SWE-Atlas-QnA-AA（对着真实代码库答题）拿到 73.7%，是表里最高，高于 Sonnet 5.5 的 64.2% 和 Opus 5.5 的 65.9%；AA Coding Agent Index 51.3，比 Haiku 5.5 的 29.6 和 GPT-6 Luna 的 25.9 高出二十多分，但低于 Opus 5.5 的 58.2 和 GPT-6.3 Astra 的 55.3，综合 Intelligence Index 37 分也略低于 DeepSeek V4.1 Flash 1214 的 38，Terminal-Bench 4.1 是 49.0%。它的长处在长上下文检索和 agent 编排，不是硬编码。
-
-接口是 OpenAI 兼容的 `https://api.subq.ai/v1`，模型 ID `subq-savant-1.5`，OpenRouter 上也有 `subquadratic/subq-savant-1.5`。文档把 1.5 标成 Early access，能不能直接用要看账号的模型列表；推理始终开着、temperature 只能省略或填 1，推理 token 按输出计费，Start 档限流 250 请求/分钟、500 万输入 token/分钟、50 万输出 token/分钟、10 并发。
-
-出处：https://subq.ai/subq-savant-1-5</description></item></channel></rss>
+出处：https://www.sina.cn/news/detail/5377415393576494.html</description></item></channel></rss>
