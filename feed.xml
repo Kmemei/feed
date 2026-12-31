@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>阿里云百炼上架 qwen3.7-text-embedding，100 万 token 免费额度</title><link>https://kmemei.github.io/feed/#p-9801391a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9801391a</guid><pubDate>Thu, 31 Dec 2026 17:05:00 +0800</pubDate><description>阿里云百炼 12 月 31 日把 qwen3.7-text-embedding 放进上架页，通义实验室基于 Qwen3.7 训练的文本向量模型，官方说在 MTEB 的多语言、中英、Code 检索评测上比 text-embedding-v4 提升 20%，支持 256 到 2560 维自定义，128K 上下文，201 种语言，一批最多 20 条。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>MOSS-MOVA-1.1 计费三天后降到十分之一，480p 每秒 0.05 元</title><link>https://kmemei.github.io/feed/#p-66a8fe44</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66a8fe44</guid><pubDate>Thu, 31 Dec 2026 21:05:00 +0800</pubDate><description>MOSS 开放平台的价目页和模型文档今天把 MOSS-MOVA-1.1 改成了 480p 每秒 0.05 元、768p 每秒 0.10 元，页顶横幅也挂着「MOSS-MOVA-1.1 降价，¥0.05/秒起」。12 月 28 日 15 点刚开计费时还是 480p 每秒 0.5 元、768p 每秒 0.9 元，这次降到原来的十分之一左右。
+
+按官方文档的例子，12 秒视频 480p 现在 0.6 元或 12 积分、768p 1.2 元或 24 积分，之前分别是 6 元和 10.8 元。还是 480p、768p 两档，时长 4–15 秒，按分辨率单价乘秒数算。
+
+出处：https://platform.moss.cn/pricing</description></item><item><title>阿里云百炼上架 qwen3.7-text-embedding，100 万 token 免费额度</title><link>https://kmemei.github.io/feed/#p-9801391a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-9801391a</guid><pubDate>Thu, 31 Dec 2026 17:05:00 +0800</pubDate><description>阿里云百炼 12 月 31 日把 qwen3.7-text-embedding 放进上架页，通义实验室基于 Qwen3.7 训练的文本向量模型，官方说在 MTEB 的多语言、中英、Code 检索评测上比 text-embedding-v4 提升 20%，支持 256 到 2560 维自定义，128K 上下文，201 种语言，一批最多 20 条。
 
 每千 token 0.0005 元，Batch 接口 0.00025 元；华北 2（北京）有 100 万 token 免费额度，90 天有效。同系列的 flash 版每千 token 0.000125 元，向量维度最高 1024。
 
@@ -175,8 +179,4 @@ OpenAI 兼容接口还是 `https://api.openference.com/v1`，只认流式调用�
 
 Vercel 的安全公告说 surge.sh 来源已从榜单和搜索里移除、并禁止再收录，但下架不会删掉本机已装的副本；JFrog 12 月 22 日 17:10 UTC 更新的报告说攻击还在继续，21 日 11:57 UTC 之后的构建在 macOS 和 Linux 上也会跑，不装木马也不偷文件，但会把主机名、用户名、系统、CPU 架构、Node 版本、时区、核心数和内存发给中转站，再把 helper 文件覆盖成干净副本。装过 skills.sh 技能的，可以拿安装命令或终端历史里的来源域名、GitHub 仓库全名去对 JFrog 的受影响清单，技能名本身分不出真假。
 
-出处：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</description></item><item><title>Claude 5.6 的结构化输出偶尔会匹配不上 schema，响应照算成功照样扣费</title><link>https://kmemei.github.io/feed/#p-d3fd1e55</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d3fd1e55</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>Anthropic 12 月 21 日的平台更新记录写明，比 Claude 5.5 新的模型在结构化输出或严格工具调用时偶尔会以新的 stop_reason `schema_enforcement_failed` 停下，表示输出没匹配上 schema。故障排查文档给的细节是，这种响应 HTTP 状态码仍是 200，照样计费，SDK 不会自动重试；在 Amazon Bedrock 上直接返回 400，走 OpenAI 兼容层的会看到 `finish_reason: length`，Batch 结果里也算 `succeeded`。
-
-严格工具调用对不上时，那一个调用会被省略，排在它后面的调用一起没有；Claude 5.5 和更早的模型不会返回这个 stop reason。
-
-出处：https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting</description></item></channel></rss>
+出处：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</description></item></channel></rss>
