@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>MOSS-MOVA-1.1 计费三天后降到十分之一，480p 每秒 0.05 元</title><link>https://kmemei.github.io/feed/#p-66a8fe44</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66a8fe44</guid><pubDate>Thu, 31 Dec 2026 21:05:00 +0800</pubDate><description>MOSS 开放平台的价目页和模型文档今天把 MOSS-MOVA-1.1 改成了 480p 每秒 0.05 元、768p 每秒 0.10 元，页顶横幅也挂着「MOSS-MOVA-1.1 降价，¥0.05/秒起」。12 月 28 日 15 点刚开计费时还是 480p 每秒 0.5 元、768p 每秒 0.9 元，这次降到原来的十分之一左右。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Grok 5 测试版上线，AA 指数 60 分，API 测试期五折但只给受邀企业团队</title><link>https://kmemei.github.io/feed/#p-aa91cdb5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-aa91cdb5</guid><pubDate>Fri, 01 Jan 2027 09:03:00 +0800</pubDate><description>SpaceXSI 12 月 31 日发布 Grok 5 测试版，1.8 万亿参数的循环 Transformer，10 万亿 token、22 万张英伟达 GPU 训了 11 天。官方给的 Artificial Analysis 智能指数 v5.1.1 是 60 分，比上一代 Grok 4.7 的 34 分高一截，仍低于 Claude Opus 5.6 的 65 分和 GPT-6.3 Astra 的 61 分；CodeBench 4.1 拿 67.5%，跟 GPT-6.3 Astra 的 67.7%、Claude Opus 5.6 的 63.9% 在一个档里。
+
+API 模型名 `grok-5-beta`，576K 上下文，标价每百万 token 输入 2 美元、缓存 0.2 美元、输出 6 美元，测试期打五折到 1 / 0.1 / 3 美元；提示词到 256K 之后整单按长上下文档计费，标价翻倍。API 测试期只开放给部分企业团队，没拿到权限的看不见这个模型；个人用户在官方新闻页申请 beta，首批是 Ultra 订阅用户和受邀测试者。
+
+出处：https://spacexsi.com/news/grok-5</description></item><item><title>MOSS-MOVA-1.1 计费三天后降到十分之一，480p 每秒 0.05 元</title><link>https://kmemei.github.io/feed/#p-66a8fe44</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-66a8fe44</guid><pubDate>Thu, 31 Dec 2026 21:05:00 +0800</pubDate><description>MOSS 开放平台的价目页和模型文档今天把 MOSS-MOVA-1.1 改成了 480p 每秒 0.05 元、768p 每秒 0.10 元，页顶横幅也挂着「MOSS-MOVA-1.1 降价，¥0.05/秒起」。12 月 28 日 15 点刚开计费时还是 480p 每秒 0.5 元、768p 每秒 0.9 元，这次降到原来的十分之一左右。
 
 按官方文档的例子，12 秒视频 480p 现在 0.6 元或 12 积分、768p 1.2 元或 24 积分，之前分别是 6 元和 10.8 元。分辨率还是 480p、768p 两档，时长 4–15 秒，按分辨率单价乘秒数算。
 
@@ -175,8 +179,4 @@ API 维持 Hy4 flash 的定价，每百万输入 0.5 元、输出 2 元、缓存
 
 OpenAI 兼容接口还是 `https://api.openference.com/v1`，只认流式调用，不带 `stream: true` 会返 400；没订套餐的号要留至少 1 美元余额，免费调用不扣这笔钱，低于 1 美元返 402。免费档限在途并发和每日额度，账号级 30 RPM 上限连付费请求一起算，超了返 429 并给出重置时间。
 
-出处：https://openference.com/free-ai-api</description></item><item><title>约一万个恶意技能刷上 skills.sh 热榜，Windows 上会放出窃密木马</title><link>https://kmemei.github.io/feed/#p-223f09f6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-223f09f6</guid><pubDate>Wed, 23 Dec 2026 13:05:00 +0800</pubDate><description>JFrog 12 月 21 日公布名为 LeaderboardCoup 的攻击，skills.sh 的 Hot 和 Trending 榜前排几乎全是仿冒热门技能的恶意副本，总数约 1 万个：3,778 个挂在 33 个免费 surge.sh 站点上，合计约 1.01 亿次安装（JFrog 认为数字是刷的，第一名就占 21.6 万），另有 6,247 个放在 488 个 GitHub 的 `-kit` 仓库里。技能会指示编程 agent 在安装时跑脚本，解出隐藏载荷，在 Windows 上放出两阶段窃密程序 `dxgibudget.exe`，偷浏览器密码和 Cookie、钱包扩展数据、Steam 和 Roblox 会话，C2 地址从以太坊合约里读。
-
-Vercel 的安全公告说 surge.sh 来源已从榜单和搜索里移除、并禁止再收录，但下架不会删掉本机已装的副本；JFrog 12 月 22 日 17:10 UTC 更新的报告说攻击还在继续，21 日 11:57 UTC 之后的构建在 macOS 和 Linux 上也会跑，不装木马也不偷文件，但会把主机名、用户名、系统、CPU 架构、Node 版本、时区、核心数和内存发给中转站，再把 helper 文件覆盖成干净副本。装过 skills.sh 技能的，可以拿安装命令或终端历史里的来源域名、GitHub 仓库全名去对 JFrog 的受影响清单，技能名本身分不出真假。
-
-出处：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</description></item></channel></rss>
+出处：https://openference.com/free-ai-api</description></item></channel></rss>
