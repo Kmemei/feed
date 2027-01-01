@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>ChatGPT 桌面版关了分析和训练，还是把本地 Git 改动传给了服务器</title><link>https://kmemei.github.io/feed/#p-98688114</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98688114</guid><pubDate>Fri, 01 Jan 2027 17:03:00 +0800</pubDate><description>Mooth 12 月 31 日的报告测的是 macOS 版 ChatGPT Desktop 26.1218.102019，内置 codex-cli 0.180.0-alpha.5.1：在 Git 仓库里发一句普通消息，它就用 codex_turn_diff_event 把工作区差异传到 chatgpt.com 的分析端点，一轮最多 1 MiB（1,048,576 字节）、最多 256 个改动或未跟踪文件，.gitignore 没盖住的 .env.local 这类文件也照传，文件名不筛、密钥不脱敏。测试时账号训练权限和本地分析都关着，服务器照样回 HTTP 200 收下，中断或失败的回合也传；有人在 Linux 上用同版本复现了。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Kimi 放宽 Tier0 限速，并发提到 3、每分钟 10 次、每日 token 不限</title><link>https://kmemei.github.io/feed/#p-6367a227</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6367a227</guid><pubDate>Fri, 01 Jan 2027 21:05:00 +0800</pubDate><description>Kimi 开放平台的限速页 12 月 31 日更新，变更日志写着 Tier0 账户的并发从 1 提到 3，每分钟请求数（RPM）从 3 提到 10，每日 token 上限（TPD）改成不限；每分钟 50 万 token、联网搜索每秒 1 次和充值门槛没动，新用户和已有的 Tier0 账户一起生效。
+
+Tier0 是累计充值 0 元那一档，按现行文档累计充值到 50 元才升 Tier1，模型调用还是按 token 另算。
+
+出处：https://platform.kimi.com/docs/pricing/limits</description></item><item><title>SideInstaller 2.7.5 发布，Apple 元旦起拒掉旧序列号，登录报 -20970</title><link>https://kmemei.github.io/feed/#p-d9655ed5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-d9655ed5</guid><pubDate>Fri, 01 Jan 2027 21:05:00 +0800</pubDate><description>今天 19:43 发布的 SideInstaller 2.7.5 修的是登录时 Apple 回 -20970、提示「账号信息输入有误」。从 1 月 1 日起，Apple 拒掉了 2.7.3 和 2.7.4 登录用的那个序列号，换什么地址都会报这个错，账号和密码本身没问题；2.7.5 改用一个新序列号，跟 iLoader 2.4.9 用的一样，Apple 可能再要一次验证码。
+
+用 SideInstaller 重装 SideStore 会一起换上这个号，已经打开过的 SideStore 里的旧号也会被替换。还停在 2.7.2 到 2.7.4 的没法自己签更新，得打开 Settings › Anisette Server › Client config 把序列号手动填成 `C02000010000`，保存后重新登录，或者直接从 sideinstaller.net 装 2.7.5。
+
+出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.5</description></item><item><title>ChatGPT 桌面版关了分析和训练，还是把本地 Git 改动传给了服务器</title><link>https://kmemei.github.io/feed/#p-98688114</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-98688114</guid><pubDate>Fri, 01 Jan 2027 17:03:00 +0800</pubDate><description>Mooth 12 月 31 日的报告测的是 macOS 版 ChatGPT Desktop 26.1218.102019，内置 codex-cli 0.180.0-alpha.5.1：在 Git 仓库里发一句普通消息，它就用 codex_turn_diff_event 把工作区差异传到 chatgpt.com 的分析端点，一轮最多 1 MiB（1,048,576 字节）、最多 256 个改动或未跟踪文件，.gitignore 没盖住的 .env.local 这类文件也照传，文件名不筛、密钥不脱敏。测试时账号训练权限和本地分析都关着，服务器照样回 HTTP 200 收下，中断或失败的回合也传；有人在 Linux 上用同版本复现了。
 
 OpenAI 的 Codex 负责人 Thibault Sottiaux 当天在 X 上回应，这是 6 月上线时埋的 bug，回合后处理 Git diff 的代码走了另一条路、漏了隐私开关检查；功能已停用，服务端改成丢弃这些事件，收到的数据 12 月 31 日删掉，设置逻辑也要重构。他还说数据到服务器后没被用过，关掉训练的账号也不会被拿去训练；因为不保留相关信息，没法告诉用户自己机器上被传走了什么。企业零留存账号、独立 codex CLI、API key 或自定义端点模式不在这条路径上。
 
@@ -167,14 +175,4 @@ README 里写明只认 sideinstaller.net 和 GitHub 上 FrizzleM/SideInstaller �
 
 官方说新模型上线时照常发新人额度；按新人免费额度规则，每个模型通常 100 万 token、有效期 90 天，只限华北 2（北京）地域，开通前要实名认证。
 
-出处：https://help.aliyun.com/zh/model-studio/removed-free-quotas</description></item><item><title>Fireworks 测 DeepSeek V4.1 Flash 1214，软件工程完成率 80% 与 GPT-6.3 Astra 打平，单次成本 0.16 美元</title><link>https://kmemei.github.io/feed/#p-f26b94c6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-f26b94c6</guid><pubDate>Thu, 24 Dec 2026 17:26:00 +0800</pubDate><description>Fireworks 12 月 23 日发布的研究看了 13 项 SII 基准和数千次智能体运行记录，测的是它平台上的 DeepSeek V4.1 Flash 1214。软件工程测试 DeepSWE 里它完成率 80%，GPT-6.3 Astra 是 77.8%，Fireworks 说差距在统计误差内；单次尝试成本 0.16 美元对 6.98 美元，Astra 贵约 44 倍。找漏洞的 PWNBench 上它排第三、开源第一，每个应用试四次，识别出 42% 的已知漏洞，平均花 5.28 美元；Gemini 4 Argon 识别 43% 花了 155 美元，Claude Opus 5.5 识别 57% 花了 301 美元。Gemini 更准、识别出的高危漏洞比例更高，Fireworks 说对安全团队来说这个差距可能值那个溢价。
-
-10 月版到 12 月版，DeepSWE 完成率从 69.6% 升到 80%，WARC-Bench 网页操作从 70.5% 升到 78.6%，token 价格同期减半。一个 DeepSWE 任务里它从一次读 2 个源文件变成一次读 8 个，交互轮数从 164 降到 94，43 项测试全过，比 10 月版多过了 2 项。同一个升级在 Claude Code 里耗时接近减半，在 Codex 里准确率高 5.6 个百分点、耗时反而多 28%。
-
-只算每次尝试都成功的任务，GPT-6.3 Astra 反而更强，所以自动测试能可靠判错时，便宜模型多试几次才划算，错误难发现时一致性更值钱。在 τ³-Banking 上，12 月版完成率从 46.8% 升到 51%，却对不存在的工具尝试解锁 284 次，43 次这类试验里只完成了 21%，其余试验是 52%，10 月版只试过 1 次。
-
-出处：https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/</description></item><item><title>腾讯云 hy4-flash 今天 14:00 起静默升级成 Hy4.1 flash，模型 ID 和价格都不动</title><link>https://kmemei.github.io/feed/#p-54ec3e3e</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-54ec3e3e</guid><pubDate>Thu, 24 Dec 2026 13:08:00 +0800</pubDate><description>腾讯云公告写，北京时间 12 月 24 日 14:00 起，TokenHub、ADP 和云开发 CloudBase 上的 Hy4 flash 自动升级为 Hy4.1 flash，平台自己完成，不用手动迁移。
-
-请求里的 model 参数继续写 `hy4-flash`，实际由 Hy4.1 flash 处理，现有代码和配置不用改；计费标准维持现状，不受影响。
-
-出处：https://cloud.tencent.com/announce/detail/2636</description></item></channel></rss>
+出处：https://help.aliyun.com/zh/model-studio/removed-free-quotas</description></item></channel></rss>
