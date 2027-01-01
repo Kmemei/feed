@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Grok 5 测试版上线，AA 指数 60 分，API 测试期五折但只给受邀企业团队</title><link>https://kmemei.github.io/feed/#p-aa91cdb5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-aa91cdb5</guid><pubDate>Fri, 01 Jan 2027 09:03:00 +0800</pubDate><description>SpaceXSI 12 月 31 日发布 Grok 5 测试版，1.8 万亿参数的循环 Transformer，10 万亿 token、22 万张英伟达 GPU 训了 11 天。官方给的 Artificial Analysis 智能指数 v5.1.1 是 60 分，比上一代 Grok 4.7 的 34 分高一截，仍低于 Claude Opus 5.6 的 65 分和 GPT-6.3 Astra 的 61 分；CodeBench 4.1 拿 67.5%，跟 GPT-6.3 Astra 的 67.7%、Claude Opus 5.6 的 63.9% 在一个档里。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>讯飞星辰给 DeepSeek-V4.1-Flash 加了波峰波谷价，空闲时段五折后只有官方一半</title><link>https://kmemei.github.io/feed/#p-8e2934c1</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-8e2934c1</guid><pubDate>Fri, 01 Jan 2027 13:05:00 +0800</pubDate><description>讯飞星辰 MaaS 12 月 30 日公告，DeepSeek-V4.1-Flash（`xopdeepseek41flash1214` 和 `xopdeepseek41flash1017`）从 2027 年 1 月 5 日起改成波峰波谷分时计费，以平台实际切换时间为准；原定 12 月 31 日到期的限时五折顺延，峰谷两个时段都能叠加。高峰是北京时间周一至周五（不含法定节假日）的 9:00–12:00 和 14:00–18:00，五折后每百万 token 输入 1 元、缓存命中 0.02 元、输出 4 元；其余时段包括周末和法定节假日全天算空闲，输入 0.5 元、缓存命中 0.01 元、输出 2 元。
+
+DeepSeek 官方价目页上的同款模型是高峰 2 / 8 元、空闲 1 / 4 元，缓存命中 0.02 / 0.04 元，讯飞空闲档的五折价只有官方空闲价的一半。这轮五折的新截止日公告没写，只说以控制台展示为准，优惠结束后空闲时段回到 1 / 4 元、高峰 2 / 8 元。
+
+出处：https://maas.xfyun.cn/document/guide/0%E3%80%81%E5%85%AC%E5%91%8A/0.9%20%E4%BB%B7%E6%A0%BC%E8%B0%83%E6%95%B4%E9%80%9A%E7%9F%A5%EF%BC%881230%E6%89%B9%E6%AC%A1%EF%BC%89.html</description></item><item><title>Grok 5 测试版上线，AA 指数 60 分，API 测试期五折但只给受邀企业团队</title><link>https://kmemei.github.io/feed/#p-aa91cdb5</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-aa91cdb5</guid><pubDate>Fri, 01 Jan 2027 09:03:00 +0800</pubDate><description>SpaceXSI 12 月 31 日发布 Grok 5 测试版，1.8 万亿参数的循环 Transformer，10 万亿 token、22 万张英伟达 GPU 训了 11 天。官方给的 Artificial Analysis 智能指数 v5.1.1 是 60 分，比上一代 Grok 4.7 的 34 分高一截，仍低于 Claude Opus 5.6 的 65 分和 GPT-6.3 Astra 的 61 分；CodeBench 4.1 拿 67.5%，跟 GPT-6.3 Astra 的 67.7%、Claude Opus 5.6 的 63.9% 在一个档里。
 
 API 模型名 `grok-5-beta`，576K 上下文，标价每百万 token 输入 2 美元、缓存 0.2 美元、输出 6 美元，测试期打五折到 1 / 0.1 / 3 美元；提示词到 256K 之后整单按长上下文档计费，标价翻倍。API 测试期只开放给部分企业团队，没拿到权限的看不见这个模型；个人用户在官方新闻页申请 beta，首批是 Ultra 订阅用户和受邀测试者。
 
@@ -175,8 +179,4 @@ API 维持 Hy4 flash 的定价，每百万输入 0.5 元、输出 2 元、缓存
 
 接口兼容 OpenAI，地址 `https://api.hub.sybil.com/v1`，`deepseek-ai/DeepSeek-V4.1-Flash-1214`、`deepseek-ai/DeepSeek-V4.1-Flash-1017`、`zai-org/GLM-5.3-Flash`、`MiniMaxAI/MiniMax-M3.1-Flash` 都在列，DeepSeek 两款是 256K 上下文。免费号有限速和并发上限，具体数字官方没公布、只在响应头里，超出返 429；免费期请求可能被存储，付费后不存。
 
-出处：https://sybil.com/pricing</description></item><item><title>Openference 的 DeepSeek V4.1 Flash 1214 免费到 1 月 31 日</title><link>https://kmemei.github.io/feed/#p-a82f94fb</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a82f94fb</guid><pubDate>Wed, 23 Dec 2026 21:10:00 +0800</pubDate><description>截至 12 月 23 日，Openference 免费页上 `DeepSeek-V4.1-Flash-1214-Free` 标着免费到 2027 年 1 月 31 日（UTC 含当天，北京时间 2 月 1 日 8 点前），1M 上下文，支持视觉和工具调用。1017 的免费档仍到 12 月 31 日，还有一个 `Qwen4-35B-A3B-Uncensored-Free` 同样到 12 月 31 日。
-
-OpenAI 兼容接口还是 `https://api.openference.com/v1`，只认流式调用，不带 `stream: true` 会返 400；没订套餐的号要留至少 1 美元余额，免费调用不扣这笔钱，低于 1 美元返 402。免费档限在途并发和每日额度，账号级 30 RPM 上限连付费请求一起算，超了返 429 并给出重置时间。
-
-出处：https://openference.com/free-ai-api</description></item></channel></rss>
+出处：https://sybil.com/pricing</description></item></channel></rss>
