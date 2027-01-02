@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Kimi 放宽 Tier0 限速，并发提到 3、每分钟 10 次、每日 token 不限</title><link>https://kmemei.github.io/feed/#p-6367a227</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6367a227</guid><pubDate>Fri, 01 Jan 2027 21:05:00 +0800</pubDate><description>Kimi 开放平台的限速页 12 月 31 日更新，变更日志写着 Tier0 账户的并发从 1 提到 3，每分钟请求数（RPM）从 3 提到 10，每日 token 上限（TPD）改成不限；每分钟 50 万 token、联网搜索每秒 1 次和充值门槛没动，新用户和已有的 Tier0 账户一起生效。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>联通把元景算力接进 WorkBuddy，10 元月包试商用期给三倍额度</title><link>https://kmemei.github.io/feed/#p-7777ef60</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7777ef60</guid><pubDate>Sat, 02 Jan 2027 09:04:00 +0800</pubDate><description>中国联通 1 月 1 日起把元景算力接进腾讯 WorkBuddy，WorkBuddy 桌面端和手机端可以直接调元景 MaaS 平台的模型。元景 MaaS 词元包 10 元/月，含 10000 元铢，次月自动续订、当月额度不结转；官方口径 1 元 = 1000 元铢、1000 元铢约 80 万 Tokens。
+
+1 月 1 日到 2 月 28 日试商用期间，订任一 MaaS 套餐到账三倍额度，10 元包实际到 30000 元铢，按官方换算约 2400 万 Tokens；加油包 30 元一次含 30000 元铢、月底清零。要用订购套餐的手机号登录 WorkBuddy，对话框右下角显示「中国联通-DeepSeek-V4-Flash」才是走元景额度，不占 WorkBuddy 积分。
+
+出处：https://www.ithome.com/1/050/822.htm</description></item><item><title>第三方驱动让 Apple 芯片 Mac 接上外接显卡，M4 mini 跑分逼近 M5 Ultra</title><link>https://kmemei.github.io/feed/#p-c83b3ddc</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-c83b3ddc</guid><pubDate>Sat, 02 Jan 2027 09:04:00 +0800</pubDate><description>Jeff Geerling 12 月 31 日发布 Windfall，一个跑在 Arm Mac 上的 AMD/Nvidia Metal 驱动，要求 macOS 27 或更新、雷雳 4/5 接口，目前只在 M4 Mac mini 和 M4 MacBook Air 上验证过。外接卡可以输出桌面和多显示器、做硬件编解码，也能跑 Blender、Godot、vkQuake 这类带 Metal 和光追的应用，还能和内置 GPU 一起给 llama.cpp 扩显存。
+
+Geekbench 7 Metal GPU Compute 上，M4 Mac mini 配 RTX PRO 6000 Max-Q 是 357621 分，M5 Ultra Mac Studio 为 363052 分，M4 内置 GPU 是 55821 分；测试用的 USB4 扩展坞 187 美元。公开版要关闭系统完整性保护（SIP），作者不建议普通用户这么干，配置过程也还绕、部分应用得改过才认外接卡，数据走雷雳链路是瓶颈，视频解码反而不如内置 GPU。
+
+出处：https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos</description></item><item><title>Kimi 放宽 Tier0 限速，并发提到 3、每分钟 10 次、每日 token 不限</title><link>https://kmemei.github.io/feed/#p-6367a227</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-6367a227</guid><pubDate>Fri, 01 Jan 2027 21:05:00 +0800</pubDate><description>Kimi 开放平台的限速页 12 月 31 日更新，变更日志写着 Tier0 账户的并发从 1 提到 3，每分钟请求数（RPM）从 3 提到 10，每日 token 上限（TPD）改成不限；每分钟 50 万 token、联网搜索每秒 1 次和充值门槛没动，新用户和已有的 Tier0 账户一起生效。
 
 Tier0 是累计充值 0 元那一档，按现行文档累计充值到 50 元才升 Tier1，模型调用还是按 token 另算。
 
@@ -163,16 +171,4 @@ README 里 40 秒的《Rally in the Rain》用了 515 个 agent、62.8 亿 token
 
 V4 Flash 做 720P 有声、3–20 秒，文生和首帧 0.6 元/秒；omni 参考版多了首尾帧、参考图、参考视频和视频编辑，没视频输入 0.6 元/秒，有视频输入 0.4 元/秒，有视频输入时的计费时长按 max(输入视频总时长, 生成时长) + 生成时长 算。同一个百炼 API Key 下，可灵的图像和视频模型共享并发，合计最多同时跑 10 个任务。
 
-出处：https://help.aliyun.com/zh/model-studio/kling-v4-5-preview-video-generation</description></item><item><title>SideInstaller 2.7.0 发布，电脑上配好的配对文件可以免 VPN 装 SideStore 和 LiveContainer</title><link>https://kmemei.github.io/feed/#p-b855f917</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b855f917</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>SideInstaller 是装在 iPhone 上直接装 SideStore 和 LiveContainer 的开源工具，2.7.0 是 12 月 24 日晚发的预发布版。用电脑上生成的配对文件（带 lockdown 记录，iLoader 导出的那种）时，它直接走 Wi-Fi 或个人热点连 iPhone，不用开 VPN；README 写 iOS 26.4 起 iPhone 会把经 VPN 连进来的 lockdown 配对文件挂断，2.7.0 的直连在 iOS 27.3.1 上测过，iOS 26 上没测。iPhone 自己在 iOS 27 上跟自己配的仍要开 WireGuard 里的 Loopback 隧道，原来干这活的 LocalDevVPN 已经从 App Store 下架。
-
-登录报 -29004 的坑也补了。12 月 20 日前后起 Apple 会拒掉大约一半新生成的 anisette 身份，2.6.0 及更早会一直拿被拒的那个重试，2.7.0 会自动换一个新的再试，代价是 Apple 会再要一次验证码；走 jkcoxson anisette 服务器报 503 的问题也修了，默认服务器换成 iLoader 的（lillq 的已离线）。
-
-README 里写明只认 sideinstaller.net 和 GitHub 上 FrizzleM/SideInstaller 的包，还说 sideinstaller.com 是假站、可能带木马。
-
-出处：https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.0</description></item><item><title>百炼 12 月 23 日下架 75 个模型的新人免费额度，GLM-5.3 和 MiniMax-M2.5 都在名单里</title><link>https://kmemei.github.io/feed/#p-b0f689e2</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-b0f689e2</guid><pubDate>Fri, 25 Dec 2026 09:07:00 +0800</pubDate><description>阿里云百炼 12 月 23 日更新了「已下架的免费额度」名单，这一批 75 个模型从当日起不再给新开通的账号发新人免费额度，已经领到的还能在原有效期内继续用到耗尽或到期。
-
-名单里大头是语音和视频，有 43 个 Sambert 音色、4 个 Paraformer 语音识别和 4 个 HappyHorse 视频模型；其余还有 GLM-5.3、MiniMax-M2.5、qwen3.7-plus、qwen3.5-35b-a3b、qwen3-rerank、text-embedding-v4、qwen3-asr-flash、qwen3-tts-flash、qwen-vl-ocr 等。
-
-官方说新模型上线时照常发新人额度；按新人免费额度规则，每个模型通常 100 万 token、有效期 90 天，只限华北 2（北京）地域，开通前要实名认证。
-
-出处：https://help.aliyun.com/zh/model-studio/removed-free-quotas</description></item></channel></rss>
+出处：https://help.aliyun.com/zh/model-studio/kling-v4-5-preview-video-generation</description></item></channel></rss>
