@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>爱思科技发布 Agnes 3.1，Flash 权重 Apache 2.0、国内 API 输入 0.3 元</title><link>https://kmemei.github.io/feed/#p-a339cda8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a339cda8</guid><pubDate>Sat, 02 Jan 2027 13:10:00 +0800</pubDate><description>爱思科技（Agnes AI）12 月 31 日把 Agnes 3.1 Flash 和 Agnes 3.1 Pro 的权重放上 Hugging Face，两款都是 1M 上下文、支持文本、图像和视频画面输入，最高输出 65,536 token。Flash 语言模型约 42B 参数、每 token 激活 4.4B，权重是 Apache 2.0；Pro 合计约 198B（语言模型 147B、激活 8.3B），许可证是 Qwen Community License 1.0。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>Grok 5 Beta 内测从 1000 人扩到 1 万人，3D 编程盲测登顶</title><link>https://kmemei.github.io/feed/#p-3581e941</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-3581e941</guid><pubDate>Sat, 02 Jan 2027 17:07:00 +0800</pubDate><description>马斯克 1 月 1 日宣布 Grok 5 Beta 的测试规模从 1000 人扩大到 1 万人，团队每天会多次修 bug，本周晚些时候还会更新游戏画面和音效。
+
+Three.js Eval 1 月 1 日更新的盲测榜上 Grok 5 Max 得 2347 分排第一，Claude Opus 5.6 High 是 2274 分、GPT-6.3 Astra High 是 2251 分；一共 67 款模型、16 道题、86957 次匿名投票，Grok 5 Max 16 道题全进前三、拿了 9 个单项第一，平均每个场景花 0.69 美元，Opus 5.6 High 是 1.90 美元。同一天的 FrontierRSI 公开榜单里 Grok 5 得 83.44 分，GPT-6.3 Astra 是 80.41 分，Claude Opus 5.6 是 63.45 分。
+
+Artificial Analysis 12 月 31 日的测试里 Grok 5 的 High 和 Max 两档都是 60 分，High 档平均每个任务 2.98 美元，比 Max 的 6.97 美元低约 57%；AA-Omniscience 里幻觉率约 6%。
+
+出处：https://www.ithome.com/1/050/968.htm</description></item><item><title>爱思科技发布 Agnes 3.1，Flash 权重 Apache 2.0、国内 API 输入 0.3 元</title><link>https://kmemei.github.io/feed/#p-a339cda8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a339cda8</guid><pubDate>Sat, 02 Jan 2027 13:10:00 +0800</pubDate><description>爱思科技（Agnes AI）12 月 31 日把 Agnes 3.1 Flash 和 Agnes 3.1 Pro 的权重放上 Hugging Face，两款都是 1M 上下文、支持文本、图像和视频画面输入，最高输出 65,536 token。Flash 语言模型约 42B 参数、每 token 激活 4.4B，权重是 Apache 2.0；Pro 合计约 198B（语言模型 147B、激活 8.3B），许可证是 Qwen Community License 1.0。
 
 两款在国内 API 都标着灰度上线。Flash 每百万 token 输入 0.30 元、输出 1.20 元、缓存命中 0.015 元，符合条件的默认用户三项体验价都是 0，范围和有效期以控制台为准；Pro 输入 1 元、输出 4 元、缓存 0.02 元，没有免费体验价。
 
@@ -163,8 +169,4 @@ README 里 40 秒的《Rally in the Rain》用了 515 个 agent、62.8 亿 token
 
 截至 12 月 26 日 9 点，Kimi 开放平台的价目页和 K3.2 Flash 快速开始页还写着「kimi-k3.2-flash 暂未上线 API 开放平台，如有采购需求，请联系销售」。
 
-出处：https://openrouter.ai/moonshotai/kimi-k3.2-flash</description></item><item><title>OpenCode 那个免费的 Hy4 档换成了 Hy4.1 flash，模型 ID 不用改</title><link>https://kmemei.github.io/feed/#p-1b1c5705</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-1b1c5705</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenCode 12 月 24 日宣布 Hy4.1 flash 在它那里免费，原来 `hy4-flash-free` 这一格直接改挂新模型，模型 ID 还是 `hy4-flash-free`。免费档输入、输出、缓存读都是 $0，上下文 1,048,576 token、单次最多出 65,536，支持图片输入、工具调用和思考档。
-
-官方只写限时免费，没给结束日；文档说提供方零留存、不拿数据训模型，免费聊天模型要在 OpenCode 客户端里用，换别的客户端得走付费档或 Go 订阅。
-
-出处：https://x.com/opencode/status/2136115095973532103</description></item></channel></rss>
+出处：https://openrouter.ai/moonshotai/kimi-k3.2-flash</description></item></channel></rss>
