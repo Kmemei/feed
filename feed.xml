@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>联通把元景算力接进 WorkBuddy，10 元月包试商用期给三倍额度</title><link>https://kmemei.github.io/feed/#p-7777ef60</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7777ef60</guid><pubDate>Sat, 02 Jan 2027 09:04:00 +0800</pubDate><description>中国联通 1 月 1 日起把元景算力接进腾讯 WorkBuddy，WorkBuddy 桌面端和手机端可以直接调元景 MaaS 平台的模型。元景 MaaS 词元包 10 元/月，含 10000 元铢，次月自动续订、当月额度不结转；官方口径 1 元 = 1000 元铢、1000 元铢约 80 万 Tokens。
+<rss version="2.0"><channel><title>动态</title><link>https://kmemei.github.io/feed/</link><description>每天跟进的模型价格、优惠和番剧更新</description><language>zh-CN</language><item><title>爱思科技发布 Agnes 3.1，Flash 权重 Apache 2.0、国内 API 输入 0.3 元</title><link>https://kmemei.github.io/feed/#p-a339cda8</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-a339cda8</guid><pubDate>Sat, 02 Jan 2027 13:10:00 +0800</pubDate><description>爱思科技（Agnes AI）12 月 31 日把 Agnes 3.1 Flash 和 Agnes 3.1 Pro 的权重放上 Hugging Face，两款都是 1M 上下文、支持文本、图像和视频画面输入，最高输出 65,536 token。Flash 语言模型约 42B 参数、每 token 激活 4.4B，权重是 Apache 2.0；Pro 合计约 198B（语言模型 147B、激活 8.3B），许可证是 Qwen Community License 1.0。
+
+两款在国内 API 都标着灰度上线。Flash 每百万 token 输入 0.30 元、输出 1.20 元、缓存命中 0.015 元，符合条件的默认用户三项体验价都是 0，范围和有效期以控制台为准；Pro 输入 1 元、输出 4 元、缓存 0.02 元，没有免费体验价。
+
+出处：https://www.agnes-ai.cn/zh-Hans/docs/pricing</description></item><item><title>Clash Verge 原作者开源新工具 Verge，代理、抓包和本地 MCP 塞进一个 Rust 应用</title><link>https://kmemei.github.io/feed/#p-db2759a6</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-db2759a6</guid><pubDate>Sat, 02 Jan 2027 13:10:00 +0800</pubDate><description>原 Clash Verge 作者 GyDi 1 月 1 日放出 Verge 0.2.0，用 Rust 和 GPUI 写的原生界面，内核是 Mihomo 1.19.36。除了导入本地 YAML 和订阅、系统代理和 TUN，它带一个按需启动的 MITM 抓包内核，能看 HTTP/HTTPS、SSE 和 WebSocket，支持 Whistle 风格的改写与断点规则；原生接了 Mihomo 的 Tailscale 组网，还能开本地 MCP 服务让 AI 客户端查代理、配置和抓包记录，服务默认关闭、只监听本机、默认只读，写入要单独授权。
+
+macOS 版要求 macOS 15 以上和 Apple Silicon，Windows 和 Linux 有对应构建，Windows 安装包还没做 Authenticode 签名；GPL-3.0+ 开源。0.2.0 跟 0.1.x 的配置不兼容，得重新导入订阅和 YAML；1 月 2 日凌晨又发了 0.2.1-beta.2，修掉 macOS 开 IPv6 时 TUN 起不来的问题。
+
+出处：https://github.com/zzzgydi/verge</description></item><item><title>向阳乔木开源 Mac 语音输入 Voco，说完话直接打进光标</title><link>https://kmemei.github.io/feed/#p-40eee595</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-40eee595</guid><pubDate>Sat, 02 Jan 2027 13:10:00 +0800</pubDate><description>向阳乔木今天凌晨发了 Voco 的 Mac 版 1.1.0，Apple Silicon 和 Intel 的安装包都有，代码用 AGPL-3.0 放在 GitHub。默认按一下右 Option 开始听写、再按一下结束，也可以按住说、松开结束，整理好的文字直接填进当前光标；听写时按 Tab 能把这一句放进收纳篮，另外还带翻译、朗读选中文字和屏幕上做语音标注。
+
+识别默认用 Apple 实时听写加本机的 SenseVoice Small 精校，首次要下载约 163 MB 的模型，也能接豆包、DeepSeek、通义千问、硅基流动、Groq、OpenAI、智谱这些云端服务；系统要求 macOS 15 或更新。Windows 版今天上午也首发 1.1.1，到 1.1.3 加上了增量自动更新。
+
+出处：https://github.com/joeseesun/voco</description></item><item><title>联通把元景算力接进 WorkBuddy，10 元月包试商用期给三倍额度</title><link>https://kmemei.github.io/feed/#p-7777ef60</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-7777ef60</guid><pubDate>Sat, 02 Jan 2027 09:04:00 +0800</pubDate><description>中国联通 1 月 1 日起把元景算力接进腾讯 WorkBuddy，WorkBuddy 桌面端和手机端可以直接调元景 MaaS 平台的模型。元景 MaaS 词元包 10 元/月，含 10000 元铢，次月自动续订、当月额度不结转；官方口径 1 元 = 1000 元铢、1000 元铢约 80 万 Tokens。
 
 1 月 1 日到 2 月 28 日试商用期间，订任一 MaaS 套餐到账三倍额度，10 元包实际到 30000 元铢，按官方换算约 2400 万 Tokens；加油包 30 元一次含 30000 元铢、月底清零。要用订购套餐的手机号登录 WorkBuddy，对话框右下角显示「中国联通-DeepSeek-V4-Flash」才是走元景额度，不占 WorkBuddy 积分。
 
@@ -155,20 +167,4 @@ README 里 40 秒的《Rally in the Rain》用了 515 个 agent、62.8 亿 token
 
 官方只写限时免费，没给结束日；文档说提供方零留存、不拿数据训模型，免费聊天模型要在 OpenCode 客户端里用，换别的客户端得走付费档或 Go 订阅。
 
-出处：https://x.com/opencode/status/2136115095973532103</description></item><item><title>OpenRouter 开出 3D 生成 API，首发只有混元 HY 3D 3.6，一次 1.4 美元</title><link>https://kmemei.github.io/feed/#p-47eefc5a</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-47eefc5a</guid><pubDate>Fri, 25 Dec 2026 17:10:00 +0800</pubDate><description>OpenRouter 12 月 24 日挂出 3D Generation API 的 Alpha 版，往 `POST https://openrouter.ai/api/alpha/3d` 异步提交、轮询取结果，目前只接了一个模型 `tencent/hy-3d-3.6`，输出只列了 `.glb`。文生 3D 一次 1.40 美元、图生 3D 一次 1.30 美元，按 6.68 折约 9.35 和 8.68 元，这是基础价，加额外视角另算、加多少没写。
-
-提示词最多 1024 字符；参考图收 PNG/JPEG，单张不超过 4 MB、边长 128 到 5000 像素，最多能再补背面、左侧、右侧三个视角；面数 `face_count` 能在 3,000 到 150 万之间调，也能选开 PBR 材质。官方说一单通常跑 4 到 8 分钟，30 分钟没跑完算失败、不扣钱。
-
-还在 Alpha，只跑 Global 数据区，BYOK、零留存和 HIPAA 都不支持，端点和价格随时可能改。
-
-出处：https://openrouter.ai/docs/guides/overview/multimodal/3d-generation</description></item><item><title>HappyShrimp 2.0 上线百炼，一首歌 0.2 元起、最长 10 分钟</title><link>https://kmemei.github.io/feed/#p-77bdc21d</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-77bdc21d</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>阿里旗下的音乐模型 HappyShrimp 2.0 今天出现在百炼模型上架页，支持文生音乐、参考生音乐和音乐编辑，单次 10 秒到 10 分钟，输出 44.1 kHz 的 MP3 和 WAV。参考生音乐最多传 3 条参考音频，旋律、音色、曲风都能参考，还能用自己或经授权的录音克隆音色、做对唱；音乐编辑可以只改指定的某句歌词或某段旋律。
-
-价格按首算，没参考音频 0.2 元/首，带参考音频 0.4 元/首，传几条参考音频都不加价；任务成功时同一首歌的 MP3 和 WAV 两个链接一起给，只计 1 首。这个模型没有免费额度，只在华北 2（北京）地域能用。
-
-出处：https://help.aliyun.com/zh/model-studio/happyshrimp-music-generation-api-reference</description></item><item><title>可灵 4.5 Preview 上架百炼，480P 样片 0.4 元/秒、1080P 正片 1.5 元/秒</title><link>https://kmemei.github.io/feed/#p-e234eaba</link><guid isPermaLink="true">https://kmemei.github.io/feed/#p-e234eaba</guid><pubDate>Fri, 25 Dec 2026 13:12:00 +0800</pubDate><description>12 月 25 日百炼模型上架页多了三款可灵视频模型，model ID 分别是 `kling/kling-v4.5-preview-video-generation`、`kling/kling-v4-flash-video-generation` 和 `kling/kling-v4-flash-omni-reference-video-generation`，都没有免费额度，价格挂在北京地域。
-
-4.5 Preview 支持文生、首帧和首尾帧生视频，3–45 秒、固定有声，能直接出 1080P，也能先出 480P 样片再转正片；480P 0.4 元/秒、1080P 1.5 元/秒，样片转正片按 1080P 再收一次，5 秒的片子先样片后正片一共 9.5 元（样片 2 元 + 正片 7.5 元）。
-
-V4 Flash 做 720P 有声、3–20 秒，文生和首帧 0.6 元/秒；omni 参考版多了首尾帧、参考图、参考视频和视频编辑，没视频输入 0.6 元/秒，有视频输入 0.4 元/秒，有视频输入时的计费时长按 max(输入视频总时长, 生成时长) + 生成时长 算。同一个百炼 API Key 下，可灵的图像和视频模型共享并发，合计最多同时跑 10 个任务。
-
-出处：https://help.aliyun.com/zh/model-studio/kling-v4-5-preview-video-generation</description></item></channel></rss>
+出处：https://x.com/opencode/status/2136115095973532103</description></item></channel></rss>
